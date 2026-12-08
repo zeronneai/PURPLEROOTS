@@ -60,7 +60,7 @@ h1 em{font-family:var(--f-s);font-weight:400;font-style:italic;letter-spacing:-.
 .pad p{position:absolute;left:0;right:0;bottom:14px;margin:0;text-align:center;font-size:12.5px;color:var(--mute);pointer-events:none}
 .pad .lnk{position:absolute;right:14px;top:12px}
 .typed{display:none}.typed.on{display:block}.drawn.off{display:none}
-.typed__pv{border:1px solid var(--line);border-radius:16px;background:#fff;height:120px;display:grid;place-items:center;margin-top:12px;overflow:hidden;font-family:"Dancing Script",cursive;font-weight:600;font-size:clamp(2rem,7vw,3.2rem);color:#101a3a;white-space:nowrap;padding:0 16px}
+.typed__pv{border:1px solid var(--line);border-radius:16px;background:#fff;height:120px;display:grid;place-items:center;margin-top:12px;overflow:hidden;font-family:"Dancing Script",cursive;font-weight:600;font-size:clamp(2rem,7vw,3.2rem);color:#1A3FB5;white-space:nowrap;padding:0 16px}
 .hint{font-size:14px;color:var(--mute);margin:0 0 14px}
 .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;position:sticky;top:0;z-index:5;background:var(--paper);padding:10px 0;margin:0 0 6px}
 .tools span{margin-left:auto;font-size:12.5px;color:var(--mute)}
@@ -195,7 +195,7 @@ h1 em{font-family:var(--f-s);font-weight:400;font-style:italic;letter-spacing:-.
        Empty = the signer still gets the PDF, but no copy is emailed. */
     var COPY_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz9VKCZ0oRuydS69YupDPbQ6odubb0ln7ZEPxgtM7zjn8Era6Zhd8VPtie72cjvEJNA/exec';
     var T = {"lang": "es", "pad_hint": "Firma aquí con tu dedo o con el mouse", "pages": "páginas", "page": "Página", "finish": "Firmar y terminar", "working": "Preparando tu documento", "sent": "Se envió una copia a Purple Roots.", "notsent": "No pudimos enviar la copia a Purple Roots. Descarga el PDF y envíanoslo por WhatsApp.", "e_file": "Sube un archivo PDF, JPG o PNG.", "e_big": "Ese archivo pesa más de 15 MB.", "e_read": "No pudimos abrir ese archivo. Si el PDF tiene contraseña, quítasela e inténtalo de nuevo.", "e_name": "Escribe tu nombre legal completo.", "e_email": "Escribe un correo válido.", "e_sig": "Dibuja o escribe tu firma.", "e_place": "Toca el documento para colocar tu firma al menos una vez.", "e_consent": "Marca la casilla para aceptar firmar electrónicamente.", "e_fail": "Algo salió mal al firmar. Inténtalo de nuevo.", "c_title": "Certificado de firma", "c_doc": "Documento", "c_hash": "Huella del archivo original (SHA-256)", "c_signer": "Firmado por", "c_email": "Correo", "c_co": "Negocio", "c_when": "Fecha de firma", "c_ref": "Referencia", "c_dev": "Dispositivo", "c_pages": "Firma colocada en", "c_consent": "El firmante aceptó firmar este documento de forma electrónica.", "c_foot": "Firmado con la página de firma electrónica de Purple Roots Agency. purpleroots.agency", "c_sig": "Firma", "signed_sfx": "firmado"};
-    var MAX = 15 * 1024 * 1024, INK = '#101a3a';
+    var MAX = 15 * 1024 * 1024, INK = '#1A3FB5';
     var d = document, $ = function (id) { return d.getElementById(id); };
     var st = { bytes: null, pdf: null, name: '', hash: '', pages: [], items: [], tool: 'sig', mode: 'draw', sig: null, drawn: false, busy: false, url: null };
 
