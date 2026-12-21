@@ -929,6 +929,30 @@
       .fmt__tag { left: 8px; top: 8px; font-size: 10.5px; padding: 5px 8px; }
       .show__start { font-size: 14px; padding: 8px 16px 8px 8px; }
     }
+
+    /* ---------- fixes: smaller vertical player, mobile form as a bottom sheet ---------- */
+    .player.is-v .player__stage { height: auto; width: min(calc(74vh * 9 / 16), 82vw, 440px); width: min(calc(74svh * 9 / 16), 82vw, 440px); max-height: none; }
+    .player__stage { margin-top: 48px; }
+    .player__close { background: rgba(11,10,13,.6); }
+    .cf-box { max-width: 100%; overflow: hidden; }
+    @media (max-width: 768px) {
+      .player { padding: 16px; }
+      .player__stage { width: 100%; }
+      .player.is-v .player__stage { width: min(calc(70svh * 9 / 16), 78vw); }
+      .player__bar { top: -54px; }
+      .drawer {
+        top: auto; bottom: 0; left: 0; right: 0; width: 100%; height: auto; max-height: 86vh; max-height: 86svh;
+        border-left: 0; border-top: 1px solid rgba(244,241,236,0.14); border-radius: 22px 22px 0 0;
+        transform: translateY(105%); box-shadow: 0 -30px 80px -20px rgba(0,0,0,.7);
+      }
+      .drawer.open { transform: none; }
+      .drawer::before { content: ""; position: sticky; top: 0; display: block; width: 44px; height: 5px; margin: 10px auto 0; border-radius: 99px; background: rgba(244,241,236,.28); z-index: 2; }
+      .drawer__close { top: 14px; right: 14px; width: 40px; height: 40px; }
+      .drawer__inner { padding: 30px 22px calc(28px + env(safe-area-inset-bottom)); }
+      .drawer__title { font-size: 32px; }
+      .final__inner { width: 100%; min-width: 0; }
+      .final__title { font-size: clamp(34px, 10.4vw, 50px); max-width: 100%; overflow-wrap: anywhere; }
+    }
   </style>
   <script src="/assets/form-guard.js"></script>
   <!-- Vercel Web Analytics -->
