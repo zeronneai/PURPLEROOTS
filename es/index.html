@@ -180,9 +180,9 @@
     (function () {
       var d = document.documentElement; d.classList.add('js');
       var rm = false; try { rm = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
-      if (!rm) d.classList.add('hi');                       /* hero intro pending */
+      /* hero loads straight in: no intro */                       /* hero intro pending */
       var seen = false; try { seen = sessionStorage.getItem('pr_loaded') === '1'; } catch (e) {}
-      if (!seen) d.classList.add('is-loading');             /* preloader, once per session */
+      /* preloader removed: the page loads straight in */             /* preloader, once per session */
       setTimeout(function () {                              /* failsafe: never leave anything hidden */
         if (window.__appReady) return;
         d.classList.remove('hi', 'is-loading'); d.classList.add('app-failed');   /* also reveals the nav */
@@ -832,6 +832,42 @@
       .nav__links, .nav__right .btn { display: none; }
       .nav__burger { display: block; }
     }
+
+    /* ---------- hero: loads straight in, no text effect ---------- */
+    .hero__media { clip-path: none !important; }
+    .hero__shade { background: linear-gradient(180deg, rgba(11,10,13,0.55) 0%, rgba(11,10,13,0.45) 50%, rgba(11,10,13,0.75) 100%) !important; }
+    .hero__center { gap: clamp(18px, 3vh, 30px); }
+    .hero__kicker { margin: 0; font-family: var(--f-label); font-weight: 600; font-size: 13px; letter-spacing: .26em; text-transform: uppercase; color: var(--sun); }
+    .hero__title { font-size: clamp(44px, 7.6vw, 138px) !important; line-height: .9; }
+    .hero__title em { color: var(--sun); margin-right: -.06em; }
+    .hero__sub { margin: 0; max-width: 760px; text-align: center; font-size: clamp(16px, 1.35vw, 21px); line-height: 1.55; color: rgba(244,241,236,.86); }
+    .hero__actions { margin-top: clamp(4px, 1.4vh, 14px); }
+    /* ---------- pitch: Nadim's video, then the button ---------- */
+    .pitch { padding: clamp(80px, 12vh, 140px) 0 clamp(80px, 12vh, 130px); background: radial-gradient(120% 70% at 50% 0%, #1d1424 0%, var(--ink) 62%); }
+    .pitch__in { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .pitch__kicker { margin: 0 0 10px; font-family: var(--f-display); font-weight: 800; font-size: clamp(30px, 4.4vw, 68px); letter-spacing: -.03em; line-height: 1; color: var(--sun); }
+    .pitch__title { margin: 0 0 clamp(28px, 4.5vh, 48px); max-width: 980px; font-family: var(--f-display); font-weight: 800; font-size: clamp(24px, 2.7vw, 44px); letter-spacing: -.025em; line-height: 1.12; color: var(--bone); }
+    .pitch__title em { font-family: var(--f-serif); font-weight: 400; font-style: italic; color: var(--lav); }
+    .pitch__player { position: relative; width: min(1040px, 100%); aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #000; box-shadow: 0 40px 120px -40px rgba(155,90,255,.55), 0 0 0 1px rgba(244,241,236,.12); }
+    .pitch__player video { width: 100%; height: 100%; object-fit: cover; }
+    .pitch__sound { position: absolute; left: 50%; top: 18px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 12px; padding: 12px 22px 12px 12px; border-radius: 999px; background: rgba(11,10,13,.72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: var(--bone); font-weight: 600; font-size: 15px; border: 1px solid rgba(244,241,236,.22); transition: background .3s, transform .3s; }
+    .pitch__sound:hover { background: rgba(11,10,13,.9); transform: translateX(-50%) scale(1.04); }
+    .pitch__play { width: 38px; height: 38px; border-radius: 50%; background: var(--sun); display: grid; place-items: center; }
+    .pitch__play svg { width: 16px; height: 16px; fill: var(--ink); margin-left: 2px; }
+    .pitch__player.is-on .pitch__sound { opacity: 0; pointer-events: none; }
+    .pitch__cta { margin-top: clamp(28px, 4.5vh, 44px); height: 72px; padding: 0 36px 0 42px; font-size: 18px; gap: 16px; box-shadow: 0 16px 48px -14px rgba(209,255,19,.7); }
+    .pitch__cta::before { background: var(--bone) !important; }
+    .pitch__pills { list-style: none; margin: clamp(26px, 4vh, 40px) 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .pitch__pills li { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line-2); font-size: 14px; color: var(--fg-2); }
+    .pitch__pills li:nth-child(2) { border-color: rgba(209,255,19,.55); color: var(--sun); }
+    @media (max-width: 768px) {
+      .hero__title { font-size: clamp(38px, 11vw, 64px) !important; }
+      .hero__sub { font-size: 15.5px; }
+      .pitch__player { border-radius: 12px; }
+      .pitch__sound { top: 10px; font-size: 13px; white-space: nowrap; padding: 8px 16px 8px 8px; }
+      .pitch__play { width: 30px; height: 30px; }
+      .pitch__cta { height: 60px; padding: 0 30px 0 34px; font-size: 17px; }
+    }
   </style>
   <script src="/assets/form-guard.js"></script>
   <!-- Vercel Web Analytics -->
@@ -927,32 +963,34 @@
         </div>
 
         <div class="hero__center">
-          <h1 class="hero__title">
-            <span class="hero__row hero__row--a"><span class="ln"><span>Hacemos<br />que la</span></span></span>
-            <span class="hero__row hero__row--b"><span class="ln"><span><em>atención</em></span></span></span>
-            <span class="hero__row hero__row--c"><span class="ln"><span>venda.</span></span></span>
-          </h1>
+          <p class="hero__kicker">Producción de video · El Paso, TX</p>
+          <h1 class="hero__title">Video cinematográfico<br />que <em>vende</em>.</h1>
+          <p class="hero__sub">Grabamos, editamos y publicamos el contenido que convierte la atención en clientes. Y además producción cinematográfica con IA: escenas de nivel película por una fracción del costo, revisadas, editadas y terminadas por personas reales.</p>
           <div class="hero__actions">
             <a class="btn btn--primary btn--hero" href="#contact" data-inquire data-magnetic><span class="btn__label"><span data-t="Comenzar">Comenzar</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             <div class="hero__more">
+              <a class="btn btn--ghost btn--sm" href="#pitch" data-magnetic><span class="btn__label"><span data-t="Ver el video de 30 s">Ver el video de 30 s</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
               <a class="btn btn--ghost btn--sm" href="#case-studies" data-magnetic><span class="btn__label"><span data-t="Ver resultados">Ver resultados</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-              <a class="btn btn--ghost btn--sm" href="#services" data-magnetic><span class="btn__label"><span data-t="Servicios">Servicios</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================== 2. STATEMENT ===================== -->
-    <section class="statement theme-bone" id="about" aria-label="La idea">
-      <div class="statement__stick">
-        <div class="statement__inner wrap">
-          <p class="eyebrow"><span class="bar"></span>La idea</p>
-          <div class="grid">
-            <p class="statement__text" id="statementText">La atención que se <em>gana</em> vale más que la atención que se compra. Primero, la comunidad. Después, las ventas. Luego escalamos lo que ya funciona.</p>
-            <p class="lede statement__lede" id="statementLede">Primero atraemos a la audiencia correcta con contenido creativo que conecta. Después convertimos esa atención en ingresos. La publicidad llega después de la comunidad, nunca antes.</p>
-          </div>
+    <!-- ===================== 2. PITCH (Nadim VSL) ===================== -->
+    <section class="pitch theme-dark" id="pitch" aria-label="Mira el video">
+      <div class="wrap pitch__in">
+        <p class="pitch__kicker">Dueños de negocio:</p>
+        <h2 class="pitch__title">Tus videos deberían traerte <em>clientes</em>, no solo likes.</h2>
+        <div class="pitch__player" id="pitchPlayer">
+          <video id="pitchVideo" muted loop playsinline preload="metadata" poster="/assets/media/nadim-pitch-poster.webp" aria-label="Nadim Athie, fundador de Purple Roots">
+            <source media="(max-width: 768px)" src="/assets/media/nadim-pitch-w960.mp4" type="video/mp4" />
+            <source src="/assets/media/nadim-pitch-w1920.mp4" type="video/mp4" />
+          </video>
+          <button class="pitch__sound" id="pitchSound" type="button"><span class="pitch__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span>Toca para verlo con sonido</span></button>
         </div>
+        <a class="btn btn--primary btn--hero pitch__cta" href="#contact" data-inquire data-magnetic><span class="btn__label"><span data-t="Empezar mi proyecto">Empezar mi proyecto</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <ul class="pitch__pills"><li>Producción de video</li><li>Producción cinematográfica con IA, terminada por humanos</li><li>Manejo de redes sociales</li></ul>
       </div>
     </section>
 
@@ -1179,7 +1217,7 @@
           <li class="cap"><span class="cap__num">05</span><h3 class="cap__name"><a href="/es/marketing-redes-sociales-el-paso">Redes sociales y comunidad</a></h3><p class="cap__desc">Calendarios de contenido, gestión de comunidad y el trabajo diario que convierte a una audiencia en clientes fieles.</p></li>
           <li class="cap"><span class="cap__num">06</span><h3 class="cap__name"><a href="/es/diseno-web-el-paso">Diseño web</a></h3><p class="cap__desc">Sitios web con diseño de nivel editorial que convierten la atención en ingresos, porque un sitio puede verse bien y vender al mismo tiempo.</p></li>
           <li class="cap"><span class="cap__num">07</span><h3 class="cap__name"><a href="/es/desarrollo-de-software-el-paso">Software y sistemas para tu negocio</a></h3><p class="cap__desc">Aplicaciones web, tiendas en línea, pagos, portales de clientes y paneles de administración, para que tu negocio funcione en un solo lugar y no en mensajes y hojas de cálculo sueltas.</p></li>
-          <li class="cap"><span class="cap__num">08</span><h3 class="cap__name">Contenido con IA</h3><p class="cap__desc">Video y contenido con IA para producir más rápido, probar más variaciones y no esperar una grabación completa para cada pieza.</p></li>
+          <li class="cap"><span class="cap__num">08</span><h3 class="cap__name">Producción cinematográfica con IA</h3><p class="cap__desc">Escenas de nivel película hechas con IA por una fracción de lo que cuesta una grabación completa. Cada cuadro lo revisa, edita y mejora nuestro equipo, con la misma calidad que ponemos en todo lo que grabamos.</p></li>
           <li class="cap"><span class="cap__num">09</span><h3 class="cap__name">Publicidad pagada</h3><p class="cap__desc">La publicidad va al final, para amplificar lo que ya funciona. Impulsamos lo que ya está dando resultados, en lugar de intentar crearlos solo con presupuesto.</p></li>
         </ul>
       </div>
@@ -1508,41 +1546,14 @@
        Scrubbed tweens use explicit fromTo values, so scrolling back up always
        returns to exactly the post-load state. */
     var CARD = 'inset(24% 31% 24% 31% round 26px)', FULL = 'inset(0% 0% 0% 0% round 0px)';
-    function heroStates() {
-      if (!MOTION) { html.classList.remove('hi'); return; }
-      gsap.set('.hero__title .ln > span', { y: 0, yPercent: 112 });   /* y:0 so GSAP ignores the CSS start transform */
-      gsap.set('.hero__actions .btn', { autoAlpha: 0, y: 18 });
-      gsap.set('#heroVideo', { scale: 1.08 });
-      html.classList.remove('hi');
-    }
+    function heroStates() { html.classList.remove('hi'); }
     var introDone = false;
-    function heroIntro() {
-      if (!MOTION || introDone) return; introDone = true;
-      gsap.timeline()
-        .to('#heroVideo', { scale: 1, duration: 1.8, ease: EASE }, 0)
-        .to('.hero__title .ln > span', { yPercent: 0, duration: 1.1, ease: EASE, stagger: 0.08 }, 0.05)
-        .to('.hero__actions .btn', { autoAlpha: 1, y: 0, duration: 1, ease: EASE, stagger: 0.08 }, 0.45);
-    }
+    function heroIntro() {}
     function initHero() {
       var v = $('#heroVideo');
       var saveData = !!(navigator.connection && navigator.connection.saveData);
       if (RM || saveData) { try { v.removeAttribute('autoplay'); v.pause(); } catch (e) {} }
-      if (!MOTION) return;
-      var mm = gsap.matchMedia();
-      mm.add('(min-width: 769px)', function () {
-        var tl = gsap.timeline({
-          defaults: { ease: 'none', immediateRender: false },
-          scrollTrigger: { trigger: '.hero', start: 'top top', end: '+=140%', scrub: 1, pin: '.hero__pin', anticipatePin: 1 }
-        });
-        tl.fromTo('.hero__media', { clipPath: CARD }, { clipPath: FULL, duration: 1 }, 0)
-          .fromTo('.hero__row--a', { x: 0 }, { x: '-58vw', duration: 1 }, 0)
-          .fromTo('.hero__row--c', { x: 0 }, { x: '58vw', duration: 1 }, 0)
-          .fromTo('.hero__row--b', { scale: 1, autoAlpha: 1 }, { scale: 0.6, autoAlpha: 0, duration: 0.7 }, 0.15)
-          .fromTo('.hero__actions', { autoAlpha: 1, y: 0 }, { autoAlpha: 0, y: -24, duration: 0.3 }, 0)
-          .fromTo('.hero__shade', { opacity: 1 }, { opacity: 0.35, duration: 1 }, 0);
-        return function () { gsap.set('.hero__row, .hero__actions, .hero__shade', { clearProps: 'transform,opacity,visibility' }); };
-      });
-    }
+      }
 
     /* ---------------- reveals: masked lines, fades, media ---------------- */
     function initReveals() {
@@ -1652,7 +1663,7 @@
       if (!svg || isMobile()) return;
       var NS = 'http://www.w3.org/2000/svg';
       var segs = [
-        { from: '#about', to: '#process', toEdge: 'top' },
+        { from: '#pitch', to: '#process', toEdge: 'top' },
         { from: '#case-studies', to: '#contact', toEdge: 'bottom' }
       ];
       var built = [];
@@ -1976,7 +1987,7 @@
       safe('hero', initHero);
       safe('method', initMethod);
       /* split-based reveals wait for the webfonts so lines are measured correctly */
-      var splitOnce = false, runSplits = function () { if (splitOnce) return; splitOnce = true; safe('statement', initStatement); safe('reveals', initReveals); if (hasG) ScrollTrigger.refresh(); };
+      var splitOnce = false, runSplits = function () { if (splitOnce) return; splitOnce = true; safe('reveals', initReveals); if (hasG) ScrollTrigger.refresh(); };
       if (d.fonts && d.fonts.ready) { d.fonts.ready.then(runSplits); setTimeout(runSplits, 2500); } else runSplits();
       safe('counts', initCounts);
       safe('charts', initCharts);
@@ -1999,5 +2010,23 @@
   })();
   </script>
   <script defer src="/assets/audit-popup.js" data-lang="es"></script>
+<script>
+    /* ---------------- pitch video: muted preview, tap for sound ---------------- */
+    (function () {
+      var box = document.getElementById('pitchPlayer'), v = document.getElementById('pitchVideo'), b = document.getElementById('pitchSound');
+      if (!box || !v || !b) return;
+      var on = false;
+      try { new IntersectionObserver(function (es) { es.forEach(function (e) {
+        if (e.isIntersecting) { if (!on) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
+        else if (!on) v.pause();
+      }); }, { threshold: 0.35 }).observe(box); } catch (e) {}
+      b.addEventListener('click', function () {
+        on = true; box.classList.add('is-on');
+        v.loop = false; v.muted = false; v.currentTime = 0; v.controls = true;
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+        try { if (window.fbq) fbq('trackCustom', 'PitchVideoPlay'); } catch (e) {}
+      });
+    })();
+</script>
 </body>
 </html>

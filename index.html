@@ -181,9 +181,9 @@
     (function () {
       var d = document.documentElement; d.classList.add('js');
       var rm = false; try { rm = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
-      if (!rm) d.classList.add('hi');                       /* hero intro pending */
+      /* hero loads straight in: no intro */                       /* hero intro pending */
       var seen = false; try { seen = sessionStorage.getItem('pr_loaded') === '1'; } catch (e) {}
-      if (!seen) d.classList.add('is-loading');             /* preloader, once per session */
+      /* preloader removed: the page loads straight in */             /* preloader, once per session */
       setTimeout(function () {                              /* failsafe: never leave anything hidden */
         if (window.__appReady) return;
         d.classList.remove('hi', 'is-loading'); d.classList.add('app-failed');   /* also reveals the nav */
@@ -827,6 +827,42 @@
       .marquee__group[aria-hidden="true"] { display: none; }
       .names { flex-wrap: wrap; justify-content: center; }
     }
+
+    /* ---------- hero: loads straight in, no text effect ---------- */
+    .hero__media { clip-path: none !important; }
+    .hero__shade { background: linear-gradient(180deg, rgba(11,10,13,0.55) 0%, rgba(11,10,13,0.45) 50%, rgba(11,10,13,0.75) 100%) !important; }
+    .hero__center { gap: clamp(18px, 3vh, 30px); }
+    .hero__kicker { margin: 0; font-family: var(--f-label); font-weight: 600; font-size: 13px; letter-spacing: .26em; text-transform: uppercase; color: var(--sun); }
+    .hero__title { font-size: clamp(44px, 7.6vw, 138px) !important; line-height: .9; }
+    .hero__title em { color: var(--sun); margin-right: -.06em; }
+    .hero__sub { margin: 0; max-width: 760px; text-align: center; font-size: clamp(16px, 1.35vw, 21px); line-height: 1.55; color: rgba(244,241,236,.86); }
+    .hero__actions { margin-top: clamp(4px, 1.4vh, 14px); }
+    /* ---------- pitch: Nadim's video, then the button ---------- */
+    .pitch { padding: clamp(80px, 12vh, 140px) 0 clamp(80px, 12vh, 130px); background: radial-gradient(120% 70% at 50% 0%, #1d1424 0%, var(--ink) 62%); }
+    .pitch__in { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .pitch__kicker { margin: 0 0 10px; font-family: var(--f-display); font-weight: 800; font-size: clamp(30px, 4.4vw, 68px); letter-spacing: -.03em; line-height: 1; color: var(--sun); }
+    .pitch__title { margin: 0 0 clamp(28px, 4.5vh, 48px); max-width: 980px; font-family: var(--f-display); font-weight: 800; font-size: clamp(24px, 2.7vw, 44px); letter-spacing: -.025em; line-height: 1.12; color: var(--bone); }
+    .pitch__title em { font-family: var(--f-serif); font-weight: 400; font-style: italic; color: var(--lav); }
+    .pitch__player { position: relative; width: min(1040px, 100%); aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #000; box-shadow: 0 40px 120px -40px rgba(155,90,255,.55), 0 0 0 1px rgba(244,241,236,.12); }
+    .pitch__player video { width: 100%; height: 100%; object-fit: cover; }
+    .pitch__sound { position: absolute; left: 50%; top: 18px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 12px; padding: 12px 22px 12px 12px; border-radius: 999px; background: rgba(11,10,13,.72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: var(--bone); font-weight: 600; font-size: 15px; border: 1px solid rgba(244,241,236,.22); transition: background .3s, transform .3s; }
+    .pitch__sound:hover { background: rgba(11,10,13,.9); transform: translateX(-50%) scale(1.04); }
+    .pitch__play { width: 38px; height: 38px; border-radius: 50%; background: var(--sun); display: grid; place-items: center; }
+    .pitch__play svg { width: 16px; height: 16px; fill: var(--ink); margin-left: 2px; }
+    .pitch__player.is-on .pitch__sound { opacity: 0; pointer-events: none; }
+    .pitch__cta { margin-top: clamp(28px, 4.5vh, 44px); height: 72px; padding: 0 36px 0 42px; font-size: 18px; gap: 16px; box-shadow: 0 16px 48px -14px rgba(209,255,19,.7); }
+    .pitch__cta::before { background: var(--bone) !important; }
+    .pitch__pills { list-style: none; margin: clamp(26px, 4vh, 40px) 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+    .pitch__pills li { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line-2); font-size: 14px; color: var(--fg-2); }
+    .pitch__pills li:nth-child(2) { border-color: rgba(209,255,19,.55); color: var(--sun); }
+    @media (max-width: 768px) {
+      .hero__title { font-size: clamp(38px, 11vw, 64px) !important; }
+      .hero__sub { font-size: 15.5px; }
+      .pitch__player { border-radius: 12px; }
+      .pitch__sound { top: 10px; font-size: 13px; white-space: nowrap; padding: 8px 16px 8px 8px; }
+      .pitch__play { width: 30px; height: 30px; }
+      .pitch__cta { height: 60px; padding: 0 30px 0 34px; font-size: 17px; }
+    }
   </style>
   <script src="/assets/form-guard.js"></script>
   <!-- Vercel Web Analytics -->
@@ -922,32 +958,34 @@
         </div>
 
         <div class="hero__center">
-          <h1 class="hero__title">
-            <span class="hero__row hero__row--a"><span class="ln"><span>We turn</span></span></span>
-            <span class="hero__row hero__row--b"><span class="ln"><span><em>attention</em></span></span></span>
-            <span class="hero__row hero__row--c"><span class="ln"><span>into sales.</span></span></span>
-          </h1>
+          <p class="hero__kicker">Video production · El Paso, TX</p>
+          <h1 class="hero__title">Cinematic video<br />that <em>sells</em>.</h1>
+          <p class="hero__sub">We film, edit and post the content that turns attention into customers. Plus AI cinematic production: movie-level scenes for a fraction of the cost, checked, edited and finished by real humans.</p>
           <div class="hero__actions">
             <a class="btn btn--primary btn--hero" href="#contact" data-inquire data-magnetic><span class="btn__label"><span data-t="Get Started">Get Started</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             <div class="hero__more">
+              <a class="btn btn--ghost btn--sm" href="#pitch" data-magnetic><span class="btn__label"><span data-t="Watch the 30-sec pitch">Watch the 30-sec pitch</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
               <a class="btn btn--ghost btn--sm" href="#case-studies" data-magnetic><span class="btn__label"><span data-t="See Results">See Results</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-              <a class="btn btn--ghost btn--sm" href="#services" data-magnetic><span class="btn__label"><span data-t="What we do">What we do</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================== 2. STATEMENT ===================== -->
-    <section class="statement theme-bone" id="about" aria-label="The idea">
-      <div class="statement__stick">
-        <div class="statement__inner wrap">
-          <p class="eyebrow"><span class="bar"></span>The idea</p>
-          <div class="grid">
-            <p class="statement__text" id="statementText">Attention you <em>earn</em> beats attention you rent. Community first. Conversions follow. Then we scale what already works.</p>
-            <p class="lede statement__lede" id="statementLede">First we earn the right audience with creative that connects. Then we turn that attention into revenue. Ads come after the community, not before it.</p>
-          </div>
+    <!-- ===================== 2. PITCH (Nadim VSL) ===================== -->
+    <section class="pitch theme-dark" id="pitch" aria-label="Watch the pitch">
+      <div class="wrap pitch__in">
+        <p class="pitch__kicker">Business owners:</p>
+        <h2 class="pitch__title">Your videos should bring you <em>customers</em>, not just likes.</h2>
+        <div class="pitch__player" id="pitchPlayer">
+          <video id="pitchVideo" muted loop playsinline preload="metadata" poster="/assets/media/nadim-pitch-poster.webp" aria-label="Nadim Athie, founder of Purple Roots">
+            <source media="(max-width: 768px)" src="/assets/media/nadim-pitch-w960.mp4" type="video/mp4" />
+            <source src="/assets/media/nadim-pitch-w1920.mp4" type="video/mp4" />
+          </video>
+          <button class="pitch__sound" id="pitchSound" type="button"><span class="pitch__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span>Tap to watch with sound</span></button>
         </div>
+        <a class="btn btn--primary btn--hero pitch__cta" href="#contact" data-inquire data-magnetic><span class="btn__label"><span data-t="Start my project">Start my project</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        <ul class="pitch__pills"><li>Video production</li><li>AI cinematic production, human finished</li><li>Social media management</li></ul>
       </div>
     </section>
 
@@ -1174,7 +1212,7 @@
           <li class="cap"><span class="cap__num">05</span><h3 class="cap__name"><a href="/social-media-marketing-el-paso">Social Media &amp; Community</a></h3><p class="cap__desc">Content calendars, community management, and the day-to-day that turns an audience into die-hard fans.</p></li>
           <li class="cap"><span class="cap__num">06</span><h3 class="cap__name"><a href="/web-design-el-paso">Web Design</a></h3><p class="cap__desc">Editorial-grade sites that turn earned attention into revenue, because looking good and converting aren't mutually exclusive.</p></li>
           <li class="cap"><span class="cap__num">07</span><h3 class="cap__name"><a href="/software-development-el-paso">Software &amp; Business Systems</a></h3><p class="cap__desc">Custom web apps, online stores, payments, customer portals and admin dashboards, so your business runs in one place instead of scattered texts and spreadsheets.</p></li>
-          <li class="cap"><span class="cap__num">08</span><h3 class="cap__name">AI Content</h3><p class="cap__desc">AI video and content for faster output, more variations, and more testing, without waiting on a full shoot for every piece.</p></li>
+          <li class="cap"><span class="cap__num">08</span><h3 class="cap__name">AI Cinematic Production</h3><p class="cap__desc">Movie-level scenes made with AI for a fraction of the cost of a full shoot. Every frame is checked, edited and improved by our team, with the same quality we put into everything we film.</p></li>
           <li class="cap"><span class="cap__num">09</span><h3 class="cap__name">Paid Amplification</h3><p class="cap__desc">Ads run last, to amplify what's already working. We pour fuel on proven fires, we don't try to light them with ad spend.</p></li>
         </ul>
       </div>
@@ -1503,41 +1541,14 @@
        Scrubbed tweens use explicit fromTo values, so scrolling back up always
        returns to exactly the post-load state. */
     var CARD = 'inset(24% 31% 24% 31% round 26px)', FULL = 'inset(0% 0% 0% 0% round 0px)';
-    function heroStates() {
-      if (!MOTION) { html.classList.remove('hi'); return; }
-      gsap.set('.hero__title .ln > span', { y: 0, yPercent: 112 });   /* y:0 so GSAP ignores the CSS start transform */
-      gsap.set('.hero__actions .btn', { autoAlpha: 0, y: 18 });
-      gsap.set('#heroVideo', { scale: 1.08 });
-      html.classList.remove('hi');
-    }
+    function heroStates() { html.classList.remove('hi'); }
     var introDone = false;
-    function heroIntro() {
-      if (!MOTION || introDone) return; introDone = true;
-      gsap.timeline()
-        .to('#heroVideo', { scale: 1, duration: 1.8, ease: EASE }, 0)
-        .to('.hero__title .ln > span', { yPercent: 0, duration: 1.1, ease: EASE, stagger: 0.08 }, 0.05)
-        .to('.hero__actions .btn', { autoAlpha: 1, y: 0, duration: 1, ease: EASE, stagger: 0.08 }, 0.45);
-    }
+    function heroIntro() {}
     function initHero() {
       var v = $('#heroVideo');
       var saveData = !!(navigator.connection && navigator.connection.saveData);
       if (RM || saveData) { try { v.removeAttribute('autoplay'); v.pause(); } catch (e) {} }
-      if (!MOTION) return;
-      var mm = gsap.matchMedia();
-      mm.add('(min-width: 769px)', function () {
-        var tl = gsap.timeline({
-          defaults: { ease: 'none', immediateRender: false },
-          scrollTrigger: { trigger: '.hero', start: 'top top', end: '+=140%', scrub: 1, pin: '.hero__pin', anticipatePin: 1 }
-        });
-        tl.fromTo('.hero__media', { clipPath: CARD }, { clipPath: FULL, duration: 1 }, 0)
-          .fromTo('.hero__row--a', { x: 0 }, { x: '-58vw', duration: 1 }, 0)
-          .fromTo('.hero__row--c', { x: 0 }, { x: '58vw', duration: 1 }, 0)
-          .fromTo('.hero__row--b', { scale: 1, autoAlpha: 1 }, { scale: 0.6, autoAlpha: 0, duration: 0.7 }, 0.15)
-          .fromTo('.hero__actions', { autoAlpha: 1, y: 0 }, { autoAlpha: 0, y: -24, duration: 0.3 }, 0)
-          .fromTo('.hero__shade', { opacity: 1 }, { opacity: 0.35, duration: 1 }, 0);
-        return function () { gsap.set('.hero__row, .hero__actions, .hero__shade', { clearProps: 'transform,opacity,visibility' }); };
-      });
-    }
+      }
 
     /* ---------------- reveals: masked lines, fades, media ---------------- */
     function initReveals() {
@@ -1647,7 +1658,7 @@
       if (!svg || isMobile()) return;
       var NS = 'http://www.w3.org/2000/svg';
       var segs = [
-        { from: '#about', to: '#process', toEdge: 'top' },
+        { from: '#pitch', to: '#process', toEdge: 'top' },
         { from: '#case-studies', to: '#contact', toEdge: 'bottom' }
       ];
       var built = [];
@@ -1971,7 +1982,7 @@
       safe('hero', initHero);
       safe('method', initMethod);
       /* split-based reveals wait for the webfonts so lines are measured correctly */
-      var splitOnce = false, runSplits = function () { if (splitOnce) return; splitOnce = true; safe('statement', initStatement); safe('reveals', initReveals); if (hasG) ScrollTrigger.refresh(); };
+      var splitOnce = false, runSplits = function () { if (splitOnce) return; splitOnce = true; safe('reveals', initReveals); if (hasG) ScrollTrigger.refresh(); };
       if (d.fonts && d.fonts.ready) { d.fonts.ready.then(runSplits); setTimeout(runSplits, 2500); } else runSplits();
       safe('counts', initCounts);
       safe('charts', initCharts);
@@ -1994,5 +2005,23 @@
   })();
   </script>
   <script defer src="/assets/audit-popup.js" data-lang="en"></script>
+<script>
+    /* ---------------- pitch video: muted preview, tap for sound ---------------- */
+    (function () {
+      var box = document.getElementById('pitchPlayer'), v = document.getElementById('pitchVideo'), b = document.getElementById('pitchSound');
+      if (!box || !v || !b) return;
+      var on = false;
+      try { new IntersectionObserver(function (es) { es.forEach(function (e) {
+        if (e.isIntersecting) { if (!on) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
+        else if (!on) v.pause();
+      }); }, { threshold: 0.35 }).observe(box); } catch (e) {}
+      b.addEventListener('click', function () {
+        on = true; box.classList.add('is-on');
+        v.loop = false; v.muted = false; v.currentTime = 0; v.controls = true;
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+        try { if (window.fbq) fbq('trackCustom', 'PitchVideoPlay'); } catch (e) {}
+      });
+    })();
+</script>
 </body>
 </html>
