@@ -863,6 +863,72 @@
       .pitch__play { width: 30px; height: 30px; }
       .pitch__cta { height: 60px; padding: 0 30px 0 34px; font-size: 17px; }
     }
+
+    /* ---------- formats ---------- */
+    .fmt { padding: clamp(90px, 14vh, 160px) 0; }
+    .fmt__head { max-width: 860px; display: grid; gap: 18px; margin-bottom: clamp(36px, 6vh, 64px); }
+    .fmt__head .lede { margin: 0; color: var(--fg-2); }
+    .fmt__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 26px); }
+    .fmt__card { display: flex; flex-direction: column; gap: 16px; }
+    .fmt__media { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; background: var(--ink-3); }
+    .fmt__media img, .fmt__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
+    .fmt__media video { opacity: 0; transition: opacity .6s var(--ease), transform 1.2s var(--ease); }
+    .fmt__media video.is-on { opacity: 1; }
+    .fmt__media:hover img, .fmt__media:hover video { transform: scale(1.04); }
+    .fmt__tag { position: absolute; left: 14px; top: 14px; z-index: 2; padding: 7px 12px; border-radius: 999px; background: rgba(11,10,13,.66); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); font-size: 12.5px; font-weight: 600; color: var(--bone); border: 1px solid rgba(244,241,236,.18); }
+    .fmt__card--ai .fmt__tag { color: var(--ink); background: var(--sun); border-color: var(--sun); }
+    .fmt__txt { display: grid; gap: 6px; }
+    .fmt__n { font-family: var(--f-label); font-size: 12px; letter-spacing: .2em; color: var(--hot); }
+    .fmt__txt h3 { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: clamp(21px, 1.7vw, 28px); letter-spacing: -.02em; }
+    .fmt__txt p { margin: 0; color: var(--fg-2); font-size: 15.5px; line-height: 1.55; }
+    /* ---------- showcase: 3-min video with the reveal ---------- */
+    .show { padding: clamp(90px, 14vh, 150px) 0; background: radial-gradient(110% 60% at 50% 100%, #1d1424 0%, var(--ink) 65%); }
+    .show__in { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .show__in .eyebrow { justify-content: center; }
+    .show__title { margin: 18px 0 clamp(28px, 4.5vh, 48px); max-width: 940px; font-family: var(--f-display); font-weight: 800; font-size: clamp(28px, 3.4vw, 56px); letter-spacing: -.03em; line-height: 1.05; }
+    .show__title em { font-family: var(--f-serif); font-weight: 400; color: var(--lav); }
+    .show__player { position: relative; width: min(1040px, 100%); aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #000; box-shadow: 0 40px 120px -40px rgba(155,90,255,.5), 0 0 0 1px rgba(244,241,236,.12); }
+    .show__player video { width: 100%; height: 100%; object-fit: cover; }
+    .show__start { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 12px; padding: 12px 24px 12px 12px; border-radius: 999px; background: rgba(11,10,13,.72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: var(--bone); font-weight: 600; font-size: 16px; border: 1px solid rgba(244,241,236,.22); transition: transform .3s; }
+    .show__start:hover { transform: translate(-50%, -50%) scale(1.05); }
+    .show__player.is-on .show__start { opacity: 0; pointer-events: none; }
+    .show__ask { margin-top: clamp(24px, 4vh, 38px); padding: 14px 26px; border-radius: 999px; border: 1px dashed rgba(209,255,19,.6); color: var(--sun); font-weight: 600; font-size: 16px; transition: background .3s, color .3s; }
+    .show__ask:hover { background: var(--sun); color: var(--ink); border-style: solid; }
+    .show__reveal { margin-top: clamp(24px, 4vh, 36px); max-width: 760px; display: flex; flex-direction: column; align-items: center; gap: 14px; animation: showIn .9s var(--ease) both; }
+    .show__reveal[hidden] { display: none; }
+    .show__k { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: clamp(34px, 4.4vw, 64px); letter-spacing: -.03em; color: var(--sun); line-height: 1; }
+    .show__r { margin: 0 0 12px; font-size: clamp(17px, 1.4vw, 21px); line-height: 1.55; color: var(--bone); }
+    @keyframes showIn { from { opacity: 0; transform: translateY(24px) scale(.98); } to { opacity: 1; transform: none; } }
+    /* ---------- Primo: our tech division ---------- */
+    .primo { padding: clamp(70px, 11vh, 130px) 0; }
+    .primo__card { position: relative; overflow: hidden; display: grid; grid-template-columns: 1.35fr .65fr; align-items: center; gap: clamp(20px, 3vw, 48px); padding: clamp(32px, 5vw, 72px); border-radius: 28px; background: linear-gradient(135deg, #1a3a4a 0%, #12262f 55%, #0f1d24 100%); border: 1px solid rgba(255,255,255,.1); }
+    .primo__card::after { content: ""; position: absolute; right: -10%; top: -30%; width: 60%; height: 160%; background: radial-gradient(closest-side, rgba(242,100,25,.35), transparent); pointer-events: none; }
+    .primo__copy { position: relative; z-index: 1; display: grid; gap: 18px; justify-items: start; }
+    .primo__copy .eyebrow { color: #f5b800; }
+    .primo__title { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: clamp(30px, 3.6vw, 58px); line-height: 1.04; letter-spacing: -.03em; color: #fff; }
+    .primo__title em { font-family: var(--f-serif); font-weight: 400; color: #f26419; }
+    .primo__lede { margin: 0; max-width: 620px; color: rgba(234,226,183,.88); font-size: clamp(16px, 1.2vw, 19px); line-height: 1.6; }
+    .primo__chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .primo__chips li { padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); font-size: 14px; color: #eae2b7; }
+    .theme-dark .primo__btn { background: #f26419; color: #fff; box-shadow: 0 16px 48px -14px rgba(242,100,25,.7); margin-top: 6px; }
+    .primo__btn::before { background: #f5b800 !important; }
+    .primo__art { position: relative; z-index: 1; display: flex; justify-content: center; }
+    .primo__art img { width: min(300px, 100%); height: auto; filter: drop-shadow(0 30px 40px rgba(0,0,0,.45)); animation: primoFloat 5s ease-in-out infinite; }
+    @keyframes primoFloat { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-14px) rotate(2deg); } }
+    .caps__primo { margin: clamp(28px, 5vh, 48px) 0 0; font-size: clamp(16px, 1.2vw, 19px); color: var(--fg-2); }
+    .caps__primo a { color: #f26419; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+    @media (max-width: 900px) {
+      .fmt__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .primo__card { grid-template-columns: 1fr; text-align: left; }
+      .primo__art { order: -1; justify-content: flex-start; }
+      .primo__art img { width: 150px; }
+    }
+    @media (max-width: 560px) {
+      .fmt__grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .fmt__txt p { font-size: 13.5px; }
+      .fmt__tag { left: 8px; top: 8px; font-size: 10.5px; padding: 5px 8px; }
+      .show__start { font-size: 14px; padding: 8px 16px 8px 8px; }
+    }
   </style>
   <script src="/assets/form-guard.js"></script>
   <!-- Vercel Web Analytics -->
@@ -911,7 +977,7 @@
         <li><a href="#process">Method</a></li>
         <li><a href="#case-studies">Work</a></li>
         <li><a href="#comedy">Comedy</a></li>
-        <li><a href="#services">Capabilities</a></li>
+        <li><a href="#services">Capabilities</a></li><li><a href="https://primostudio.us" target="_blank" rel="noopener">Primo</a></li>
         <li><a href="/faq">FAQ</a></li><li><a href="/audit">Free Audit</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -927,7 +993,7 @@
       <li><a href="#process">Method</a></li>
       <li><a href="#case-studies">The <em>work</em></a></li>
       <li><a href="#comedy">Comedy</a></li>
-      <li><a href="#services">Capabilities</a></li>
+      <li><a href="#services">Capabilities</a></li><li><a href="https://primostudio.us" target="_blank" rel="noopener">Primo</a></li>
       <li><a href="/faq">FAQ</a></li><li><a href="/audit">Free Audit</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -1169,6 +1235,83 @@
       </div>
     </section>
 
+    <!-- ===================== FORMATS ===================== -->
+    <section class="fmt theme-dark" id="formats" aria-label="What we make">
+      <div class="wrap">
+        <div class="fmt__head">
+          <p class="eyebrow"><span class="bar"></span>What we make</p>
+          <h2 class="h-l" data-split>Every format your brand <em>needs</em>.</h2>
+          <p class="lede" data-fade>Shot by our crew, made with AI, or both. Same team, same finish.</p>
+        </div>
+        <ul class="fmt__grid">
+          <li class="fmt__card">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/chingon-cuhts-1-oaujpz-w720.mp4" data-poster="/assets/media/chingon-cuhts-1-oaujpz-so0-w540.webp" data-title="Short form" data-orient="v" data-cursor="play" aria-label="Play: Short form">
+              <img src="/assets/media/chingon-cuhts-1-oaujpz-so0-w540.webp" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/chingon-cuhts-1-oaujpz-w540-eco.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Shot by our crew</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">01</span><h3>Short form</h3><p>Reels, TikToks and Shorts built to stop the scroll in the first second.</p></div>
+          </li><li class="fmt__card">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/davis-law-the-reading-wqa5wk-w1280.mp4" data-poster="/assets/media/davis-law-the-reading-wqa5wk-so0-w960.webp" data-title="Commercials" data-orient="h" data-cursor="play" aria-label="Play: Commercials">
+              <img src="/assets/media/davis-law-the-reading-wqa5wk-so0-w960.webp" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/davis-law-the-reading-wqa5wk-w960-eco.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Shot by our crew</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">02</span><h3>Commercials</h3><p>Spots for TV, YouTube and paid social, with a clear offer and a reason to call.</p></div>
+          </li><li class="fmt__card">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/mario-yague-el-toro-final-ohedjn-w1280.mp4" data-poster="/assets/media/mario-yague-el-toro-final-ohedjn-so0-w960.webp" data-title="Cinematic brand films" data-orient="h" data-cursor="play" aria-label="Play: Cinematic brand films">
+              <img src="/assets/media/mario-yague-el-toro-final-ohedjn-so0-w960.webp" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/mario-yague-el-toro-final-ohedjn-w960-eco.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Shot by our crew</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">03</span><h3>Cinematic brand films</h3><p>The story of your brand, told like a movie, so people remember you.</p></div>
+          </li><li class="fmt__card">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/day-in-life-el-toro-qhtj0s-w1280.mp4" data-poster="/assets/media/day-in-life-el-toro-qhtj0s-so0-w960.webp" data-title="Long form & YouTube" data-orient="h" data-cursor="play" aria-label="Play: Long form & YouTube">
+              <img src="/assets/media/day-in-life-el-toro-qhtj0s-so0-w960.webp" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/day-in-life-el-toro-qhtj0s-w960-eco.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Shot by our crew</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">04</span><h3>Long form & YouTube</h3><p>Day in the life, behind the scenes and series that build trust over time.</p></div>
+          </li><li class="fmt__card">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/tippin-store-tour-j37ibi-w720.mp4" data-poster="/assets/media/tippin-store-tour-j37ibi-so0-w540.jpg" data-title="UGC style" data-orient="v" data-cursor="play" aria-label="Play: UGC style">
+              <img src="/assets/media/tippin-store-tour-j37ibi-so0-w540.jpg" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/fmt-ugc-prev.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Shot by our crew</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">05</span><h3>UGC style</h3><p>Real people, real phones, real reactions. Content that feels native to the feed.</p></div>
+          </li><li class="fmt__card fmt__card--ai">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/ai-nadim-gym-w1280.mp4" data-poster="/assets/media/fmt-ai-poster.webp" data-title="AI cinematic production" data-orient="h" data-cursor="play" aria-label="Play: AI cinematic production">
+              <img src="/assets/media/fmt-ai-poster.webp" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/fmt-ai-prev.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Made with AI</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">06</span><h3>AI cinematic production</h3><p>Movie-level scenes for a fraction of the cost, checked, edited and finished by our team.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== SHOWCASE (3-min video, AI reveal) ===================== -->
+    <section class="show theme-dark" id="showcase" aria-label="The 3-minute version">
+      <div class="wrap show__in">
+        <p class="eyebrow"><span class="bar"></span>The 3-minute version</p>
+        <h2 class="show__title" data-split>Nadim breaks down how we turn <em>attention</em> into sales.</h2>
+        <div class="show__player" id="showPlayer">
+          <video id="showVideo" playsinline preload="none" poster="/assets/media/pra-vsl-poster.webp" aria-label="Purple Roots video with Nadim Athie">
+            <source media="(max-width: 768px)" src="/assets/media/pra-vsl-w640.mp4" type="video/mp4" />
+            <source src="/assets/media/pra-vsl-w1280.mp4" type="video/mp4" />
+          </video>
+          <button class="show__start" id="showStart" type="button"><span class="pitch__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span>Watch with sound</span></button>
+        </div>
+        <button class="show__ask" id="showAsk" type="button" aria-expanded="false" aria-controls="showReveal">Liked it? Tap here before you scroll.</button>
+        <div class="show__reveal" id="showReveal" hidden>
+          <p class="show__k">Plot twist.</p>
+          <p class="show__r">None of this was filmed. Nadim, his voice, every street and every scene: 100% AI. Directed, edited and finished by our team. Now picture what we can make for your brand.</p>
+          <a class="btn btn--primary btn--hero" href="#contact" data-inquire data-magnetic><span class="btn__label"><span data-t="I want one like this">I want one like this</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+
     <!-- ===================== 6. COMEDY (part of the method) ===================== -->
     <section class="comedy theme-bone" id="comedy" aria-label="Comedy Portfolio, part of the method">
       <div class="wrap">
@@ -1210,31 +1353,25 @@
           <li class="cap"><span class="cap__num">03</span><h3 class="cap__name"><a href="/brand-identity-el-paso">Brand Identity</a></h3><p class="cap__desc">Logos, visual systems, and a voice that earns attention before you say a single word.</p></li>
           <li class="cap"><span class="cap__num">04</span><h3 class="cap__name"><a href="/video-production-el-paso">Video Production</a></h3><p class="cap__desc">Cinematic brand films, commercials, and social-first content that stops the scroll and pulls in the right audience.</p></li>
           <li class="cap"><span class="cap__num">05</span><h3 class="cap__name"><a href="/social-media-marketing-el-paso">Social Media &amp; Community</a></h3><p class="cap__desc">Content calendars, community management, and the day-to-day that turns an audience into die-hard fans.</p></li>
-          <li class="cap"><span class="cap__num">06</span><h3 class="cap__name"><a href="/web-design-el-paso">Web Design</a></h3><p class="cap__desc">Editorial-grade sites that turn earned attention into revenue, because looking good and converting aren't mutually exclusive.</p></li>
-          <li class="cap"><span class="cap__num">07</span><h3 class="cap__name"><a href="/software-development-el-paso">Software &amp; Business Systems</a></h3><p class="cap__desc">Custom web apps, online stores, payments, customer portals and admin dashboards, so your business runs in one place instead of scattered texts and spreadsheets.</p></li>
-          <li class="cap"><span class="cap__num">08</span><h3 class="cap__name">AI Cinematic Production</h3><p class="cap__desc">Movie-level scenes made with AI for a fraction of the cost of a full shoot. Every frame is checked, edited and improved by our team, with the same quality we put into everything we film.</p></li>
-          <li class="cap"><span class="cap__num">09</span><h3 class="cap__name">Paid Amplification</h3><p class="cap__desc">Ads run last, to amplify what's already working. We pour fuel on proven fires, we don't try to light them with ad spend.</p></li>
+          <li class="cap"><span class="cap__num">06</span><h3 class="cap__name">AI Cinematic Production</h3><p class="cap__desc">Movie-level scenes made with AI for a fraction of the cost of a full shoot. Every frame is checked, edited and improved by our team, with the same quality we put into everything we film.</p></li>
+          <li class="cap"><span class="cap__num">07</span><h3 class="cap__name">Paid Amplification</h3><p class="cap__desc">Ads run last, to amplify what's already working. We pour fuel on proven fires, we don't try to light them with ad spend.</p></li>
         </ul>
+        <p class="caps__primo" data-fade>Need a website, software or an AI agent? That lives at our tech division, <a href="https://primostudio.us" target="_blank" rel="noopener">Primo</a>.</p>
       </div>
     </section>
 
-    <!-- ===================== 7. SYSTEMS ===================== -->
-    <section class="systems theme-dark" id="systems" aria-label="More than content">
+    <!-- ===================== PRIMO (tech division) ===================== -->
+    <section class="primo theme-dark" id="primo" aria-label="Primo">
       <div class="wrap">
-        <div class="grid sys__head">
-          <div class="sys__title">
-            <p class="eyebrow"><span class="bar"></span>Beyond content</p>
-            <h2 class="h-l" data-split>More than content. A system for the <em>whole business</em>.</h2>
+        <div class="primo__card">
+          <div class="primo__copy">
+            <p class="eyebrow"><span class="bar"></span>Part two · Our tech division</p>
+            <h2 class="primo__title">Looking for a website, software or AI? Visit <em>Primo</em>.</h2>
+            <p class="primo__lede">Purple Roots makes the content that brings customers in. Primo, our tech division, builds what keeps them: AI powered websites, custom software, client portals and AI agents that answer and follow up for you.</p>
+            <ul class="primo__chips"><li>Super Websites</li><li>Custom software</li><li>Client portals</li><li>AI agents</li></ul>
+            <a class="btn btn--primary btn--hero primo__btn" href="https://primostudio.us" target="_blank" rel="noopener" data-magnetic><span class="btn__label"><span data-t="Visit Primo">Visit Primo</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
           </div>
-          <p class="lede sys__lede" data-fade>Most agencies stop at the video. We start there.</p>
-        </div>
-        <div class="grid sys__cols">
-          <article class="sys__col" data-fade><span class="sys__n">01</span><h3>The Business <em>Audit</em></h3><p>Before we touch a camera, we look at the whole business. Your social media, your website, your Google presence and reviews, your offer, and what happens after a customer calls or messages you. You get a plain written list of where customers are being lost and what to fix first. Owners tell us this is the first time anyone showed them their business the way a customer sees it.</p></article>
-          <article class="sys__col" data-fade><span class="sys__n">02</span><h3>Systems that run behind your <em>website</em></h3><p>We build the working tools your business runs on, tied to your own website domain. An employee backend where your team logs in and does the day's work. Admin portals for schedules, requests, and customer information. Your website faces your customers. Behind it, your business runs in one place instead of scattered texts and spreadsheets.</p></article>
-        </div>
-        <div class="sys__close" data-fade>
-          <p class="sys__line">Content brings the customers in. The audit shows you what to fix. The systems help you keep them.</p>
-          <a class="sys__cta" href="/audit">Start with the audit, and we will show you the whole picture. <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="primo__art" href="https://primostudio.us" target="_blank" rel="noopener" aria-label="Visit Primo"><img src="/assets/media/primo-robot.webp" alt="Primo, the robot of our tech division" loading="lazy" decoding="async" width="420" height="627" /></a>
         </div>
       </div>
     </section>
@@ -1304,7 +1441,7 @@
           <h4>Offices</h4>
           <p>WestStar Tower<br />601 N Mesa St, Suite 1440<br />Downtown El Paso, TX 79901</p>
           <h4 class="footer__svc-h">Services</h4>
-          <ul><li><a href="/audit">Business Audit</a></li><li><a href="#services">Research &amp; Strategy</a></li><li><a href="/brand-identity-el-paso">Brand Identity</a></li><li><a href="/video-production-el-paso">Video Production</a></li><li><a href="/social-media-marketing-el-paso">Social Media &amp; Community</a></li><li><a href="/web-design-el-paso">Web Design</a></li><li><a href="/software-development-el-paso">Software &amp; Web Development</a></li><li><a href="#services">AI Content</a></li><li><a href="#services">Paid Amplification</a></li></ul>
+          <ul><li><a href="/audit">Business Audit</a></li><li><a href="#services">Research &amp; Strategy</a></li><li><a href="/brand-identity-el-paso">Brand Identity</a></li><li><a href="/video-production-el-paso">Video Production</a></li><li><a href="/social-media-marketing-el-paso">Social Media &amp; Community</a></li><li><a href="https://primostudio.us" target="_blank" rel="noopener">Websites &amp; Software (Primo)</a></li><li><a href="#services">AI Cinematic Production</a></li><li><a href="#services">Paid Amplification</a></li></ul>
         </div>
         <div class="footer__col">
           <h4>Contact</h4>
@@ -2021,6 +2158,41 @@
         var p = v.play(); if (p && p.catch) p.catch(function () {});
         try { if (window.fbq) fbq('trackCustom', 'PitchVideoPlay'); } catch (e) {}
       });
+    })();
+</script>
+<script>
+    /* ---------------- formats: previews play while in view ---------------- */
+    (function () {
+      var vids = document.querySelectorAll('.fmt__media video[data-src]');
+      if (!vids.length || !('IntersectionObserver' in window)) return;
+      var rm = false; try { rm = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+      if (rm) return;
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) {
+          if (!v.src) v.src = v.getAttribute('data-src');
+          var p = v.play(); if (p && p.then) p.then(function () { v.classList.add('is-on'); }).catch(function () {});
+        } else { v.pause(); }
+      }); }, { threshold: 0.4 });
+      vids.forEach(function (v) { io.observe(v); });
+    })();
+    /* ---------------- showcase: play with sound, then the reveal ---------------- */
+    (function () {
+      var box = document.getElementById('showPlayer'), v = document.getElementById('showVideo'), b = document.getElementById('showStart');
+      var ask = document.getElementById('showAsk'), rev = document.getElementById('showReveal');
+      if (!box || !v) return;
+      if (b) b.addEventListener('click', function () {
+        box.classList.add('is-on'); v.controls = true; v.muted = false;
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+        try { if (window.fbq) fbq('trackCustom', 'ShowcaseVideoPlay'); } catch (e) {}
+      });
+      function reveal() {
+        if (!rev || !rev.hidden) return;
+        rev.hidden = false; if (ask) { ask.setAttribute('aria-expanded', 'true'); ask.style.display = 'none'; }
+        try { if (window.fbq) fbq('trackCustom', 'ShowcaseReveal'); } catch (e) {}
+      }
+      if (ask) ask.addEventListener('click', reveal);
+      v.addEventListener('ended', reveal);
     })();
 </script>
 </body>

@@ -868,6 +868,72 @@
       .pitch__play { width: 30px; height: 30px; }
       .pitch__cta { height: 60px; padding: 0 30px 0 34px; font-size: 17px; }
     }
+
+    /* ---------- formats ---------- */
+    .fmt { padding: clamp(90px, 14vh, 160px) 0; }
+    .fmt__head { max-width: 860px; display: grid; gap: 18px; margin-bottom: clamp(36px, 6vh, 64px); }
+    .fmt__head .lede { margin: 0; color: var(--fg-2); }
+    .fmt__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 26px); }
+    .fmt__card { display: flex; flex-direction: column; gap: 16px; }
+    .fmt__media { position: relative; display: block; width: 100%; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; background: var(--ink-3); }
+    .fmt__media img, .fmt__media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform 1.2s var(--ease); }
+    .fmt__media video { opacity: 0; transition: opacity .6s var(--ease), transform 1.2s var(--ease); }
+    .fmt__media video.is-on { opacity: 1; }
+    .fmt__media:hover img, .fmt__media:hover video { transform: scale(1.04); }
+    .fmt__tag { position: absolute; left: 14px; top: 14px; z-index: 2; padding: 7px 12px; border-radius: 999px; background: rgba(11,10,13,.66); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); font-size: 12.5px; font-weight: 600; color: var(--bone); border: 1px solid rgba(244,241,236,.18); }
+    .fmt__card--ai .fmt__tag { color: var(--ink); background: var(--sun); border-color: var(--sun); }
+    .fmt__txt { display: grid; gap: 6px; }
+    .fmt__n { font-family: var(--f-label); font-size: 12px; letter-spacing: .2em; color: var(--hot); }
+    .fmt__txt h3 { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: clamp(21px, 1.7vw, 28px); letter-spacing: -.02em; }
+    .fmt__txt p { margin: 0; color: var(--fg-2); font-size: 15.5px; line-height: 1.55; }
+    /* ---------- showcase: 3-min video with the reveal ---------- */
+    .show { padding: clamp(90px, 14vh, 150px) 0; background: radial-gradient(110% 60% at 50% 100%, #1d1424 0%, var(--ink) 65%); }
+    .show__in { display: flex; flex-direction: column; align-items: center; text-align: center; }
+    .show__in .eyebrow { justify-content: center; }
+    .show__title { margin: 18px 0 clamp(28px, 4.5vh, 48px); max-width: 940px; font-family: var(--f-display); font-weight: 800; font-size: clamp(28px, 3.4vw, 56px); letter-spacing: -.03em; line-height: 1.05; }
+    .show__title em { font-family: var(--f-serif); font-weight: 400; color: var(--lav); }
+    .show__player { position: relative; width: min(1040px, 100%); aspect-ratio: 16 / 9; border-radius: 18px; overflow: hidden; background: #000; box-shadow: 0 40px 120px -40px rgba(155,90,255,.5), 0 0 0 1px rgba(244,241,236,.12); }
+    .show__player video { width: 100%; height: 100%; object-fit: cover; }
+    .show__start { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: inline-flex; align-items: center; gap: 12px; padding: 12px 24px 12px 12px; border-radius: 999px; background: rgba(11,10,13,.72); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: var(--bone); font-weight: 600; font-size: 16px; border: 1px solid rgba(244,241,236,.22); transition: transform .3s; }
+    .show__start:hover { transform: translate(-50%, -50%) scale(1.05); }
+    .show__player.is-on .show__start { opacity: 0; pointer-events: none; }
+    .show__ask { margin-top: clamp(24px, 4vh, 38px); padding: 14px 26px; border-radius: 999px; border: 1px dashed rgba(209,255,19,.6); color: var(--sun); font-weight: 600; font-size: 16px; transition: background .3s, color .3s; }
+    .show__ask:hover { background: var(--sun); color: var(--ink); border-style: solid; }
+    .show__reveal { margin-top: clamp(24px, 4vh, 36px); max-width: 760px; display: flex; flex-direction: column; align-items: center; gap: 14px; animation: showIn .9s var(--ease) both; }
+    .show__reveal[hidden] { display: none; }
+    .show__k { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: clamp(34px, 4.4vw, 64px); letter-spacing: -.03em; color: var(--sun); line-height: 1; }
+    .show__r { margin: 0 0 12px; font-size: clamp(17px, 1.4vw, 21px); line-height: 1.55; color: var(--bone); }
+    @keyframes showIn { from { opacity: 0; transform: translateY(24px) scale(.98); } to { opacity: 1; transform: none; } }
+    /* ---------- Primo: our tech division ---------- */
+    .primo { padding: clamp(70px, 11vh, 130px) 0; }
+    .primo__card { position: relative; overflow: hidden; display: grid; grid-template-columns: 1.35fr .65fr; align-items: center; gap: clamp(20px, 3vw, 48px); padding: clamp(32px, 5vw, 72px); border-radius: 28px; background: linear-gradient(135deg, #1a3a4a 0%, #12262f 55%, #0f1d24 100%); border: 1px solid rgba(255,255,255,.1); }
+    .primo__card::after { content: ""; position: absolute; right: -10%; top: -30%; width: 60%; height: 160%; background: radial-gradient(closest-side, rgba(242,100,25,.35), transparent); pointer-events: none; }
+    .primo__copy { position: relative; z-index: 1; display: grid; gap: 18px; justify-items: start; }
+    .primo__copy .eyebrow { color: #f5b800; }
+    .primo__title { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: clamp(30px, 3.6vw, 58px); line-height: 1.04; letter-spacing: -.03em; color: #fff; }
+    .primo__title em { font-family: var(--f-serif); font-weight: 400; color: #f26419; }
+    .primo__lede { margin: 0; max-width: 620px; color: rgba(234,226,183,.88); font-size: clamp(16px, 1.2vw, 19px); line-height: 1.6; }
+    .primo__chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+    .primo__chips li { padding: 8px 14px; border-radius: 999px; background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.16); font-size: 14px; color: #eae2b7; }
+    .theme-dark .primo__btn { background: #f26419; color: #fff; box-shadow: 0 16px 48px -14px rgba(242,100,25,.7); margin-top: 6px; }
+    .primo__btn::before { background: #f5b800 !important; }
+    .primo__art { position: relative; z-index: 1; display: flex; justify-content: center; }
+    .primo__art img { width: min(300px, 100%); height: auto; filter: drop-shadow(0 30px 40px rgba(0,0,0,.45)); animation: primoFloat 5s ease-in-out infinite; }
+    @keyframes primoFloat { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-14px) rotate(2deg); } }
+    .caps__primo { margin: clamp(28px, 5vh, 48px) 0 0; font-size: clamp(16px, 1.2vw, 19px); color: var(--fg-2); }
+    .caps__primo a { color: #f26419; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+    @media (max-width: 900px) {
+      .fmt__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .primo__card { grid-template-columns: 1fr; text-align: left; }
+      .primo__art { order: -1; justify-content: flex-start; }
+      .primo__art img { width: 150px; }
+    }
+    @media (max-width: 560px) {
+      .fmt__grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      .fmt__txt p { font-size: 13.5px; }
+      .fmt__tag { left: 8px; top: 8px; font-size: 10.5px; padding: 5px 8px; }
+      .show__start { font-size: 14px; padding: 8px 16px 8px 8px; }
+    }
   </style>
   <script src="/assets/form-guard.js"></script>
   <!-- Vercel Web Analytics -->
@@ -916,7 +982,7 @@
         <li><a href="#process">Método</a></li>
         <li><a href="#case-studies">Proyectos</a></li>
         <li><a href="#comedy">Comedia</a></li>
-        <li><a href="#services">Servicios</a></li>
+        <li><a href="#services">Servicios</a></li><li><a href="https://primostudio.us" target="_blank" rel="noopener">Primo</a></li>
         <li><a href="/es/faq">Preguntas frecuentes</a></li><li><a href="/es/audit">Auditoría gratis</a></li>
         <li><a href="#contact">Contacto</a></li>
       </ul>
@@ -932,7 +998,7 @@
       <li><a href="#process">Método</a></li>
       <li><a href="#case-studies">Los <em>proyectos</em></a></li>
       <li><a href="#comedy">Comedia</a></li>
-      <li><a href="#services">Servicios</a></li>
+      <li><a href="#services">Servicios</a></li><li><a href="https://primostudio.us" target="_blank" rel="noopener">Primo</a></li>
       <li><a href="/es/faq">Preguntas frecuentes</a></li><li><a href="/es/audit">Auditoría gratis</a></li>
       <li><a href="#contact">Contacto</a></li>
     </ul>
@@ -1174,6 +1240,83 @@
       </div>
     </section>
 
+    <!-- ===================== FORMATS ===================== -->
+    <section class="fmt theme-dark" id="formats" aria-label="Lo que hacemos">
+      <div class="wrap">
+        <div class="fmt__head">
+          <p class="eyebrow"><span class="bar"></span>Lo que hacemos</p>
+          <h2 class="h-l" data-split>Cada formato que tu marca <em>necesita</em>.</h2>
+          <p class="lede" data-fade>Grabado por nuestro equipo, hecho con IA o las dos cosas. El mismo equipo, el mismo acabado.</p>
+        </div>
+        <ul class="fmt__grid">
+          <li class="fmt__card">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/chingon-cuhts-1-oaujpz-w720.mp4" data-poster="/assets/media/chingon-cuhts-1-oaujpz-so0-w540.webp" data-title="Contenido corto" data-orient="v" data-cursor="play" aria-label="Ver: Contenido corto">
+              <img src="/assets/media/chingon-cuhts-1-oaujpz-so0-w540.webp" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/chingon-cuhts-1-oaujpz-w540-eco.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Grabado por nuestro equipo</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">01</span><h3>Contenido corto</h3><p>Reels, TikToks y Shorts hechos para detener el scroll desde el primer segundo.</p></div>
+          </li><li class="fmt__card">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/davis-law-the-reading-wqa5wk-w1280.mp4" data-poster="/assets/media/davis-law-the-reading-wqa5wk-so0-w960.webp" data-title="Comerciales" data-orient="h" data-cursor="play" aria-label="Ver: Comerciales">
+              <img src="/assets/media/davis-law-the-reading-wqa5wk-so0-w960.webp" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/davis-law-the-reading-wqa5wk-w960-eco.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Grabado por nuestro equipo</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">02</span><h3>Comerciales</h3><p>Spots para TV, YouTube y redes pagadas, con una oferta clara y una razón para llamar.</p></div>
+          </li><li class="fmt__card">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/mario-yague-el-toro-final-ohedjn-w1280.mp4" data-poster="/assets/media/mario-yague-el-toro-final-ohedjn-so0-w960.webp" data-title="Películas de marca" data-orient="h" data-cursor="play" aria-label="Ver: Películas de marca">
+              <img src="/assets/media/mario-yague-el-toro-final-ohedjn-so0-w960.webp" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/mario-yague-el-toro-final-ohedjn-w960-eco.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Grabado por nuestro equipo</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">03</span><h3>Películas de marca</h3><p>La historia de tu marca contada como película, para que la gente te recuerde.</p></div>
+          </li><li class="fmt__card">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/day-in-life-el-toro-qhtj0s-w1280.mp4" data-poster="/assets/media/day-in-life-el-toro-qhtj0s-so0-w960.webp" data-title="Contenido largo y YouTube" data-orient="h" data-cursor="play" aria-label="Ver: Contenido largo y YouTube">
+              <img src="/assets/media/day-in-life-el-toro-qhtj0s-so0-w960.webp" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/day-in-life-el-toro-qhtj0s-w960-eco.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Grabado por nuestro equipo</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">04</span><h3>Contenido largo y YouTube</h3><p>Un día en la vida, detrás de cámaras y series que generan confianza con el tiempo.</p></div>
+          </li><li class="fmt__card">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/tippin-store-tour-j37ibi-w720.mp4" data-poster="/assets/media/tippin-store-tour-j37ibi-so0-w540.jpg" data-title="Estilo UGC" data-orient="v" data-cursor="play" aria-label="Ver: Estilo UGC">
+              <img src="/assets/media/tippin-store-tour-j37ibi-so0-w540.jpg" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/fmt-ugc-prev.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Grabado por nuestro equipo</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">05</span><h3>Estilo UGC</h3><p>Gente real, celulares reales, reacciones reales. Contenido que se siente natural en el feed.</p></div>
+          </li><li class="fmt__card fmt__card--ai">
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/ai-nadim-gym-w1280.mp4" data-poster="/assets/media/fmt-ai-poster.webp" data-title="Producción cinematográfica con IA" data-orient="h" data-cursor="play" aria-label="Ver: Producción cinematográfica con IA">
+              <img src="/assets/media/fmt-ai-poster.webp" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/fmt-ai-prev.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Hecho con IA</span>
+            </button>
+            <div class="fmt__txt"><span class="fmt__n">06</span><h3>Producción cinematográfica con IA</h3><p>Escenas de nivel película por una fracción del costo, revisadas, editadas y terminadas por nuestro equipo.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== SHOWCASE (3-min video, AI reveal) ===================== -->
+    <section class="show theme-dark" id="showcase" aria-label="La versión de 3 minutos">
+      <div class="wrap show__in">
+        <p class="eyebrow"><span class="bar"></span>La versión de 3 minutos</p>
+        <h2 class="show__title" data-split>Nadim explica cómo convertimos la <em>atención</em> en ventas.</h2>
+        <div class="show__player" id="showPlayer">
+          <video id="showVideo" playsinline preload="none" poster="/assets/media/pra-vsl-poster.webp" aria-label="Video de Purple Roots con Nadim Athie">
+            <source media="(max-width: 768px)" src="/assets/media/pra-vsl-w640.mp4" type="video/mp4" />
+            <source src="/assets/media/pra-vsl-w1280.mp4" type="video/mp4" />
+          </video>
+          <button class="show__start" id="showStart" type="button"><span class="pitch__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span>Ver con sonido</span></button>
+        </div>
+        <button class="show__ask" id="showAsk" type="button" aria-expanded="false" aria-controls="showReveal">¿Te gustó? Toca aquí antes de seguir.</button>
+        <div class="show__reveal" id="showReveal" hidden>
+          <p class="show__k">Sorpresa.</p>
+          <p class="show__r">Nada de esto se grabó. Nadim, su voz, cada calle y cada escena: 100% IA. Dirigido, editado y terminado por nuestro equipo. Ahora imagina lo que podemos hacer para tu marca.</p>
+          <a class="btn btn--primary btn--hero" href="#contact" data-inquire data-magnetic><span class="btn__label"><span data-t="Quiero uno así">Quiero uno así</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </div>
+    </section>
+
     <!-- ===================== 6. COMEDY (part of the method) ===================== -->
     <section class="comedy theme-bone" id="comedy" aria-label="Portafolio de comedia, parte del método">
       <div class="wrap">
@@ -1215,31 +1358,25 @@
           <li class="cap"><span class="cap__num">03</span><h3 class="cap__name"><a href="/es/identidad-de-marca-el-paso">Identidad de marca</a></h3><p class="cap__desc">Logotipos, sistemas visuales y una voz de marca que capta la atención antes de que digas una sola palabra.</p></li>
           <li class="cap"><span class="cap__num">04</span><h3 class="cap__name"><a href="/es/produccion-de-video-el-paso">Producción de video</a></h3><p class="cap__desc">Videos de marca con calidad cinematográfica, comerciales y contenido para redes sociales que capta la atención y atrae a la audiencia correcta.</p></li>
           <li class="cap"><span class="cap__num">05</span><h3 class="cap__name"><a href="/es/marketing-redes-sociales-el-paso">Redes sociales y comunidad</a></h3><p class="cap__desc">Calendarios de contenido, gestión de comunidad y el trabajo diario que convierte a una audiencia en clientes fieles.</p></li>
-          <li class="cap"><span class="cap__num">06</span><h3 class="cap__name"><a href="/es/diseno-web-el-paso">Diseño web</a></h3><p class="cap__desc">Sitios web con diseño de nivel editorial que convierten la atención en ingresos, porque un sitio puede verse bien y vender al mismo tiempo.</p></li>
-          <li class="cap"><span class="cap__num">07</span><h3 class="cap__name"><a href="/es/desarrollo-de-software-el-paso">Software y sistemas para tu negocio</a></h3><p class="cap__desc">Aplicaciones web, tiendas en línea, pagos, portales de clientes y paneles de administración, para que tu negocio funcione en un solo lugar y no en mensajes y hojas de cálculo sueltas.</p></li>
-          <li class="cap"><span class="cap__num">08</span><h3 class="cap__name">Producción cinematográfica con IA</h3><p class="cap__desc">Escenas de nivel película hechas con IA por una fracción de lo que cuesta una grabación completa. Cada cuadro lo revisa, edita y mejora nuestro equipo, con la misma calidad que ponemos en todo lo que grabamos.</p></li>
-          <li class="cap"><span class="cap__num">09</span><h3 class="cap__name">Publicidad pagada</h3><p class="cap__desc">La publicidad va al final, para amplificar lo que ya funciona. Impulsamos lo que ya está dando resultados, en lugar de intentar crearlos solo con presupuesto.</p></li>
+          <li class="cap"><span class="cap__num">06</span><h3 class="cap__name">Producción cinematográfica con IA</h3><p class="cap__desc">Escenas de nivel película hechas con IA por una fracción de lo que cuesta una grabación completa. Cada cuadro lo revisa, edita y mejora nuestro equipo, con la misma calidad que ponemos en todo lo que grabamos.</p></li>
+          <li class="cap"><span class="cap__num">07</span><h3 class="cap__name">Publicidad pagada</h3><p class="cap__desc">La publicidad va al final, para amplificar lo que ya funciona. Impulsamos lo que ya está dando resultados, en lugar de intentar crearlos solo con presupuesto.</p></li>
         </ul>
+        <p class="caps__primo" data-fade>¿Buscas una página web, software o un agente de IA? Eso vive en nuestra división de tecnología, <a href="https://primostudio.us" target="_blank" rel="noopener">Primo</a>.</p>
       </div>
     </section>
 
-    <!-- ===================== 7. SYSTEMS ===================== -->
-    <section class="systems theme-dark" id="systems" aria-label="Más que contenido">
+    <!-- ===================== PRIMO (tech division) ===================== -->
+    <section class="primo theme-dark" id="primo" aria-label="Primo">
       <div class="wrap">
-        <div class="grid sys__head">
-          <div class="sys__title">
-            <p class="eyebrow"><span class="bar"></span>Más allá del contenido</p>
-            <h2 class="h-l" data-split>Más que contenido. Un sistema para <em>todo tu negocio</em>.</h2>
+        <div class="primo__card">
+          <div class="primo__copy">
+            <p class="eyebrow"><span class="bar"></span>Segunda parte · Nuestra división de tecnología</p>
+            <h2 class="primo__title">¿Buscas una página web, software o IA? Visita <em>Primo</em>.</h2>
+            <p class="primo__lede">Purple Roots hace el contenido que atrae clientes. Primo, nuestra división de tecnología, construye lo que los retiene: páginas web con IA, software a la medida, portales de clientes y agentes de IA que contestan y dan seguimiento por ti.</p>
+            <ul class="primo__chips"><li>Super Websites</li><li>Software a la medida</li><li>Portales de clientes</li><li>Agentes de IA</li></ul>
+            <a class="btn btn--primary btn--hero primo__btn" href="https://primostudio.us" target="_blank" rel="noopener" data-magnetic><span class="btn__label"><span data-t="Visitar Primo">Visitar Primo</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
           </div>
-          <p class="lede sys__lede" data-fade>La mayoría de las agencias se quedan en el video. Nosotros empezamos ahí.</p>
-        </div>
-        <div class="grid sys__cols">
-          <article class="sys__col" data-fade><span class="sys__n">01</span><h3>La auditoría del <em>negocio</em></h3><p>Antes de tocar una cámara, revisamos todo el negocio. Tus redes sociales, tu sitio web, tu presencia en Google y tus reseñas, tu oferta y lo que pasa después de que un cliente te llama o te escribe. Recibes una lista clara, por escrito, de dónde estás perdiendo clientes y qué corregir primero. Los dueños nos dicen que es la primera vez que alguien les muestra su negocio como lo ve un cliente.</p></article>
-          <article class="sys__col" data-fade><span class="sys__n">02</span><h3>Sistemas que funcionan detrás de tu <em>sitio web</em></h3><p>Construimos las herramientas con las que opera tu negocio, ligadas a tu propio dominio. Un panel donde tu equipo inicia sesión y hace el trabajo del día. Portales de administración para horarios, solicitudes e información de clientes. Tu sitio web atiende a tus clientes. Detrás, tu negocio funciona en un solo lugar y no en mensajes y hojas de cálculo sueltas.</p></article>
-        </div>
-        <div class="sys__close" data-fade>
-          <p class="sys__line">El contenido trae a los clientes. La auditoría te muestra qué corregir. Los sistemas te ayudan a conservarlos.</p>
-          <a class="sys__cta" href="/es/audit">Empieza con la auditoría y te mostramos el panorama completo. <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          <a class="primo__art" href="https://primostudio.us" target="_blank" rel="noopener" aria-label="Visitar Primo"><img src="/assets/media/primo-robot.webp" alt="Primo, el robot de nuestra división de tecnología" loading="lazy" decoding="async" width="420" height="627" /></a>
         </div>
       </div>
     </section>
@@ -1309,7 +1446,7 @@
           <h4>Oficinas</h4>
           <p>WestStar Tower<br />601 N Mesa St, Suite 1440<br />Downtown El Paso, TX 79901</p>
           <h4 class="footer__svc-h">Servicios</h4>
-          <ul><li><a href="/es/audit">Auditoría del negocio</a></li><li><a href="#services">Investigación y estrategia</a></li><li><a href="/es/identidad-de-marca-el-paso">Identidad de marca</a></li><li><a href="/es/produccion-de-video-el-paso">Producción de video</a></li><li><a href="/es/marketing-redes-sociales-el-paso">Redes sociales y comunidad</a></li><li><a href="/es/diseno-web-el-paso">Diseño web</a></li><li><a href="/es/desarrollo-de-software-el-paso">Desarrollo de software y web</a></li><li><a href="#services">Contenido con IA</a></li><li><a href="#services">Publicidad pagada</a></li></ul>
+          <ul><li><a href="/es/audit">Auditoría del negocio</a></li><li><a href="#services">Investigación y estrategia</a></li><li><a href="/es/identidad-de-marca-el-paso">Identidad de marca</a></li><li><a href="/es/produccion-de-video-el-paso">Producción de video</a></li><li><a href="/es/marketing-redes-sociales-el-paso">Redes sociales y comunidad</a></li><li><a href="https://primostudio.us" target="_blank" rel="noopener">Páginas web y software (Primo)</a></li><li><a href="#services">Producción cinematográfica con IA</a></li><li><a href="#services">Publicidad pagada</a></li></ul>
         </div>
         <div class="footer__col">
           <h4>Contacto</h4>
@@ -2026,6 +2163,41 @@
         var p = v.play(); if (p && p.catch) p.catch(function () {});
         try { if (window.fbq) fbq('trackCustom', 'PitchVideoPlay'); } catch (e) {}
       });
+    })();
+</script>
+<script>
+    /* ---------------- formats: previews play while in view ---------------- */
+    (function () {
+      var vids = document.querySelectorAll('.fmt__media video[data-src]');
+      if (!vids.length || !('IntersectionObserver' in window)) return;
+      var rm = false; try { rm = matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+      if (rm) return;
+      var io = new IntersectionObserver(function (es) { es.forEach(function (e) {
+        var v = e.target;
+        if (e.isIntersecting) {
+          if (!v.src) v.src = v.getAttribute('data-src');
+          var p = v.play(); if (p && p.then) p.then(function () { v.classList.add('is-on'); }).catch(function () {});
+        } else { v.pause(); }
+      }); }, { threshold: 0.4 });
+      vids.forEach(function (v) { io.observe(v); });
+    })();
+    /* ---------------- showcase: play with sound, then the reveal ---------------- */
+    (function () {
+      var box = document.getElementById('showPlayer'), v = document.getElementById('showVideo'), b = document.getElementById('showStart');
+      var ask = document.getElementById('showAsk'), rev = document.getElementById('showReveal');
+      if (!box || !v) return;
+      if (b) b.addEventListener('click', function () {
+        box.classList.add('is-on'); v.controls = true; v.muted = false;
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+        try { if (window.fbq) fbq('trackCustom', 'ShowcaseVideoPlay'); } catch (e) {}
+      });
+      function reveal() {
+        if (!rev || !rev.hidden) return;
+        rev.hidden = false; if (ask) { ask.setAttribute('aria-expanded', 'true'); ask.style.display = 'none'; }
+        try { if (window.fbq) fbq('trackCustom', 'ShowcaseReveal'); } catch (e) {}
+      }
+      if (ask) ask.addEventListener('click', reveal);
+      v.addEventListener('ended', reveal);
     })();
 </script>
 </body>
