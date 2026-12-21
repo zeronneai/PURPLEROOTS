@@ -953,6 +953,26 @@
       .final__inner { width: 100%; min-width: 0; }
       .final__title { font-size: clamp(34px, 10.4vw, 50px); max-width: 100%; overflow-wrap: anywhere; }
     }
+
+    /* ---------- mobile: tighter rhythm, no empty gaps between sections ---------- */
+    @media (max-width: 768px) {
+      #main > section.pitch, #main > section.fmt, #main > section.show, #main > section.clients,
+      #main > section.work, #main > section.comedy, #main > section.caps, #main > section.primo,
+      #main > section.fit { padding-top: 56px; padding-bottom: 56px; }
+      #main > section.film { padding-top: 40px; padding-bottom: 8px; }
+      #main > section.work { padding-bottom: 16px; }
+      .method__pin { min-height: 0; padding-top: 56px; padding-bottom: 40px; }
+      .work__head, .comedy__head, .caps__head, .fit__head, .fmt__head { margin-bottom: 30px; }
+      .clients__head { row-gap: 24px; }
+      .case { padding-block: 40px; }
+      .pitch__title { margin-bottom: 22px; }
+      .pitch__cta { margin-top: 24px; }
+      .show__title { margin: 12px 0 22px; }
+      .fmt__grid { row-gap: 26px; }
+      .fmt__txt h3 { font-size: 19px; }
+      .primo__card { padding: 26px 22px; gap: 14px; }
+      .final { min-height: 0; padding-top: 72px; padding-bottom: 56px; }
+    }
   </style>
   <script src="/assets/form-guard.js"></script>
   <!-- Vercel Web Analytics -->
