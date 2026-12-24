@@ -1,6 +1,6 @@
 # Purple Roots Agency
 
-> Purple Roots Agency is a cinema-grade video production and creative marketing agency based in El Paso, Texas. It starts with a full business audit that shows an owner where customers are being lost, then builds the attention engine (cinematic and comedic short-form content) and the software systems behind the client's own website that help the business run and keep those customers. AI content and paid ads scale what works.
+> Purple Roots Agency is an AI video and software company based in El Paso, Texas. Its main offer is the AI Clone Launch: the owner sends one video and gets an AI clone plus 13 finished videos (1 explainer and 12 short videos) for ads and social media. For established businesses it also offers the Business Root Diagnostic and the Premium Root System.
 
 ## About
 
@@ -15,11 +15,9 @@
 
 ## Offers
 
-1. AI Clone Launch: for business owners who need video but hate being on camera and don't have time. Includes the AI clone build, one VSL, 12 short-form videos and the strategy, done for you.
-2. Business Root Diagnostic: business audit, deep dive interview, full money map and bottleneck analysis, root system map (current vs. ideal) and a results review call.
-3. Premium Root System: for established businesses. One integrated engine that captures, follows up and tracks every lead: Super Website, custom portal, dashboard and AI agents.
-
-Details: https://purpleroots.agency/#offers
+1. AI Clone Launch (https://purpleroots.agency/): for business owners who need video but hate filming. Includes the AI clone, 1 explainer video, 12 short videos, scripts, hooks and calls to action. Target delivery: 7 days after intake.
+2. Business Root Diagnostic (https://purpleroots.agency/systems): paid diagnostic with the business's real numbers, an owner interview, a Money Map, a Root System Map and a 90-day plan ranked by dollar impact.
+3. Premium Root System (https://purpleroots.agency/systems#system): Super Website, client portal, GOD Mode dashboard and AI agents that follow up with every lead.
 
 ## Services
 

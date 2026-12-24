@@ -148,4 +148,22 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://purpleroots.agency/systems</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://purpleroots.agency/systems" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://purpleroots.agency/es/sistemas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://purpleroots.agency/systems" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://purpleroots.agency/es/sistemas</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://purpleroots.agency/systems" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://purpleroots.agency/es/sistemas" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://purpleroots.agency/systems" />
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
 </urlset>
