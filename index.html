@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Purple Roots | Video Marketing Agency in El Paso, TX</title>
-  <meta name="description" content="Purple Roots is a video marketing agency in El Paso, TX. We turn attention into calls, walk-ins, and revenue with cinematic video and social-first strategy." />
+  <title>Purple Roots | AI Video Marketing Agency in El Paso, TX</title>
+  <meta name="description" content="Need video but hate being on camera? Purple Roots in El Paso, TX builds your AI clone, your sales video and 12 short-form videos, done for you." />
   <link rel="canonical" href="https://purpleroots.agency/" />
   <link rel="alternate" hreflang="en" href="https://purpleroots.agency/" />
   <link rel="alternate" hreflang="es" href="https://purpleroots.agency/es" />
@@ -14,8 +14,8 @@
   <!-- Open Graph / social preview -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Purple Roots" />
-  <meta property="og:title" content="Purple Roots | Video Marketing Agency in El Paso, TX" />
-  <meta property="og:description" content="We turn attention into calls, walk-ins, and revenue with cinematic video and social-first strategy. Based in El Paso, TX." />
+  <meta property="og:title" content="Purple Roots | AI Video Marketing Agency in El Paso, TX" />
+  <meta property="og:description" content="Be on video. Skip the camera. We build your AI clone, your sales video and 12 short-form videos, done for you." />
   <meta property="og:url" content="https://purpleroots.agency/" />
   <meta property="og:image" content="/assets/media/chatgpt-image-jul-27-2026-08-45-11-am-eahyth-w1200-h630.jpg" />
   <meta property="og:image:width" content="1200" />
@@ -24,8 +24,8 @@
 
   <!-- Twitter / X card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Purple Roots | Video Marketing Agency in El Paso, TX" />
-  <meta name="twitter:description" content="We turn attention into calls, walk-ins, and revenue with cinematic video and social-first strategy. Based in El Paso, TX." />
+  <meta name="twitter:title" content="Purple Roots | AI Video Marketing Agency in El Paso, TX" />
+  <meta name="twitter:description" content="Be on video. Skip the camera. We build your AI clone, your sales video and 12 short-form videos, done for you." />
   <meta name="twitter:image" content="/assets/media/chatgpt-image-jul-27-2026-08-45-11-am-eahyth-w1200-h630.jpg" />
 
   <!-- Structured data: ProfessionalService (single JSON-LD block) -->
@@ -108,6 +108,30 @@
       "@type": "OfferCatalog",
       "name": "Services",
       "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "AI Clone Launch",
+            "url": "https://purpleroots.agency/#offers"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Business Root Diagnostic",
+            "url": "https://purpleroots.agency/#offers"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Premium Root System",
+            "url": "https://purpleroots.agency/#offers"
+          }
+        },
         {
           "@type": "Offer",
           "itemOffered": {
@@ -360,7 +384,8 @@
       transition: transform .9s var(--ease), opacity .9s var(--ease), visibility 0s linear .9s;
     }
     html.app-failed .nav:not(.is-shown) { transform: none; opacity: 1; visibility: visible; pointer-events: auto; }
-    .nav__logo img { height: 30px; width: auto; }
+    .nav__logo { flex: none; }
+    .nav__logo img { height: 30px; width: auto; max-width: none; }
     .nav__links { display: flex; align-items: center; gap: clamp(20px, 2.4vw, 40px); list-style: none; margin: 0; padding: 0; }
     .nav__links a {
       position: relative; font-family: var(--f-body); font-weight: 500; font-size: 16px; letter-spacing: 0.01em;
@@ -865,6 +890,36 @@
     }
 
     /* ---------- formats ---------- */
+    /* ---------- Offers: three stages, one order ---------- */
+    .offers { padding: clamp(80px, 13vh, 150px) 0; }
+    .offers__head { max-width: 900px; display: grid; gap: 18px; margin-bottom: clamp(32px, 5vh, 60px); }
+    .offers__head .lede { margin: 0; color: var(--fg-2); }
+    .offers__grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 26px); }
+    .offer { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 18px; padding: clamp(24px, 3vw, 48px); border-radius: 26px; background: var(--ink-3); border: 1px solid var(--line); }
+    .offer--lead { grid-column: 1 / -1; display: grid; grid-template-columns: 1.15fr .85fr; gap: clamp(24px, 4vw, 72px); align-items: stretch; border-color: rgba(209,255,19,.42); background: radial-gradient(90% 120% at 100% 0%, #251831 0%, var(--ink-3) 60%); }
+    .offer__copy { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
+    .offer__step { display: inline-flex; align-items: center; gap: 12px; margin: 0; font-size: 15px; font-weight: 600; color: var(--fg-2); }
+    .offer__step b { display: inline-grid; place-items: center; width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line-2); color: var(--fg); font-family: var(--f-display); font-weight: 800; font-size: 17px; }
+    .offer--lead .offer__step b { background: var(--sun); border-color: var(--sun); color: var(--ink); }
+    .offer__name { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: clamp(28px, 2.7vw, 44px); line-height: 1.04; letter-spacing: -.03em; }
+    .offer--lead .offer__name { font-size: clamp(36px, 4.8vw, 80px); line-height: .98; }
+    .offer__name em { font-family: var(--f-serif); font-weight: 400; color: var(--sun); }
+    .offer__pain { margin: 0; max-width: 56ch; font-size: clamp(16px, 1.2vw, 19px); line-height: 1.55; color: var(--fg-2); }
+    .offer__list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; width: 100%; }
+    .offer__list li { position: relative; padding-left: 30px; font-size: 16.5px; line-height: 1.45; }
+    .offer__list li::before { content: ""; position: absolute; left: 2px; top: .38em; width: 13px; height: 7px; border-left: 2px solid var(--sun); border-bottom: 2px solid var(--sun); transform: rotate(-45deg); }
+    .offer__why { margin: 0; padding-top: 18px; border-top: 1px solid var(--line); width: 100%; font-size: 16px; line-height: 1.55; color: var(--fg-2); }
+    .offer__why b { color: var(--fg); }
+    .offer .btn { margin-top: auto; }
+    .offer .fmt__media img, .offer .fmt__media video { object-position: 50% 18%; }
+    .offer .fmt__media { height: 100%; min-height: 420px; aspect-ratio: auto; }
+    @media (max-width: 900px) {
+      .offers__grid { grid-template-columns: 1fr; }
+      .offer--lead { grid-template-columns: 1fr; }
+      .offer .fmt__media { min-height: 0; aspect-ratio: 16 / 10; }
+      .offer { padding: 24px 20px; border-radius: 20px; }
+      .offer .btn { width: 100%; justify-content: center; }
+    }
     .fmt { padding: clamp(90px, 14vh, 160px) 0; }
     .fmt__head { max-width: 860px; display: grid; gap: 18px; margin-bottom: clamp(36px, 6vh, 64px); }
     .fmt__head .lede { margin: 0; color: var(--fg-2); }
@@ -1018,9 +1073,9 @@
     <a class="nav__logo" href="#hero" aria-label="Purple Roots, back to top"><img src="/assets/media/chatgpt-image-jul-27-2026-11-23-45-am-m0hfjz-white-h240.webp" alt="Purple Roots" width="150" height="30" /></a>
     <nav aria-label="Primary">
       <ul class="nav__links">
+        <li><a href="#offers">Offers</a></li>
         <li><a href="#case-studies">Work</a></li>
         <li><a href="#process">Method</a></li>
-        <li><a href="#comedy">Comedy</a></li>
         <li><a href="#services">Capabilities</a></li><li><a href="https://primostudio.us" target="_blank" rel="noopener">Primo</a></li>
         <li><a href="/faq">FAQ</a></li><li><a href="/audit">Free Audit</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -1034,6 +1089,7 @@
   </header>
   <div class="menu" id="menu" aria-hidden="true">
     <ul class="menu__links">
+      <li><a href="#offers">Offers</a></li>
       <li><a href="#case-studies">The <em>work</em></a></li>
       <li><a href="#process">Method</a></li>
       <li><a href="#comedy">Comedy</a></li>
@@ -1068,13 +1124,13 @@
         </div>
 
         <div class="hero__center">
-          <p class="hero__kicker">Video production · El Paso, TX</p>
-          <h1 class="hero__title">Cinematic video<br />that <em>sells</em>.</h1>
-          <p class="hero__sub">We film, edit and post the content that turns attention into customers. Plus AI cinematic production: movie-level scenes for a fraction of the cost, checked, edited and finished by real humans.</p>
+          <p class="hero__kicker">AI Clone Launch · El Paso, TX</p>
+          <h1 class="hero__title">Be on video.<br />Skip the <em>camera</em>.</h1>
+          <p class="hero__sub">We build your AI clone and hand you a sales video, 12 short-form videos and the strategy behind them. Done for you, checked and finished by real humans.</p>
           <div class="hero__actions">
-            <a class="btn btn--primary btn--hero" href="#contact" data-inquire data-magnetic><span class="btn__label"><span data-t="Get Started">Get Started</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            <a class="btn btn--primary btn--hero" href="#contact" data-inquire data-offer="AI Clone Launch" data-magnetic><span class="btn__label"><span data-t="Launch my clone">Launch my clone</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             <div class="hero__more">
-              <a class="btn btn--ghost btn--sm" href="#pitch" data-magnetic><span class="btn__label"><span data-t="Watch the 30-sec pitch">Watch the 30-sec pitch</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+              <a class="btn btn--ghost btn--sm" href="#offers" data-magnetic><span class="btn__label"><span data-t="See the 3 offers">See the 3 offers</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
               <a class="btn btn--ghost btn--sm" href="#case-studies" data-magnetic><span class="btn__label"><span data-t="See Results">See Results</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
             </div>
           </div>
@@ -1095,7 +1151,72 @@
           <button class="pitch__sound" id="pitchSound" type="button"><span class="pitch__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span>Tap to watch with sound</span></button>
         </div>
         <a class="btn btn--primary btn--hero pitch__cta" href="#contact" data-inquire data-magnetic><span class="btn__label"><span data-t="Start my project">Start my project</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        <ul class="pitch__pills"><li>Video production</li><li>AI cinematic production, human finished</li><li>Social media management</li></ul>
+        <ul class="pitch__pills"><li>AI Clone Launch</li><li>Business Root Diagnostic</li><li>Premium Root System</li></ul>
+      </div>
+    </section>
+
+    <!-- ===================== OFFERS (3 stages) ===================== -->
+    <section class="offers theme-dark" id="offers" aria-label="Offers">
+      <div class="wrap">
+        <div class="offers__head">
+          <p class="eyebrow"><span class="bar"></span>How we work with you</p>
+          <h2 class="h-l" data-split>Three offers. One <em>order</em>.</h2>
+          <p class="lede" data-fade>You don't pay us to use AI. You pay us to get the result, without the effort or the risk of getting it wrong.</p>
+        </div>
+        <ul class="offers__grid">
+          <li class="offer offer--lead">
+            <div class="offer__copy">
+              <p class="offer__step"><b>1</b>Start here</p>
+              <h3 class="offer__name">AI Clone <em>Launch</em></h3>
+              <p class="offer__pain">You need video, but you hate being on camera and you don't have the time.</p>
+              <ul class="offer__list"><li>Your AI clone, built for you</li><li>One VSL (video sales letter)</li><li>12 short-form videos</li><li>The strategy behind all of it</li></ul>
+              <p class="offer__why"><b>Why us?</b> AI apps are just tools. We hand you the finished outcome, done for you.</p>
+              <a class="btn btn--primary btn--hero" href="#contact" data-inquire data-offer="AI Clone Launch" data-magnetic><span class="btn__label"><span data-t="Launch my clone">Launch my clone</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+            </div>
+            <button class="fmt__media" type="button" data-play data-full="/assets/media/ai-nadim-gym-w1280.mp4" data-poster="/assets/media/fmt-ai-poster.webp" data-title="AI clone example" data-orient="h" data-cursor="play" aria-label="Play: AI clone example">
+              <img src="/assets/media/offer-clone-poster.webp" alt="" loading="lazy" decoding="async" />
+              <video muted loop playsinline preload="none" data-src="/assets/media/offer-clone-prev.mp4" aria-hidden="true"></video>
+              <span class="fmt__tag">Made with AI</span>
+            </button>
+          </li>
+          <li class="offer">
+              <p class="offer__step"><b>2</b>Next step</p>
+              <h3 class="offer__name">Business Root <em>Diagnostic</em></h3>
+              <p class="offer__pain">You're spending time and money on marketing without a clear money map, so you're guessing what's broken and what to fix first.</p>
+              <ul class="offer__list"><li>Business audit: pre-work and data pull</li><li>Deep dive root interview (30 to 45 min)</li><li>Full money map and bottleneck analysis</li><li>Root system map: current vs. ideal</li><li>Results review call</li></ul>
+              <p class="offer__why"><b>Why us?</b> We do this every day, with a proven framework.</p>
+              <a class="btn btn--ghost" href="#contact" data-inquire data-offer="Business Root Diagnostic" data-magnetic><span class="btn__label"><span data-t="Find my bottleneck">Find my bottleneck</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </li>
+          <li class="offer">
+              <p class="offer__step"><b>3</b>Build and run</p>
+              <h3 class="offer__name">Premium Root <em>System</em></h3>
+              <p class="offer__pain">For established businesses whose marketing is all over the place. One integrated engine that captures, follows up and tracks every lead, so you finally know what's working and can scale it.</p>
+              <ul class="offer__list"><li>Super Website</li><li>Custom portal</li><li>God Mode dashboard</li><li>AI agents and employees: your AI marketing department</li></ul>
+              <p class="offer__why"><b>Why us?</b> We don't just tell you how to grow. We build and run the system your business needs, without hiring more people or filming content.</p>
+              <a class="btn btn--ghost" href="#contact" data-inquire data-offer="Premium Root System" data-magnetic><span class="btn__label"><span data-t="Build my system">Build my system</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===================== SHOWCASE (3-min video, AI reveal) ===================== -->
+    <section class="show theme-dark" id="showcase" aria-label="The 3-minute version">
+      <div class="wrap show__in">
+        <p class="eyebrow"><span class="bar"></span>The 3-minute version</p>
+        <h2 class="show__title" data-split>Nadim breaks down how we turn <em>attention</em> into sales.</h2>
+        <div class="show__player" id="showPlayer">
+          <video id="showVideo" playsinline preload="none" poster="/assets/media/pra-vsl-poster.webp" aria-label="Purple Roots video with Nadim Athie">
+            <source media="(max-width: 768px)" src="/assets/media/pra-vsl-w640.mp4" type="video/mp4" />
+            <source src="/assets/media/pra-vsl-w1280.mp4" type="video/mp4" />
+          </video>
+          <button class="show__start" id="showStart" type="button"><span class="pitch__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span>Watch with sound</span></button>
+        </div>
+        <button class="show__ask" id="showAsk" type="button" aria-expanded="false" aria-controls="showReveal">Liked it? Tap here before you scroll.</button>
+        <div class="show__reveal" id="showReveal" hidden>
+          <p class="show__k">Plot twist.</p>
+          <p class="show__r">None of this was filmed. Nadim, his voice, every street and every scene: 100% AI. Directed, edited and finished by our team. Now picture what we can make for your brand.</p>
+          <a class="btn btn--primary btn--hero" href="#contact" data-inquire data-magnetic><span class="btn__label"><span data-t="I want one like this">I want one like this</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
       </div>
     </section>
 
@@ -1152,27 +1273,6 @@
             <div class="fmt__txt"><span class="fmt__n">06</span><h3>AI cinematic production</h3><p>Movie-level scenes for a fraction of the cost, checked, edited and finished by our team.</p></div>
           </li>
         </ul>
-      </div>
-    </section>
-
-    <!-- ===================== SHOWCASE (3-min video, AI reveal) ===================== -->
-    <section class="show theme-dark" id="showcase" aria-label="The 3-minute version">
-      <div class="wrap show__in">
-        <p class="eyebrow"><span class="bar"></span>The 3-minute version</p>
-        <h2 class="show__title" data-split>Nadim breaks down how we turn <em>attention</em> into sales.</h2>
-        <div class="show__player" id="showPlayer">
-          <video id="showVideo" playsinline preload="none" poster="/assets/media/pra-vsl-poster.webp" aria-label="Purple Roots video with Nadim Athie">
-            <source media="(max-width: 768px)" src="/assets/media/pra-vsl-w640.mp4" type="video/mp4" />
-            <source src="/assets/media/pra-vsl-w1280.mp4" type="video/mp4" />
-          </video>
-          <button class="show__start" id="showStart" type="button"><span class="pitch__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span><span>Watch with sound</span></button>
-        </div>
-        <button class="show__ask" id="showAsk" type="button" aria-expanded="false" aria-controls="showReveal">Liked it? Tap here before you scroll.</button>
-        <div class="show__reveal" id="showReveal" hidden>
-          <p class="show__k">Plot twist.</p>
-          <p class="show__r">None of this was filmed. Nadim, his voice, every street and every scene: 100% AI. Directed, edited and finished by our team. Now picture what we can make for your brand.</p>
-          <a class="btn btn--primary btn--hero" href="#contact" data-inquire data-magnetic><span class="btn__label"><span data-t="I want one like this">I want one like this</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-        </div>
       </div>
     </section>
 
@@ -1400,7 +1500,7 @@
           <li class="cap"><span class="cap__num">06</span><h3 class="cap__name">AI Cinematic Production</h3><p class="cap__desc">Movie-level scenes made with AI for a fraction of the cost of a full shoot. Every frame is checked, edited and improved by our team, with the same quality we put into everything we film.</p></li>
           <li class="cap"><span class="cap__num">07</span><h3 class="cap__name">Paid Amplification</h3><p class="cap__desc">Ads run last, to amplify what's already working. We pour fuel on proven fires, we don't try to light them with ad spend.</p></li>
         </ul>
-        <p class="caps__primo" data-fade>Need a website, software or an AI agent? That lives at our tech division, <a href="https://primostudio.us" target="_blank" rel="noopener">Primo</a>.</p>
+        <p class="caps__primo" data-fade>Want the whole engine? That is the <a href="#offers">Premium Root System</a>, built with our tech division, <a href="https://primostudio.us" target="_blank" rel="noopener">Primo</a>.</p>
       </div>
     </section>
 
@@ -1409,9 +1509,9 @@
       <div class="wrap">
         <div class="primo__card">
           <div class="primo__copy">
-            <p class="eyebrow"><span class="bar"></span>Part two · Our tech division</p>
-            <h2 class="primo__title">Looking for a website, software or AI? Visit <em>Primo</em>.</h2>
-            <p class="primo__lede">Purple Roots makes the content that brings customers in. Primo, our tech division, builds what keeps them: AI powered websites, custom software, client portals and AI agents that answer and follow up for you.</p>
+            <p class="eyebrow"><span class="bar"></span>The tech behind the Premium Root System</p>
+            <h2 class="primo__title">Your system is built with <em>Primo</em>, our tech division.</h2>
+            <p class="primo__lede">Purple Roots brings the attention. Primo builds what catches it: AI powered websites, client portals, dashboards and AI agents that answer and follow up for you.</p>
             <ul class="primo__chips"><li>Super Websites</li><li>Custom software</li><li>Client portals</li><li>AI agents</li></ul>
             <a class="btn btn--primary btn--hero primo__btn" href="https://primostudio.us" target="_blank" rel="noopener" data-magnetic><span class="btn__label"><span data-t="Visit Primo">Visit Primo</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
           </div>
@@ -1486,7 +1586,7 @@
           <h4>Offices</h4>
           <p>WestStar Tower<br />601 N Mesa St, Suite 1440<br />Downtown El Paso, TX 79901</p>
           <h4 class="footer__svc-h">Services</h4>
-          <ul><li><a href="/audit">Business Audit</a></li><li><a href="#services">Research &amp; Strategy</a></li><li><a href="/brand-identity-el-paso">Brand Identity</a></li><li><a href="/video-production-el-paso">Video Production</a></li><li><a href="/social-media-marketing-el-paso">Social Media &amp; Community</a></li><li><a href="https://primostudio.us" target="_blank" rel="noopener">Websites &amp; Software (Primo)</a></li><li><a href="#services">AI Cinematic Production</a></li><li><a href="#services">Paid Amplification</a></li></ul>
+          <ul><li><a href="#offers">AI Clone Launch</a></li><li><a href="#offers">Business Root Diagnostic</a></li><li><a href="#offers">Premium Root System</a></li><li><a href="/audit">Business Audit</a></li><li><a href="#services">Research &amp; Strategy</a></li><li><a href="/brand-identity-el-paso">Brand Identity</a></li><li><a href="/video-production-el-paso">Video Production</a></li><li><a href="/social-media-marketing-el-paso">Social Media &amp; Community</a></li><li><a href="https://primostudio.us" target="_blank" rel="noopener">Websites &amp; Software (Primo)</a></li><li><a href="#services">AI Cinematic Production</a></li><li><a href="#services">Paid Amplification</a></li></ul>
         </div>
         <div class="footer__col">
           <h4>Contact</h4>
@@ -2090,7 +2190,7 @@
     function initForm() {
       drawer = $('#inquireDrawer'); backdrop = $('#inquireBackdrop');
       var form = $('#inquireForm'), inner = $('.drawer__inner', drawer);
-      d.addEventListener('click', function (e) { var t = e.target.closest('[data-inquire]'); if (!t) return; e.preventDefault(); closeMenu(); openDrawer(); });
+      d.addEventListener('click', function (e) { var t = e.target.closest('[data-inquire]'); if (!t) return; e.preventDefault(); closeMenu(); var of = t.getAttribute('data-offer'), g = form.elements.goal; if (g && (!g.value || g.value === g.__of)) { g.value = of ? 'I\'m interested in: ' + of + '. ' : ''; g.__of = g.value; } openDrawer(); });
       $('#inquireClose').addEventListener('click', closeDrawer);
       backdrop.addEventListener('click', closeDrawer);
       var ENDPOINT = 'https://script.google.com/macros/s/AKfycby_FcqUjJIuyfwG6ZnxvOLqeETVAW6NBGGya7YUYJfKe0I3FifQwPO8vGfwm3Vlhiov5g/exec';
