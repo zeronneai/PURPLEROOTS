@@ -126,7 +126,7 @@ h1 em{font-family:var(--f-s);font-weight:400;font-style:italic;letter-spacing:-.
   <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1699397478369874&amp;ev=PageView&amp;noscript=1" /></noscript>
   <nav class="nav">
     <a href="/" aria-label="Purple Roots"><img src="/assets/media/chatgpt-image-jul-27-2026-11-23-45-am-m0hfjz-white-h120.webp" alt="Purple Roots" width="120" height="24" /></a>
-    <div class="nav__r"><a class="nav__lang" href="/es/firmar">ES</a><a class="hide-s" href="https://wa.me/19152343655" target="_blank" rel="noopener">WhatsApp</a></div>
+    <div class="nav__r"><a class="nav__lang" href="/es/firmar">ES</a><a class="hide-s" href="tel:+19152343655">(915) 234-3655</a></div>
   </nav>
   <main>
     <div class="wrap">
@@ -185,7 +185,7 @@ h1 em{font-family:var(--f-s);font-weight:400;font-style:italic;letter-spacing:-.
       </section>
 
       <p class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Your document is prepared in your browser. The signed copy is sent only to Purple Roots Agency.</span></p>
-      <p class="help">Need help signing? <a href="https://wa.me/19152343655" target="_blank" rel="noopener">Message us on WhatsApp</a></p>
+      <p class="help">Need help signing? <a href="mailto:p.rootsagency@gmail.com">Email us</a></p>
     </div>
   </main>
   <footer class="foot"><span>Purple Roots Agency · WestStar Tower, El Paso, TX</span><span><a href="/privacy">Privacy</a></span></footer>
@@ -194,7 +194,7 @@ h1 em{font-family:var(--f-s);font-weight:400;font-style:italic;letter-spacing:-.
     /* Where the signed copy is sent. Paste the web app URL of the "PRA Sign" Apps Script here.
        Empty = the signer still gets the PDF, but no copy is emailed. */
     var COPY_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz9VKCZ0oRuydS69YupDPbQ6odubb0ln7ZEPxgtM7zjn8Era6Zhd8VPtie72cjvEJNA/exec';
-    var T = {"lang": "en", "pad_hint": "Sign here with your finger or mouse", "pages": "pages", "page": "Page", "finish": "Sign and finish", "working": "Preparing your document", "sent": "A copy was sent to Purple Roots.", "notsent": "We could not send the copy to Purple Roots. Please download the PDF and send it to us on WhatsApp.", "e_file": "Please upload a PDF, JPG or PNG file.", "e_big": "That file is larger than 15 MB.", "e_read": "We could not open that file. If the PDF is password protected, remove the password and try again.", "e_name": "Please enter your full legal name.", "e_email": "Please enter a valid email.", "e_sig": "Please draw or type your signature.", "e_place": "Tap the document to place your signature at least once.", "e_consent": "Please check the box to agree to sign electronically.", "e_fail": "Something went wrong while signing. Please try again.", "c_title": "Signature Certificate", "c_doc": "Document", "c_hash": "Original file fingerprint (SHA-256)", "c_signer": "Signed by", "c_email": "Email", "c_co": "Business", "c_when": "Signed on", "c_ref": "Reference", "c_dev": "Device", "c_pages": "Signature placed on", "c_consent": "The signer agreed to sign this document electronically.", "c_foot": "Signed with the Purple Roots Agency e-signature page. purpleroots.agency", "c_sig": "Signature", "signed_sfx": "signed"};
+    var T = {"lang": "en", "pad_hint": "Sign here with your finger or mouse", "pages": "pages", "page": "Page", "finish": "Sign and finish", "working": "Preparing your document", "sent": "A copy was sent to Purple Roots.", "notsent": "We could not send the copy to Purple Roots. Please download the PDF and email it to us.", "e_file": "Please upload a PDF, JPG or PNG file.", "e_big": "That file is larger than 15 MB.", "e_read": "We could not open that file. If the PDF is password protected, remove the password and try again.", "e_name": "Please enter your full legal name.", "e_email": "Please enter a valid email.", "e_sig": "Please draw or type your signature.", "e_place": "Tap the document to place your signature at least once.", "e_consent": "Please check the box to agree to sign electronically.", "e_fail": "Something went wrong while signing. Please try again.", "c_title": "Signature Certificate", "c_doc": "Document", "c_hash": "Original file fingerprint (SHA-256)", "c_signer": "Signed by", "c_email": "Email", "c_co": "Business", "c_when": "Signed on", "c_ref": "Reference", "c_dev": "Device", "c_pages": "Signature placed on", "c_consent": "The signer agreed to sign this document electronically.", "c_foot": "Signed with the Purple Roots Agency e-signature page. purpleroots.agency", "c_sig": "Signature", "signed_sfx": "signed"};
     var MAX = 15 * 1024 * 1024, INK = '#1A3FB5';
     var d = document, $ = function (id) { return d.getElementById(id); };
     var st = { bytes: null, pdf: null, name: '', hash: '', pages: [], items: [], tool: 'sig', mode: 'draw', sig: null, drawn: false, busy: false, url: null };

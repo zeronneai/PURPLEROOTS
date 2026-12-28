@@ -126,7 +126,7 @@ h1 em{font-family:var(--f-s);font-weight:400;font-style:italic;letter-spacing:-.
   <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1699397478369874&amp;ev=PageView&amp;noscript=1" /></noscript>
   <nav class="nav">
     <a href="/es" aria-label="Purple Roots"><img src="/assets/media/chatgpt-image-jul-27-2026-11-23-45-am-m0hfjz-white-h120.webp" alt="Purple Roots" width="120" height="24" /></a>
-    <div class="nav__r"><a class="nav__lang" href="/sign">EN</a><a class="hide-s" href="https://wa.me/19152343655" target="_blank" rel="noopener">WhatsApp</a></div>
+    <div class="nav__r"><a class="nav__lang" href="/sign">EN</a><a class="hide-s" href="tel:+19152343655">(915) 234-3655</a></div>
   </nav>
   <main>
     <div class="wrap">
@@ -185,7 +185,7 @@ h1 em{font-family:var(--f-s);font-weight:400;font-style:italic;letter-spacing:-.
       </section>
 
       <p class="secure"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg><span>Tu documento se prepara en tu navegador. La copia firmada se envía únicamente a Purple Roots Agency.</span></p>
-      <p class="help">¿Necesitas ayuda para firmar? <a href="https://wa.me/19152343655" target="_blank" rel="noopener">Escríbenos por WhatsApp</a></p>
+      <p class="help">¿Necesitas ayuda para firmar? <a href="mailto:p.rootsagency@gmail.com">Escríbenos por correo</a></p>
     </div>
   </main>
   <footer class="foot"><span>Purple Roots Agency · WestStar Tower, El Paso, TX</span><span><a href="/es/privacidad">Privacidad</a></span></footer>
@@ -194,7 +194,7 @@ h1 em{font-family:var(--f-s);font-weight:400;font-style:italic;letter-spacing:-.
     /* Where the signed copy is sent. Paste the web app URL of the "PRA Sign" Apps Script here.
        Empty = the signer still gets the PDF, but no copy is emailed. */
     var COPY_ENDPOINT = 'https://script.google.com/macros/s/AKfycbz9VKCZ0oRuydS69YupDPbQ6odubb0ln7ZEPxgtM7zjn8Era6Zhd8VPtie72cjvEJNA/exec';
-    var T = {"lang": "es", "pad_hint": "Firma aquí con tu dedo o con el mouse", "pages": "páginas", "page": "Página", "finish": "Firmar y terminar", "working": "Preparando tu documento", "sent": "Se envió una copia a Purple Roots.", "notsent": "No pudimos enviar la copia a Purple Roots. Descarga el PDF y envíanoslo por WhatsApp.", "e_file": "Sube un archivo PDF, JPG o PNG.", "e_big": "Ese archivo pesa más de 15 MB.", "e_read": "No pudimos abrir ese archivo. Si el PDF tiene contraseña, quítasela e inténtalo de nuevo.", "e_name": "Escribe tu nombre legal completo.", "e_email": "Escribe un correo válido.", "e_sig": "Dibuja o escribe tu firma.", "e_place": "Toca el documento para colocar tu firma al menos una vez.", "e_consent": "Marca la casilla para aceptar firmar electrónicamente.", "e_fail": "Algo salió mal al firmar. Inténtalo de nuevo.", "c_title": "Certificado de firma", "c_doc": "Documento", "c_hash": "Huella del archivo original (SHA-256)", "c_signer": "Firmado por", "c_email": "Correo", "c_co": "Negocio", "c_when": "Fecha de firma", "c_ref": "Referencia", "c_dev": "Dispositivo", "c_pages": "Firma colocada en", "c_consent": "El firmante aceptó firmar este documento de forma electrónica.", "c_foot": "Firmado con la página de firma electrónica de Purple Roots Agency. purpleroots.agency", "c_sig": "Firma", "signed_sfx": "firmado"};
+    var T = {"lang": "es", "pad_hint": "Firma aquí con tu dedo o con el mouse", "pages": "páginas", "page": "Página", "finish": "Firmar y terminar", "working": "Preparando tu documento", "sent": "Se envió una copia a Purple Roots.", "notsent": "No pudimos enviar la copia a Purple Roots. Descarga el PDF y envíanoslo por correo.", "e_file": "Sube un archivo PDF, JPG o PNG.", "e_big": "Ese archivo pesa más de 15 MB.", "e_read": "No pudimos abrir ese archivo. Si el PDF tiene contraseña, quítasela e inténtalo de nuevo.", "e_name": "Escribe tu nombre legal completo.", "e_email": "Escribe un correo válido.", "e_sig": "Dibuja o escribe tu firma.", "e_place": "Toca el documento para colocar tu firma al menos una vez.", "e_consent": "Marca la casilla para aceptar firmar electrónicamente.", "e_fail": "Algo salió mal al firmar. Inténtalo de nuevo.", "c_title": "Certificado de firma", "c_doc": "Documento", "c_hash": "Huella del archivo original (SHA-256)", "c_signer": "Firmado por", "c_email": "Correo", "c_co": "Negocio", "c_when": "Fecha de firma", "c_ref": "Referencia", "c_dev": "Dispositivo", "c_pages": "Firma colocada en", "c_consent": "El firmante aceptó firmar este documento de forma electrónica.", "c_foot": "Firmado con la página de firma electrónica de Purple Roots Agency. purpleroots.agency", "c_sig": "Firma", "signed_sfx": "firmado"};
     var MAX = 15 * 1024 * 1024, INK = '#1A3FB5';
     var d = document, $ = function (id) { return d.getElementById(id); };
     var st = { bytes: null, pdf: null, name: '', hash: '', pages: [], items: [], tool: 'sig', mode: 'draw', sig: null, drawn: false, busy: false, url: null };
