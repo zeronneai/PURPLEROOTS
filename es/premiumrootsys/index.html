@@ -1,22 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Business Root Diagnostic | Purple Roots, El Paso, TX</title>
-  <meta name="description" content="Find out where your leads and money leak, and what to fix first. A paid diagnostic with a Money Map, a Root System Map and a 90-day plan." />
-  <link rel="canonical" href="https://purpleroots.agency/systems" />
-  <link rel="alternate" hreflang="en" href="https://purpleroots.agency/systems" />
-  <link rel="alternate" hreflang="es" href="https://purpleroots.agency/es/sistemas" />
-  <link rel="alternate" hreflang="x-default" href="https://purpleroots.agency/systems" />
+  <title>Premium Root System | Purple Roots, El Paso, TX</title>
+  <meta name="description" content="Etapa 3. Un motor que capta, da seguimiento y mide cada prospecto: Super Website, portal, GOD Mode dashboard y agentes con IA." />
+  <link rel="canonical" href="https://purpleroots.agency/es/premiumrootsys" />
+  <link rel="alternate" hreflang="en" href="https://purpleroots.agency/premiumrootsys" />
+  <link rel="alternate" hreflang="es" href="https://purpleroots.agency/es/premiumrootsys" />
+  <link rel="alternate" hreflang="x-default" href="https://purpleroots.agency/premiumrootsys" />
   <meta name="theme-color" content="#0B0A0D" />
 
   <!-- Open Graph / social preview -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Purple Roots" />
-  <meta property="og:title" content="Business Root Diagnostic | Purple Roots, El Paso, TX" />
-  <meta property="og:description" content="Find out where your leads and money leak, and what to fix first. A paid diagnostic with a Money Map, a Root System Map and a 90-day plan." />
-  <meta property="og:url" content="https://purpleroots.agency/systems" />
+  <meta property="og:title" content="Premium Root System | Purple Roots, El Paso, TX" />
+  <meta property="og:description" content="Etapa 3. Un motor que capta, da seguimiento y mide cada prospecto: Super Website, portal, GOD Mode dashboard y agentes con IA." />
+  <meta property="og:url" content="https://purpleroots.agency/es/premiumrootsys" />
+  <meta property="og:locale" content="es_MX" />
   <meta property="og:image" content="/assets/media/chatgpt-image-jul-27-2026-08-45-11-am-eahyth-w1200-h630.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -24,8 +25,8 @@
 
   <!-- Twitter / X card -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Business Root Diagnostic | Purple Roots, El Paso, TX" />
-  <meta name="twitter:description" content="Find out where your leads and money leak, and what to fix first. A paid diagnostic with a Money Map, a Root System Map and a 90-day plan." />
+  <meta name="twitter:title" content="Premium Root System | Purple Roots, El Paso, TX" />
+  <meta name="twitter:description" content="Etapa 3. Un motor que capta, da seguimiento y mide cada prospecto: Super Website, portal, GOD Mode dashboard y agentes con IA." />
   <meta name="twitter:image" content="/assets/media/chatgpt-image-jul-27-2026-08-45-11-am-eahyth-w1200-h630.jpg" />
 
   <!-- Structured data: ProfessionalService (single JSON-LD block) -->
@@ -33,9 +34,9 @@
 {
  "@context": "https://schema.org",
  "@type": "Service",
- "name": "Business Root Diagnostic",
- "description": "Find out where your leads and money leak, and what to fix first. A paid diagnostic with a Money Map, a Root System Map and a 90-day plan.",
- "url": "https://purpleroots.agency/systems",
+ "name": "Premium Root System",
+ "description": "Etapa 3. Un motor que capta, da seguimiento y mide cada prospecto: Super Website, portal, GOD Mode dashboard y agentes con IA.",
+ "url": "https://purpleroots.agency/es/premiumrootsys",
  "areaServed": "United States",
  "provider": {
   "@type": "ProfessionalService",
@@ -58,7 +59,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Josefin+Sans:wght@600;700&display=swap" rel="stylesheet" />
   <!-- only the hero video is preloaded; everything below the fold is lazy -->
-  <link rel="preload" as="image" fetchpriority="high" href="/assets/ai/hero-sys.webp" />
+  <link rel="preload" as="image" fetchpriority="high" href="/assets/ai/hero-prs.webp" />
 
   <!-- Motion libraries (CDN, deferred: they run before DOMContentLoaded, after parse) -->
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
@@ -719,6 +720,12 @@
       .marquee__group[aria-hidden="true"] { display: none; }
       .names { flex-wrap: wrap; justify-content: center; }
     }
+      /* Spanish page only */
+    .nav__links a { white-space: nowrap; }
+    @media (max-width: 1100px) {
+      .nav__links, .nav__right .btn { display: none; }
+      .nav__burger { display: block; }
+    }
 
     /* ---------- hero: loads straight in, no text effect ---------- */
     .hero__media { clip-path: none !important; }
@@ -952,6 +959,79 @@
     }
     .fmt__media--w { aspect-ratio: 16 / 10; }
     @media (max-width: 768px) { .fmt__grid { grid-template-columns: 1fr; } }
+    /* ---------- capabilities home + three stages ---------- */
+    .hero__title--c { font-size: clamp(42px, 8vw, 148px); line-height: .88; }
+    .hero__title--p { font-size: clamp(42px, 8.4vw, 156px); line-height: .88; }
+    .nav__links { gap: clamp(16px, 1.9vw, 34px); } .nav__links a { white-space: nowrap; }
+    .nav__links .n { display: inline-grid; place-items: center; width: 22px; height: 22px; margin-right: 8px; border-radius: 50%; border: 1px solid rgba(244,241,236,.4); font-size: 12px; font-weight: 700; line-height: 1; vertical-align: 1px; }
+    .nav__links a.is-here .n { background: var(--sun); border-color: var(--sun); color: var(--ink); } .nav__links a.is-here::after { transform: scaleX(1); }
+    .menu__links a { font-size: clamp(32px, 9vw, 60px); line-height: 1.08; } .menu__links .n { display: none; }
+    @media (max-width: 1240px) { .nav__links { display: none; } .nav__burger { display: block; } }
+    .about { padding: clamp(90px, 15vh, 180px) 0 clamp(50px, 8vh, 90px); }
+    .about__t { margin: 22px auto 0; max-width: 22em; text-align: center; font-family: var(--f-display); font-weight: 700; font-size: clamp(27px, 3.5vw, 60px); line-height: 1.1; letter-spacing: -.035em; text-wrap: balance; }
+    .about__t em { font-family: var(--f-serif); font-weight: 400; color: var(--accent); letter-spacing: -.01em; }
+    .about .eyebrow, .about .lede { justify-content: center; text-align: center; margin-inline: auto; } .about .lede { margin-top: 28px; max-width: 58ch; }
+    .orbs { list-style: none; margin: 0 auto; padding: 0; max-width: 1240px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(20px, 3.4vw, 60px); }
+    .orbs li { text-align: center; }
+    .orb { position: relative; display: grid; place-items: center; width: 100%; max-width: 360px; margin: 0 auto 24px; aspect-ratio: 1; border-radius: 50%; overflow: hidden; isolation: isolate; background: var(--ink-3); box-shadow: 0 0 0 1px var(--line-2), 0 40px 110px -50px rgba(155,90,255,.8); transition: box-shadow .5s var(--ease); }
+    .orb img, .orb video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 1.2s var(--ease); } .orb video { opacity: 0; transition: opacity .6s, transform 1.2s var(--ease); } .orb video.is-on { opacity: 1; }
+    .orb::after { content: ""; position: absolute; inset: 0; z-index: -1; background: rgba(11,10,13,.58); transition: background .5s; }
+    .orb b { padding: 0 9%; font-family: var(--f-display); font-weight: 800; font-size: clamp(27px, 2.9vw, 48px); line-height: .98; letter-spacing: -.035em; color: var(--bone); }
+    .orb b em { font-family: var(--f-serif); font-weight: 400; color: var(--sun); }
+    .orb:hover { box-shadow: 0 0 0 2px var(--sun), 0 40px 110px -50px rgba(209,255,19,.7); } .orb:hover img, .orb:hover video { transform: scale(1.06); } .orb:hover::after { background: rgba(11,10,13,.42); }
+    .orbs p { margin: 0 auto; max-width: 32ch; color: var(--fg-2); font-size: 16.5px; line-height: 1.55; }
+    .stg { padding: clamp(90px, 14vh, 170px) 0; background: radial-gradient(90% 60% at 30% 60%, #1d1424 0%, var(--ink) 70%); }
+    .pyr { list-style: none; margin: 0 auto; padding: 0; max-width: 1240px; display: grid; grid-auto-rows: 1fr; gap: 10px; }
+    .pyr li { display: grid; }
+    .pyr__a { position: relative; display: grid; grid-template-columns: minmax(300px, 43%) 1fr; gap: clamp(20px, 3.4vw, 60px); align-items: stretch; }
+    .pyr__tier { display: grid; align-items: end; justify-items: center; padding: 26px 0; text-align: center; transition: background .5s var(--ease), color .4s; font-family: var(--f-display); font-weight: 800; letter-spacing: -.03em; line-height: 1; font-size: clamp(20px, 1.9vw, 32px); color: #fff; }
+    .pyr li:nth-child(1) .pyr__tier { clip-path: polygon(50% 0, 50% 0, 66.667% 100%, 33.333% 100%); background: #C9A2FF; color: var(--ink); }
+    .pyr li:nth-child(2) .pyr__tier { clip-path: polygon(33.333% 0, 66.667% 0, 83.333% 100%, 16.667% 100%); background: #8B4DF0; align-items: center; }
+    .pyr li:nth-child(3) .pyr__tier { clip-path: polygon(16.667% 0, 83.333% 0, 100% 100%, 0 100%); background: #5A22B8; align-items: center; }
+    .pyr__a:hover .pyr__tier, .pyr__a:focus-visible .pyr__tier { background: var(--sun); color: var(--ink); }
+    .pyr__c { display: grid; align-content: center; justify-items: start; gap: 10px; padding: clamp(20px, 2.6vw, 36px) 0; border-top: 1px solid var(--line); }
+    .pyr__k { font-size: 15px; font-weight: 600; color: var(--sun); }
+    .pyr__n { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: clamp(27px, 2.9vw, 48px); line-height: 1; letter-spacing: -.035em; }
+    .pyr__n em { font-family: var(--f-serif); font-weight: 400; color: var(--accent); }
+    .pyr__p { margin: 0; max-width: 54ch; color: var(--fg-2); font-size: 16.5px; line-height: 1.5; }
+    .pyr__go { display: inline-flex; align-items: center; gap: 10px; margin-top: 4px; font-weight: 600; font-size: 16px; color: var(--fg); border-bottom: 1px solid var(--line-2); padding-bottom: 3px; transition: color .3s, border-color .3s; } .pyr__go svg { width: 16px; height: 16px; transition: transform .5s var(--ease); }
+    .pyr__a:hover .pyr__go { color: var(--sun); border-color: var(--sun); } .pyr__a:hover .pyr__go svg { transform: rotate(45deg); }
+    .diff { text-align: left !important; align-items: flex-start !important; } .diff .offer__list { margin-top: 6px; } .diff .offer__list li { font-size: 16px; color: var(--fg-2); }
+    .theme-bone .offer__list li::before { border-color: #6A2BD9; }
+    .hero__kicker { text-align: center; }
+    .past .offer:not(:has(.big)) { justify-content: center; }
+    .past .offer { gap: 14px; } .past__logo { height: 76px; display: grid; place-items: center; } .past__logo img { max-height: 76px; max-width: 170px; width: auto; filter: brightness(0) invert(1); }
+    .cinfo { list-style: none; margin: clamp(30px, 5vh, 48px) auto 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 34px; font-size: 16.5px; color: var(--fg-2); } .cinfo b { color: var(--fg); font-weight: 600; } .cinfo a { color: var(--fg); text-decoration: underline; text-decoration-color: var(--line-2); text-underline-offset: 4px; } .cinfo a:hover { color: var(--sun); }
+    /* level bar on every stage page */
+    .lvl { background: var(--ink-2); border-block: 1px solid var(--line); }
+    .lvl ol { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); }
+    .lvl a { position: relative; display: flex; align-items: center; justify-content: center; gap: 16px; padding: 24px 16px; min-height: 92px; color: var(--fg-2); transition: color .3s, background .3s; }
+    .lvl li + li a { border-left: 1px solid var(--line); } .lvl a:hover { color: var(--fg); background: rgba(244,241,236,.04); }
+    .lvl i { flex: none; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--line-2); font-style: normal; font-family: var(--f-display); font-weight: 800; font-size: 18px; }
+    .lvl span { display: grid; font-family: var(--f-display); font-weight: 700; font-size: clamp(16px, 1.3vw, 21px); letter-spacing: -.02em; line-height: 1.15; } .lvl small { font-family: var(--f-body); font-weight: 400; font-size: 14px; letter-spacing: 0; color: var(--fg-2); margin-bottom: 3px; }
+    .lvl [aria-current] { color: var(--fg); background: rgba(209,255,19,.07); } .lvl [aria-current] i { background: var(--sun); border-color: var(--sun); color: var(--ink); } .lvl [aria-current]::after { content: ""; position: absolute; inset: auto 0 -1px 0; height: 2px; background: var(--sun); }
+    .nxt { padding: clamp(70px, 11vh, 130px) 0; }
+    .nxt__a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: clamp(20px, 4vw, 60px); max-width: 1240px; margin: 0 auto; padding: clamp(28px, 4vw, 60px); border-radius: 26px; border: 1px solid var(--line-2); background: radial-gradient(90% 140% at 100% 0%, #32194f 0%, var(--ink-3) 62%); transition: border-color .4s; } .nxt__a:hover { border-color: var(--sun); }
+    .nxt__k { display: block; margin-bottom: 12px; font-size: 16px; font-weight: 600; color: var(--sun); } .nxt h2 { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: clamp(30px, 4vw, 66px); line-height: .98; letter-spacing: -.04em; } .nxt h2 em { font-family: var(--f-serif); font-weight: 400; color: var(--accent); }
+    .nxt p { margin: 16px 0 0; max-width: 56ch; color: var(--fg-2); } .nxt__o { width: clamp(64px, 7vw, 104px); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; background: var(--sun); color: var(--ink); transition: transform .6s var(--ease); } .nxt__o svg { width: 38%; height: 38%; } .nxt__a:hover .nxt__o { transform: rotate(45deg); }
+    /* deliverables + maps */
+    .dlv { list-style: none; margin: 0 auto; padding: 0; max-width: 1080px; } .dlv li { display: grid; grid-template-columns: 84px 1fr 1.15fr; gap: 24px; align-items: baseline; padding: clamp(22px, 3.2vh, 34px) 0; border-top: 1px solid var(--line-2); } .dlv li:last-child { border-bottom: 1px solid var(--line-2); }
+    .dlv b { font-family: var(--f-display); font-weight: 800; font-size: clamp(26px, 2.6vw, 42px); letter-spacing: -.04em; line-height: 1; color: var(--sun); } .dlv h3 { margin: 0; font-family: var(--f-display); font-weight: 700; font-size: clamp(22px, 2vw, 33px); line-height: 1.08; letter-spacing: -.03em; } .dlv p { margin: 0; color: var(--fg-2); }
+    .maps { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 1.6vw, 26px); max-width: 1240px; margin: 0 auto; } .maps figure { margin: 0; padding: clamp(22px, 2.8vw, 44px); border-radius: 26px; background: var(--ink-3); border: 1px solid var(--line); } .maps figcaption { margin-top: 20px; text-align: center; } .maps figcaption b { display: block; font-family: var(--f-display); font-weight: 800; font-size: clamp(21px, 1.7vw, 28px); letter-spacing: -.025em; } .maps figcaption span { color: var(--fg-2); font-size: 16px; } .maps svg { width: 100%; height: auto; } .maps text { font-family: var(--f-body); font-weight: 600; font-size: 15px; fill: #F4F1EC; } .maps .t2 { font-weight: 500; font-size: 13px; fill: rgba(244,241,236,.72); } .maps .leak { fill: #FF9F45; font-weight: 700; }
+    .maps .fl { animation: fl 2.2s linear infinite; } @keyframes fl { to { stroke-dashoffset: -28; } } @media (prefers-reduced-motion: reduce) { .maps .fl { animation: none; } }
+    .dept { counter-reset: d; } .dept .offer { align-items: flex-start; text-align: left; } .dept .offer h3 { font-size: clamp(20px, 1.6vw, 26px); }
+    @media (max-width: 900px) {
+      .orbs { grid-template-columns: 1fr; gap: 44px; } .orb { max-width: 270px; } .orb b { font-size: 34px; }
+      .dlv li { grid-template-columns: 44px 1fr; gap: 8px 14px; } .dlv p { grid-column: 2; } .maps { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 768px) {
+      .hero__title--c, .hero__title--p { font-size: clamp(38px, 12.4vw, 62px) !important; }
+      .about { padding: 64px 0 40px; } .stg, .nxt { padding: 64px 0; }
+      .pyr__a { grid-template-columns: 104px 1fr; gap: 16px; } .pyr__tier { font-size: 0; padding: 14px 0; } .pyr__tier b { font-size: 24px; } .pyr__c { padding: 22px 0; } .pyr__p { font-size: 15.5px; }
+      .lvl a { flex-direction: column; gap: 8px; padding: 16px 6px; text-align: center; } .lvl small { display: none; } .lvl span { font-size: 13.5px; } .lvl i { width: 34px; height: 34px; font-size: 16px; }
+      .nxt__a { grid-template-columns: 1fr; padding: 28px 22px; } .cinfo { flex-direction: column; align-items: center; gap: 10px; }
+    }
+    @media (min-width: 769px) { .pyr__tier b { font-weight: 800; } }
   </style>
   <script src="/assets/form-guard.js"></script>
   <!-- Vercel Web Analytics -->
@@ -978,7 +1058,7 @@
 </head>
 <body>
   <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1699397478369874&amp;ev=PageView&amp;noscript=1" /></noscript>
-  <a class="skip" href="#main">Skip to content</a>
+  <a class="skip" href="#main">Ir al contenido</a>
 
   <!-- Preloader (only rendered when html.is-loading; once per session) -->
   <div class="loader" id="loader" aria-hidden="true">
@@ -994,22 +1074,22 @@
 
   <!-- ===================== NAV ===================== -->
   <header class="nav" id="nav">
-    <a class="nav__logo" href="/" aria-label="Purple Roots, back to top"><img src="/assets/media/chatgpt-image-jul-27-2026-11-23-45-am-m0hfjz-white-h240.webp" alt="Purple Roots" width="150" height="30" /></a>
-    <nav aria-label="Primary">
-      <ul class="nav__links"><li><a href="#offers">Diagnostic</a></li><li><a href="#system">The system</a></li><li><a href="#built">Software</a></li><li><a href="#results">Results</a></li><li><a href="#faq">FAQ</a></li></ul>
+    <a class="nav__logo" href="/es" aria-label="Purple Roots, volver arriba"><img src="/assets/media/chatgpt-image-jul-27-2026-11-23-45-am-m0hfjz-white-h240.webp" alt="Purple Roots" width="150" height="30" /></a>
+    <nav aria-label="Principal">
+      <ul class="nav__links"><li><a href="/es/aiclonelaunch"><span class="n">1</span>AI Clone Launch</a></li><li><a href="/es/bsrootdiagnostic"><span class="n">2</span>Business Root Diagnostic</a></li><li><a href="/es/premiumrootsys" class="is-here" aria-current="page"><span class="n">3</span>Premium Root System</a></li><li><a href="/es#case-studies">Resultados</a></li></ul>
     </nav>
     <div class="nav__right">
-      <a class="lang" href="/es/sistemas" hreflang="es" lang="es" aria-label="Ver el sitio en español">ES</a>
-      <a class="btn btn--primary btn--sm" href="#contact" data-inquire data-offer="Business Root Diagnostic" data-magnetic><span class="btn__label"><span data-t="Apply">Apply</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <button class="nav__burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
+      <a class="lang" href="/premiumrootsys" hreflang="en" lang="en" aria-label="View the site in English">EN</a>
+      <a class="btn btn--primary btn--sm" href="#contact" data-inquire data-offer="Premium Root System" data-magnetic><span class="btn__label"><span data-t="Hablemos">Hablemos</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <button class="nav__burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span></button>
     </div>
   </header>
   <div class="menu" id="menu" aria-hidden="true">
-    <ul class="menu__links"><li><a href="#offers">Diagnostic</a></li><li><a href="#system">The system</a></li><li><a href="#built">Software</a></li><li><a href="#results">Results</a></li><li><a href="#faq">FAQ</a></li></ul>
+    <ul class="menu__links"><li><a href="/es">Inicio</a></li><li><a href="/es/aiclonelaunch"><span class="n">1</span>AI Clone Launch</a></li><li><a href="/es/bsrootdiagnostic"><span class="n">2</span>Business Root Diagnostic</a></li><li><a href="/es/premiumrootsys" class="is-here" aria-current="page"><span class="n">3</span>Premium Root System</a></li><li><a href="/es#case-studies">Resultados</a></li></ul>
     <div class="menu__foot">
-      <a class="btn btn--primary" href="#contact" data-inquire data-offer="Business Root Diagnostic" data-magnetic><span class="btn__label"><span data-t="Apply">Apply</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <a class="lang" href="/es/sistemas" hreflang="es" lang="es" aria-label="Ver el sitio en español">ES</a>
-      <p class="eyebrow">WestStar Tower · Downtown El Paso, TX</p>
+      <a class="btn btn--primary" href="#contact" data-inquire data-offer="Premium Root System" data-magnetic><span class="btn__label"><span data-t="Hablemos">Hablemos</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <a class="lang" href="/premiumrootsys" hreflang="en" lang="en" aria-label="View the site in English">EN</a>
+      <p class="eyebrow">WestStar Tower · Centro de El Paso, TX</p>
     </div>
   </div>
 
@@ -1018,84 +1098,84 @@
     <section class="hero theme-dark" id="hero" aria-label="Purple Roots">
       <div class="hero__pin">
         <div class="hero__media" data-cursor="play">
-          <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="/assets/ai/hero-sys.webp">
-            <source media="(max-width: 768px)" src="/assets/ai/hero-sys.mp4" type="video/mp4" />
-            <source src="/assets/ai/hero-sys.mp4" type="video/mp4" />
+          <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="/assets/ai/hero-prs.webp">
+            <source media="(max-width: 768px)" src="/assets/ai/hero-prs.mp4" type="video/mp4" />
+            <source src="/assets/ai/hero-prs.mp4" type="video/mp4" />
           </video>
           <div class="hero__shade"></div>
-          <button class="reel-btn" type="button" data-play data-full="/assets/software/torque.mp4" data-poster="/assets/ai/hero-sys.webp" data-title="Software"><span class="sr-only">Watch software we have built</span></button>
+          <button class="reel-btn" type="button" data-play data-full="/assets/software/torque.mp4" data-poster="/assets/ai/hero-prs.webp" data-title="Software"><span class="sr-only">Mira software que hemos hecho</span></button>
         </div>
         <div class="hero__center">
-          <p class="hero__kicker">Business Root Diagnostic</p>
-          <h1 class="hero__title hero__title--s">Know what to <em>fix</em> first.</h1>
-          <p class="hero__sub">The Business Root Diagnostic maps how money moves through your business, shows you where it leaks, and hands you a 90-day plan. Then you fix it, or we build and run the system that fixes it.</p>
-          <div class="hero__actions"><a class="btn btn--primary btn--hero" href="#contact" data-inquire data-offer="Business Root Diagnostic" data-magnetic><span class="btn__label"><span data-t="Apply for a Diagnostic">Apply for a Diagnostic</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><div class="hero__more"><a class="btn btn--ghost btn--sm" href="#offers" data-magnetic><span class="btn__label"><span data-t="What you get">What you get</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="btn btn--ghost btn--sm" href="#system" data-magnetic><span class="btn__label"><span data-t="The full system">The full system</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></div>
+          <p class="hero__kicker">Etapa 3 · Premium Root System</p>
+          <h1 class="hero__title hero__title--p">Un motor.<br />Cada <em>prospecto</em>.</h1>
+          <p class="hero__sub">Para negocios establecidos con el marketing por todos lados. Un solo motor capta, da seguimiento y mide cada prospecto, para que por fin sepas qué funciona y lo puedas crecer.</p>
+          <div class="hero__actions"><a class="btn btn--primary btn--hero" href="#contact" data-inquire data-offer="Premium Root System" data-magnetic><span class="btn__label"><span data-t="Hablemos de tu sistema">Hablemos de tu sistema</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><div class="hero__more"><a class="btn btn--ghost btn--sm" href="#offers" data-magnetic><span class="btn__label"><span data-t="Qué incluye">Qué incluye</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><a class="btn btn--ghost btn--sm" href="#built" data-magnetic><span class="btn__label"><span data-t="Lo que hemos hecho">Lo que hemos hecho</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></div>
         </div>
       </div>
     </section>
 
-    <section class="pains theme-bone" id="problem"><div class="wrap"><div class="c-head"><p class="eyebrow">The real problem</p><h2 class="h-l" data-split>Why your marketing feels <em>exhausting</em>.</h2></div><ul class="cards "><li class="offer" data-fade><h3>Good leads go cold.</h3><p>They come in, but nobody has time to follow up fast.</p></li><li class="offer" data-fade><h3>Nothing talks to each other.</h3><p>A website, a CRM, a chat widget and an agency, each on its own island.</p></li><li class="offer" data-fade><h3>You can’t see what worked.</h3><p>Money goes out every month and nobody can tell you which part of it paid off.</p></li><li class="offer" data-fade><h3>You are the glue.</h3><p>You run the company and you are also the full-time sales team.</p></li></ul><p class="turn" data-fade>Most agencies skip this part and guess. <em>We don’t.</em></p></div></section>
-    <section class="offers theme-dark" id="offers"><div class="wrap"><div class="c-head"><p class="eyebrow">Start here</p><h2 class="h-l" data-split>Find the leak before you <em>spend</em> more.</h2><p class="lede" data-fade>A paid diagnostic. We work from your real numbers, not opinions.</p></div>
-      <div class="offer offer--lead" style="grid-template-columns:1fr"><div class="offer__copy" style="max-width:900px;margin:0 auto;width:100%"><p class="offer__step">Paid diagnostic</p><h3 class="offer__name">Business Root <em>Diagnostic</em></h3><ul class="offer__list"><li>Your real numbers, pulled together<span>Traffic, leads, calls, close rates and average deal size.</span></li><li>Root interview<span>30 to 45 minutes with you, to understand how the business really runs.</span></li><li>Money Map<span>One page that shows where every dollar comes in and where it leaks.</span></li><li>Root System Map<span>Before and after: how your leads and your money should flow.</span></li><li>90-day plan<span>A simple list of what to fix, ranked by dollar impact.</span></li></ul><a class="btn btn--primary btn--hero" href="#contact" data-inquire data-offer="Business Root Diagnostic" data-magnetic><span class="btn__label"><span data-t="Apply for a Diagnostic">Apply for a Diagnostic</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></div>
-      <div class="offer gua" data-fade><h3>Keep the plan <em>either way</em>.</h3><p>Take it and do it yourself, or hire us to build the Premium Root System for you.</p><p>You walk away knowing exactly what to do next.</p></div></div></section>
-
-    <section class="method theme-dark" id="process" aria-label="How it works"><div class="method__pin">
+    <nav class="lvl" aria-label="Las tres etapas"><ol><li><a href="/es/aiclonelaunch"><i>1</i><span><small>Que te vean</small>AI Clone Launch</span></a></li><li><a href="/es/bsrootdiagnostic"><i>2</i><span><small>Encuentra la fuga</small>Business Root Diagnostic</span></a></li><li><a href="/es/premiumrootsys" aria-current="page"><i>3</i><span><small>Opera el sistema</small>Premium Root System</span></a></li></ol></nav>
+    <section class="pains theme-bone" id="problem"><div class="wrap"><div class="c-head"><p class="eyebrow">El problema real</p><h2 class="h-l" data-split>Por qué tu marketing te tiene <em>agotado</em>.</h2></div><ul class="cards "><li class="offer" data-fade><h3>Los buenos prospectos se enfrían.</h3><p>Llegan, pero nadie tiene tiempo de contestarles rápido.</p></li><li class="offer" data-fade><h3>Nada se habla con nada.</h3><p>Una página, un CRM, un chat y una agencia, cada quien por su lado.</p></li><li class="offer" data-fade><h3>No ves qué funcionó.</h3><p>Cada mes sale dinero y nadie te dice qué parte sí dejó.</p></li><li class="offer" data-fade><h3>Todo depende de ti.</h3><p>Llevas la empresa y además eres todo el equipo de ventas.</p></li></ul><p class="turn" data-fade>No necesitas más herramientas. Necesitas que trabajen como <em>una sola</em>.</p></div></section>
+    <section class="offers theme-dark" id="offers"><div class="wrap"><div class="c-head"><p class="eyebrow">Qué incluye</p><h2 class="h-l" data-split>Cuatro partes. Un <em>sistema</em>.</h2><p class="lede" data-fade>Lo diseñamos, lo hacemos y lo operamos. Un solo equipo responde por todo.</p></div><ul class="cards "><li class="offer" data-fade id="super-website"><h3>Super Website</h3><p>Convierte visitas en prospectos. No es un folleto digital.</p></li><li class="offer" data-fade><h3>Portal a la medida</h3><p>Tus clientes y tu equipo entran a un solo lugar, hecho a tu forma de trabajar.</p></li><li class="offer" data-fade><h3>GOD Mode Dashboard</h3><p>Clics, prospectos, llamadas y ventas, por origen, en una pantalla.</p></li><li class="offer" data-fade><h3>Agentes y empleados con IA</h3><p>Un departamento de marketing completo con IA, a toda hora.</p></li></ul></div></section>
+    <section class="res theme-dark" id="system" style="padding-top:0"><div class="wrap"><div class="c-head"><p class="eyebrow">Tu equipo con IA</p><h2 class="h-l" data-split>Un <em>departamento</em> de marketing completo.</h2><p class="lede" data-fade>No solo te decimos cómo crecer. Hacemos y operamos el sistema que tu negocio necesita, sin contratar más gente ni grabar contenido.</p></div><ul class="cards cards--3 dept"><li class="offer" data-fade><h3>Tráfico y prospección</h3><p>Encuentra prospectos nuevos e inicia la conversación.</p></li><li class="offer" data-fade><h3>Seguimiento y citas</h3><p>Le contesta a cada prospecto en minutos y agenda la cita.</p></li><li class="offer" data-fade><h3>Contenido y redes</h3><p>Planea, escribe y publica tus videos y textos cada semana.</p></li><li class="offer" data-fade><h3>Mantenimiento de página y embudos</h3><p>Mantiene tu página y tus embudos al día, rápidos y funcionando.</p></li><li class="offer" data-fade><h3>Análisis y reportes GOD Mode</h3><p>Te muestra qué llegó, de dónde y en qué terminó.</p></li><li class="offer" data-fade><h3>Soporte y preguntas</h3><p>Contesta las dudas de tus clientes de día y de noche.</p></li></ul></div></section>
+    <section class="method theme-dark" id="process" aria-label="Cómo funciona"><div class="method__pin">
       <svg class="method__svg" id="methodSvg" aria-hidden="true"></svg>
-      <div class="method__head method__head--c"><p class="eyebrow">How it works</p><h2 class="h-l" data-split>From guessing to a <em>plan</em>.</h2><p class="lede" data-fade>Four steps, and you know what to do next.</p></div>
-      <ol class="steps" id="steps"><li class="step"><span class="step__node" aria-hidden="true"></span><span class="step__num">01</span><span class="step__kicker">Step 1</span><h3 class="step__title"><em>Apply</em></h3><p class="step__body">Tell us about your business. We talk for 15 minutes to see if it makes sense.</p></li><li class="step"><span class="step__node" aria-hidden="true"></span><span class="step__num">02</span><span class="step__kicker">Step 2</span><h3 class="step__title">We pull your <em>numbers</em></h3><p class="step__body">Traffic, leads, calls, close rates and average deal size.</p></li><li class="step"><span class="step__node" aria-hidden="true"></span><span class="step__num">03</span><span class="step__kicker">Step 3</span><h3 class="step__title">We <em>map</em> it</h3><p class="step__body">A 30 to 45 minute interview, your Money Map and your Root System Map.</p></li><li class="step"><span class="step__node" aria-hidden="true"></span><span class="step__num">04</span><span class="step__kicker">Step 4</span><h3 class="step__title">You get the <em>plan</em></h3><p class="step__body">We walk you through the maps and the 90-day plan on a results call.</p></li></ol></div></section>
+      <div class="method__head method__head--c"><p class="eyebrow">Cómo funciona</p><h2 class="h-l" data-split>Lo hacemos. Lo <em>operamos</em>.</h2><p class="lede" data-fade>La primera versión normalmente sale en 60 a 90 días, según el alcance.</p></div>
+      <ol class="steps" id="steps"><li class="step"><span class="step__node" aria-hidden="true"></span><span class="step__num">01</span><span class="step__kicker">Paso 1</span><h3 class="step__title">Lo <em>mapeamos</em></h3><p class="step__body">Partimos de tu Business Root Diagnostic, para hacer lo que necesitas y nada más.</p></li><li class="step"><span class="step__node" aria-hidden="true"></span><span class="step__num">02</span><span class="step__kicker">Paso 2</span><h3 class="step__title">Lo <em>hacemos</em></h3><p class="step__body">Página, portal, panel y agentes, conectados desde el primer día.</p></li><li class="step"><span class="step__node" aria-hidden="true"></span><span class="step__num">03</span><span class="step__kicker">Paso 3</span><h3 class="step__title">Lo <em>lanzamos</em></h3><p class="step__body">Te movemos al sistema, probamos cada paso y capacitamos a tu equipo.</p></li><li class="step"><span class="step__node" aria-hidden="true"></span><span class="step__num">04</span><span class="step__kicker">Paso 4</span><h3 class="step__title">Lo <em>operamos</em></h3><p class="step__body">Vemos los números y seguimos mejorando lo que funciona.</p></li></ol></div></section>
+    <section class="fmt theme-dark" id="built"><div class="wrap"><div class="c-head"><p class="eyebrow">Software</p><h2 class="h-l" data-split>Lo que hemos <em>hecho</em>.</h2></div><ul class="fmt__grid"><li class="fmt__card"><button class="fmt__media fmt__media--w" type="button" data-play data-full="/assets/software/torque.mp4" data-poster="/assets/software/torque.jpg" data-title="Torque Baseball" data-orient="h" data-cursor="play" aria-label="Ver: Torque Baseball"><img src="/assets/software/torque.jpg" alt="" loading="lazy" decoding="async" /><video muted loop playsinline preload="none" data-src="/assets/software/torque-sm.mp4" aria-hidden="true"></video><span class="fmt__tag">Software</span></button><div class="fmt__txt"><h3>Torque Baseball</h3><p>Membresías, pagos, entrada con QR y panel para el dueño.</p></div></li><li class="fmt__card"><button class="fmt__media fmt__media--w" type="button" data-play data-full="/assets/software/tippin.mp4" data-poster="/assets/software/tippin.jpg" data-title="Tippin’ Cowgirl" data-orient="h" data-cursor="play" aria-label="Ver: Tippin’ Cowgirl"><img src="/assets/software/tippin.jpg" alt="" loading="lazy" decoding="async" /><video muted loop playsinline preload="none" data-src="/assets/software/tippin-sm.mp4" aria-hidden="true"></video><span class="fmt__tag">Software</span></button><div class="fmt__txt"><h3>Tippin’ Cowgirl</h3><p>Tienda en línea para armar tu sombrero.</p></div></li><li class="fmt__card"><button class="fmt__media fmt__media--w" type="button" data-play data-full="/assets/software/molon.mp4" data-poster="/assets/software/molon.jpg" data-title="Molon Labe Firearms" data-orient="h" data-cursor="play" aria-label="Ver: Molon Labe Firearms"><img src="/assets/software/molon.jpg" alt="" loading="lazy" decoding="async" /><video muted loop playsinline preload="none" data-src="/assets/software/molon-sm.mp4" aria-hidden="true"></video><span class="fmt__tag">Software</span></button><div class="fmt__txt"><h3>Molon Labe Firearms</h3><p>Showroom, plataforma de venta y portal de administración.</p></div></li></ul></div></section>
+    <section class="res theme-dark" id="results" style="padding-top:0"><div class="wrap"><div class="c-head"><p class="eyebrow">Pruebas</p><h2 class="h-l" data-split>El Toro <em>Law</em>.</h2><p class="lede" data-fade>Un despacho de abogados de accidentes. Hicimos la marca, la página y el contenido, y manejamos su comunidad. Sin anuncios pagados.</p></div><ul class="cards cards--3"><li class="offer" data-fade><h3>Ingresos</h3><span class="big">$700K+</span><p>en los primeros 4 meses</p></li><li class="offer" data-fade><h3>Anuncios pagados</h3><span class="big">$0</span><p>todo fue orgánico</p></li><li class="offer" data-fade><h3>Meses</h3><span class="big">4</span><p>del rebrand al resultado</p></li></ul></div></section>
+    <section class="fit theme-bone" id="honest"><div class="wrap"><div class="c-head"><p class="eyebrow">Honestidad</p><h2 class="h-l" data-split>¿Somos para <em>ti</em>?</h2></div><div class="grid fit__cols"><div class="fit__col" data-fade><h3>No es para ti si</h3><ul><li>Vas empezando y todavía no tienes oferta ni pruebas</li><li>Buscas magia que nunca tengas que tocar</li><li>Quieres andar manejando a una docena de proveedores</li></ul></div><div class="fit__col fit__col--yes" data-fade><h3>Es para ti si</h3><ul><li>Tienes un negocio local establecido</li><li>Ya vendes $500K al año o más</li><li>Quieres crecer sin armar un equipo grande de marketing</li><li>Te gustan los sistemas, que te hablen claro y los números reales</li></ul></div></div></div></section>
+<section class="faqs theme-dark" id="faq"><div class="wrap"><div class="faqs__in"><div class="c-head"><p class="eyebrow">Preguntas</p><h2 class="h-l" data-split>Lo que nos <em>preguntan</em>.</h2></div><details><summary>¿Reemplaza a mi equipo o a mi agencia?</summary><p>A veces. Algunos clientes nos usan como todo su motor de marketing. Otros se quedan con quien maneja sus anuncios o con alguien interno, y nosotros hacemos y operamos el sistema que usan.</p></details><details><summary>¿Necesito el diagnóstico primero?</summary><p>En la mayoría de los casos, sí. Nos dice qué hacer, para que no pagues por partes que no necesitas.</p></details><details><summary>¿Cuánto tarda?</summary><p>La primera versión normalmente sale en 60 a 90 días, según el alcance.</p></details><details><summary>¿Trabajan fuera de El Paso?</summary><p>Sí. Empezamos en El Paso y trabajamos con clientes en todo Estados Unidos.</p></details></div></div></section>
 
-    <section class="res theme-dark" id="system"><div class="wrap"><div class="c-head"><p class="eyebrow">What comes after</p><h2 class="h-l" data-split>The Premium Root <em>System</em>.</h2><p class="lede" data-fade>When you’re ready to stop duct-taping tools and vendors together, we design it, build it and run it. One team owns the whole system.</p></div><ul class="cards cards--3"><li class="offer" data-fade><h3>Super Website</h3><p>Turns visitors into leads. Not a digital brochure.</p></li><li class="offer" data-fade><h3>Client Portal</h3><p>Working with you feels simple and premium.</p></li><li class="offer" data-fade><h3>GOD Mode Dashboard</h3><p>Clicks, leads, calls and sales, by source, on one screen.</p></li><li class="offer" data-fade><h3>AI Follow-Up Sales Agent</h3><p>Answers every new lead within minutes and keeps following up, 24/7.</p></li><li class="offer" data-fade><h3>AI Outbound Prospector</h3><p>Starts conversations with new prospects.</p></li><li class="offer" data-fade><h3>AI Content and Social Manager</h3><p>Posts your videos and captions every week.</p></li></ul></div></section>
-    <section class="fmt theme-dark" id="built" style="padding-top:0"><div class="wrap"><div class="c-head"><p class="eyebrow">Software</p><h2 class="h-l" data-split>What we have <em>built</em>.</h2></div><ul class="fmt__grid"><li class="fmt__card"><button class="fmt__media fmt__media--w" type="button" data-play data-full="/assets/software/torque.mp4" data-poster="/assets/software/torque.jpg" data-title="Torque Baseball" data-orient="h" data-cursor="play" aria-label="Watch: Torque Baseball"><img src="/assets/software/torque.jpg" alt="" loading="lazy" decoding="async" /><video muted loop playsinline preload="none" data-src="/assets/software/torque-sm.mp4" aria-hidden="true"></video><span class="fmt__tag">Software</span></button><div class="fmt__txt"><h3>Torque Baseball</h3><p>Memberships, payments, QR check-in and an owner dashboard.</p></div></li><li class="fmt__card"><button class="fmt__media fmt__media--w" type="button" data-play data-full="/assets/software/tippin.mp4" data-poster="/assets/software/tippin.jpg" data-title="Tippin’ Cowgirl" data-orient="h" data-cursor="play" aria-label="Watch: Tippin’ Cowgirl"><img src="/assets/software/tippin.jpg" alt="" loading="lazy" decoding="async" /><video muted loop playsinline preload="none" data-src="/assets/software/tippin-sm.mp4" aria-hidden="true"></video><span class="fmt__tag">Software</span></button><div class="fmt__txt"><h3>Tippin’ Cowgirl</h3><p>Online store with a custom hat builder.</p></div></li><li class="fmt__card"><button class="fmt__media fmt__media--w" type="button" data-play data-full="/assets/software/molon.mp4" data-poster="/assets/software/molon.jpg" data-title="Molon Labe Firearms" data-orient="h" data-cursor="play" aria-label="Watch: Molon Labe Firearms"><img src="/assets/software/molon.jpg" alt="" loading="lazy" decoding="async" /><video muted loop playsinline preload="none" data-src="/assets/software/molon-sm.mp4" aria-hidden="true"></video><span class="fmt__tag">Software</span></button><div class="fmt__txt"><h3>Molon Labe Firearms</h3><p>Showroom, sales platform and admin portal.</p></div></li></ul></div></section>
-    <section class="res theme-dark" id="results" style="padding-top:0"><div class="wrap"><div class="c-head"><p class="eyebrow">Proof</p><h2 class="h-l" data-split>El Toro <em>Law</em>.</h2><p class="lede" data-fade>An injury law firm. We built the brand, a new website and the content, and ran their community. No paid ads.</p></div><ul class="cards cards--3"><li class="offer" data-fade><h3>Client revenue</h3><span class="big">$700K+</span><p>in the first 4 months</p></li><li class="offer" data-fade><h3>Paid ads</h3><span class="big">$0</span><p>all of it organic</p></li><li class="offer" data-fade><h3>Months</h3><span class="big">4</span><p>from rebrand to result</p></li></ul></div></section>
-    <section class="fit theme-bone" id="honest"><div class="wrap"><div class="c-head"><p class="eyebrow">Honesty</p><h2 class="h-l" data-split>Are we the right <em>fit</em>?</h2></div><div class="grid fit__cols"><div class="fit__col" data-fade><h3>Not a fit if</h3><ul><li>You are brand new, with no offer or proof yet</li><li>You want magic you never have to touch</li><li>You want to manage a dozen separate vendors</li></ul></div><div class="fit__col fit__col--yes" data-fade><h3>A good fit if</h3><ul><li>You run an established local business</li><li>You already do $500K a year or more</li><li>You want to grow without building a big marketing team</li><li>You like systems, straight feedback and real numbers</li></ul></div></div></div></section>
-<section class="faqs theme-dark" id="faq"><div class="wrap"><div class="faqs__in"><div class="c-head"><p class="eyebrow">FAQ</p><h2 class="h-l" data-split>What owners <em>ask</em> us.</h2></div><details><summary>Will this replace my team or my agency?</summary><p>Sometimes. Some clients use us as their whole marketing engine. Others keep a media buyer or an in-house person, and we build and run the system they work in.</p></details><details><summary>Do I have to hire you after the diagnostic?</summary><p>No. The plan is yours. Plenty of it you can do on your own.</p></details><details><summary>How long does the full system take?</summary><p>The first version usually rolls out over 60 to 90 days, depending on scope.</p></details><details><summary>Do you work outside El Paso?</summary><p>Yes. We started in El Paso and work with clients across the U.S.</p></details></div></div></section>
-
-    <section class="final theme-dark" id="contact" aria-label="Your turn">
+    <section class="nxt theme-dark" aria-label="¿Aún no sabes? Regresa a la Etapa 2"><div class="wrap"><a class="nxt__a" href="/es/bsrootdiagnostic" data-fade><div><span class="nxt__k">¿Aún no sabes? Regresa a la Etapa 2</span><h2>Business Root <em>Diagnostic</em></h2><p>Descubre qué arreglar antes de construir algo.</p></div><span class="nxt__o"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></span></a></div></section>
+    <section class="final theme-dark" id="contact" aria-label="Tu turno">
       <div class="final__bg" aria-hidden="true"><video muted loop playsinline preload="none" data-lazy-bg data-src="/assets/ai/hero-sys.mp4" poster="/assets/ai/hero-sys.webp"></video></div>
-      <div class="final__inner"><p class="eyebrow">Your turn</p><h2 class="final__title" data-split style="margin-top:22px">You don’t need another tip. You need a <em>system</em>.</h2><p class="lede final__lede" data-fade>Tell us where things are breaking. We look at where you are and tell you straight if the diagnostic makes sense.</p>
-        <div class="final__actions" data-fade><a class="btn btn--primary btn--hero" href="#contact" data-inquire data-offer="Business Root Diagnostic" data-magnetic><span class="btn__label"><span data-t="Apply for a Diagnostic">Apply for a Diagnostic</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><p class="eyebrow final__cap">El Paso, TX · It starts with a 15-minute call</p></div>
+      <div class="final__inner"><p class="eyebrow">Tu turno</p><h2 class="final__title" data-split style="margin-top:22px">No necesitas otro consejo. Necesitas un <em>sistema</em>.</h2><p class="lede final__lede" data-fade>Cuéntanos de tu negocio. Vemos dónde estás y te decimos claro si esta es tu etapa.</p>
+        <div class="final__actions" data-fade><a class="btn btn--primary btn--hero" href="#contact" data-inquire data-offer="Premium Root System" data-magnetic><span class="btn__label"><span data-t="Hablemos de tu sistema">Hablemos de tu sistema</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><p class="eyebrow final__cap">El Paso, TX · Todo empieza con una llamada de 15 minutos</p></div>
     </section>
 
   </main>
 
   <!-- ===================== FOOTER ===================== -->
-  <footer class="footer" aria-label="Footer">
+  <footer class="footer" aria-label="Pie de página">
     <div class="wrap">
       <div class="grid footer__cols">
-        <p class="footer__tag">One system, <em>one team</em>.</p>
+        <p class="footer__tag">Creatividad humana. Impulso con <em>IA</em>.</p>
         <div class="footer__col footer__col--wide">
-          <h4>Offices</h4>
+          <h4>Oficinas</h4>
           <p>WestStar Tower<br />601 N Mesa St, Suite 1440<br />Downtown El Paso, TX 79901</p>
-          <h4 class="footer__svc-h">Services</h4>
-          <ul><li><a href="#offers">Business Root Diagnostic</a></li><li><a href="#system">Premium Root System</a></li><li><a href="/">AI video content</a></li><li><a href="/software-development-el-paso">Software</a></li><li><a href="/web-design-el-paso">Websites</a></li></ul>
+          <h4 class="footer__svc-h">Las tres etapas</h4>
+          <ul><li><a href="/es/aiclonelaunch">AI Clone Launch</a></li><li><a href="/es/bsrootdiagnostic">Business Root Diagnostic</a></li><li><a href="/es/premiumrootsys">Premium Root System</a></li></ul>
         </div>
         <div class="footer__col">
-          <h4>Contact</h4>
+          <h4>Contacto</h4>
           <ul>
-            <li><a href="https://wa.me/19152343655?text=I%20want%20to%20grow%20my%20brand" target="_blank" rel="noopener">WhatsApp</a></li>
-            <li><a href="#contact" data-inquire>Start a project</a></li>
+            <li><a href="https://wa.me/19152343655?text=Hola%2C%20me%20interesa%20hacer%20crecer%20mi%20marca" target="_blank" rel="noopener">WhatsApp</a></li>
+            <li><a href="#contact" data-inquire>Inicia un proyecto</a></li>
+            <li><a href="mailto:p.rootsagency@gmail.com">Escríbenos</a></li>
+            <li><a href="tel:+19152343655">(915) 234-3655</a></li>
             <li><a href="https://www.instagram.com/purpleroots.agency" target="_blank" rel="noopener">Instagram</a></li>
           </ul>
         </div>
         <div class="footer__col">
-          <h4>Navigate</h4>
-          <ul><li><a href="#offers">Diagnostic</a></li><li><a href="#system">The system</a></li><li><a href="#built">Software</a></li><li><a href="#results">Results</a></li><li><a href="#faq">FAQ</a></li><li><a href="/payment">Client payment</a></li></ul>
+          <h4>Navegación</h4>
+          <ul><li><a href="/es#services">Qué hacemos</a></li><li><a href="/es#process">Las tres etapas</a></li><li><a href="/es#why">Por qué Purple Roots</a></li><li><a href="/es#case-studies">Resultados</a></li><li><a href="/es/pago">Pago de clientes</a></li></ul>
         </div>
       </div>
     </div>
     <p class="footer__word" id="footerWord" aria-label="Purple Roots">Purple Roots</p>
     <div class="footer__bar">
-      <p>&copy; 2026 Purple Roots Agency · <a href="/privacy">Privacy</a> · <a href="/sms-terms">SMS Terms</a></p>
-      <p>El Paso · Las Cruces · Juarez · United States</p>
+      <p>&copy; 2026 Purple Roots Agency · <a href="/es/privacidad">Privacidad</a> · <a href="/es/terminos-sms">Términos de SMS</a></p>
+      <p>El Paso · Las Cruces · Juárez · Estados Unidos</p>
     </div>
   </footer>
 
   <!-- ===================== PLAYER (lightbox) ===================== -->
-  <div class="player" id="player" role="dialog" aria-modal="true" aria-label="Video player" aria-hidden="true">
+  <div class="player" id="player" role="dialog" aria-modal="true" aria-label="Reproductor de video" aria-hidden="true">
     <div class="player__stage">
       <div class="player__bar">
         <span class="player__title" id="playerTitle"></span>
-        <button class="player__close" id="playerClose" type="button" aria-label="Close video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+        <button class="player__close" id="playerClose" type="button" aria-label="Cerrar video"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
       </div>
       <video id="playerVideo" controls playsinline preload="none"></video>
     </div>
@@ -1104,29 +1184,29 @@
   <!-- ===================== INQUIRY DRAWER (form -> Apps Script) ===================== -->
   <div id="inquireBackdrop" class="drawer-bg" hidden></div>
   <aside id="inquireDrawer" class="drawer" role="dialog" aria-modal="true" aria-labelledby="inquireTitle" hidden>
-    <button class="drawer__close" id="inquireClose" type="button" aria-label="Close form"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+    <button class="drawer__close" id="inquireClose" type="button" aria-label="Cerrar formulario"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
     <div class="drawer__inner">
-      <p class="eyebrow">Business Root Diagnostic</p>
-      <h2 class="drawer__title" id="inquireTitle">Let’s find the <em>leak</em>.</h2>
-      <p class="drawer__sub">Tell us what is breaking in your sales. We’ll contact you to set a 15-minute call.</p>
+      <p class="eyebrow">Premium Root System</p>
+      <h2 class="drawer__title" id="inquireTitle">Hagamos tu <em>sistema</em>.</h2>
+      <p class="drawer__sub">Cuéntanos de tu negocio. Te contactamos para encontrar una hora.</p>
       <!-- JS POSTs to the Apps Script endpoint. action/method are the no-JS fallback only. -->
       <form id="inquireForm" class="form" novalidate>
         <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0" />
-        <label class="field"><span>Name</span><input type="text" name="name" required autocomplete="name" placeholder="Your name" /></label>
-        <label class="field"><span>Company Name</span><input type="text" name="company" required autocomplete="organization" placeholder="Company name" /></label>
-        <label class="field"><span>Phone</span><input type="tel" name="phone" required autocomplete="tel" placeholder="Phone number" /></label>
-        <label class="field"><span>Email</span><input type="email" name="email" required autocomplete="email" placeholder="you@company.com" /></label>
-        <label class="field"><span>What is the biggest problem in your sales right now?</span><textarea name="goal" rows="4" required></textarea></label>
+        <label class="field"><span>Nombre</span><input type="text" name="name" required autocomplete="name" placeholder="Tu nombre" /></label>
+        <label class="field"><span>Empresa</span><input type="text" name="company" required autocomplete="organization" placeholder="Nombre de tu empresa" /></label>
+        <label class="field"><span>Teléfono</span><input type="tel" name="phone" required autocomplete="tel" placeholder="Número de teléfono" /></label>
+        <label class="field"><span>Correo electrónico</span><input type="email" name="email" required autocomplete="email" placeholder="tu@empresa.com" /></label>
+        <label class="field"><span>¿Cuál es el problema más grande de tus ventas hoy?</span><textarea name="goal" rows="4" required></textarea></label>
         <div id="inquireSms"></div>
         <div class="cf-box" id="inquireCf"></div>
-        <button class="btn btn--primary" type="submit"><span class="btn__label"><span data-t="Apply for a Diagnostic">Apply for a Diagnostic</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></button>
-        <p class="form__note">We usually reply within one business day.</p>
+        <button class="btn btn--primary" type="submit"><span class="btn__label"><span data-t="Hablemos de tu sistema">Hablemos de tu sistema</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></button>
+        <p class="form__note">Normalmente respondemos en un día hábil.</p>
       </form>
     </div>
   </aside>
 
   <!-- Floating WhatsApp -->
-  <a class="wa" href="https://wa.me/19152343655?text=I%20want%20to%20grow%20my%20brand" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <a class="wa" href="https://wa.me/19152343655?text=Hola%2C%20me%20interesa%20hacer%20crecer%20mi%20marca" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
     <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 4C9.9 4 4.9 9 4.9 15.14c0 2.17.64 4.19 1.73 5.9L4.6 28l7.16-1.98a11.1 11.1 0 0 0 4.28.86h.01c6.14 0 11.14-5 11.14-11.14C27.19 9 22.18 4 16.04 4Zm0 20.4h-.01c-1.36 0-2.7-.37-3.86-1.06l-.28-.16-4.25 1.18 1.13-4.14-.18-.29a9.16 9.16 0 0 1-1.4-4.88c0-5.06 4.12-9.18 9.19-9.18 2.45 0 4.76.96 6.49 2.69a9.11 9.11 0 0 1 2.69 6.5c0 5.06-4.12 9.18-9.18 9.18Zm5.04-6.88c-.28-.14-1.63-.8-1.88-.9-.25-.09-.44-.14-.62.14-.18.28-.71.9-.87 1.08-.16.18-.32.2-.6.07-.28-.14-1.17-.43-2.22-1.37-.82-.73-1.38-1.63-1.54-1.91-.16-.28-.02-.43.12-.57.13-.12.28-.32.42-.48.14-.16.18-.28.28-.46.09-.18.05-.35-.02-.49-.07-.14-.62-1.5-.85-2.05-.22-.53-.45-.46-.62-.47l-.53-.01c-.18 0-.48.07-.73.35-.25.28-.96.94-.96 2.3 0 1.36.98 2.67 1.12 2.85.14.18 1.93 2.95 4.68 4.14.65.28 1.16.45 1.56.58.65.21 1.25.18 1.72.11.52-.08 1.63-.67 1.86-1.31.23-.64.23-1.19.16-1.31-.07-.12-.25-.19-.53-.33Z"/></svg>
   </a>
   <script>
@@ -1199,7 +1279,7 @@
     function closeMenu() {
       if (!menu || !menu.classList.contains('is-open')) return;
       menu.classList.remove('is-open'); menu.setAttribute('aria-hidden', 'true');
-      burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Open menu');
+      burger.setAttribute('aria-expanded', 'false'); burger.setAttribute('aria-label', 'Abrir menú');
       startScroll(); html.style.overflow = '';
     }
     function initNav() {
@@ -1217,7 +1297,7 @@
         var open = !menu.classList.contains('is-open');
         if (!open) return closeMenu();
         menu.classList.add('is-open'); menu.setAttribute('aria-hidden', 'false');
-        burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Close menu');
+        burger.setAttribute('aria-expanded', 'true'); burger.setAttribute('aria-label', 'Cerrar menú');
         stopScroll(); html.style.overflow = 'hidden';
       });
       $$('a', menu).forEach(function (a) { a.addEventListener('click', closeMenu); });
@@ -1251,7 +1331,7 @@
         var area = e.target.closest('[data-cursor]'), link = e.target.closest('a, button, input, textarea, label');
         c.classList.remove('is-label', 'is-link');
         if (area && (!link || area.contains(link))) {
-          label.textContent = area.getAttribute('data-cursor') === 'view' ? 'VIEW' : 'PLAY'; c.classList.add('is-label');
+          label.textContent = area.getAttribute('data-cursor') === 'view' ? 'VER' : 'VER'; c.classList.add('is-label');
         } else if (link && !link.disabled) { label.textContent = ''; c.classList.add('is-link'); }
       });
     }
@@ -1415,7 +1495,7 @@
       if (!svg || isMobile()) return;
       var NS = 'http://www.w3.org/2000/svg';
       var segs = [
-        { from: '#offers', to: '#process', toEdge: 'top' },
+        { from: '#system', to: '#process', toEdge: 'top' },
         { from: '#faq', to: '#contact', toEdge: 'bottom' }
       ];
       var built = [];
@@ -1532,12 +1612,12 @@
     function svgEl(tag, attrs) { var e = d.createElementNS('http://www.w3.org/2000/svg', tag); for (var k in attrs) e.setAttribute(k, attrs[k]); return e; }
     function chartDots(n) {
       var cols = Math.ceil(Math.sqrt(n * 1.9)), rows = Math.ceil(n / cols), gap = 10;
-      var s = svgEl('svg', { viewBox: '0 0 ' + (cols * gap) + ' ' + (rows * gap), role: 'img', 'aria-label': n + ' units' });
+      var s = svgEl('svg', { viewBox: '0 0 ' + (cols * gap) + ' ' + (rows * gap), role: 'img', 'aria-label': n + ' unidades' });
       for (var k = 0; k < n; k++) s.appendChild(svgEl('circle', { cx: (k % cols) * gap + 5, cy: Math.floor(k / cols) * gap + 5, r: 2.4, fill: 'currentColor', class: 'u' }));
       return s;
     }
     function chartRatio(inv, out) {
-      var s = svgEl('svg', { viewBox: '0 0 100 14', preserveAspectRatio: 'none', role: 'img', 'aria-label': 'investment vs outcome' });
+      var s = svgEl('svg', { viewBox: '0 0 100 14', preserveAspectRatio: 'none', role: 'img', 'aria-label': 'inversión frente a resultado' });
       s.appendChild(svgEl('rect', { x: 0, y: 4, width: 100, height: 6, fill: 'currentColor', opacity: 0.16 }));
       s.appendChild(svgEl('rect', { x: 0, y: 4, width: 100, height: 6, fill: 'currentColor', opacity: 0.5, class: 'bar-out' }));
       s.appendChild(svgEl('rect', { x: 0, y: 2, width: Math.max(0.8, inv / out * 100).toFixed(2), height: 10, fill: 'currentColor', class: 'bar-in' }));
@@ -1547,7 +1627,7 @@
       var W = 100, H = 58, px = 4, top = 12, base = H - 12, n = points.length;
       var xs = points.map(function (p, i) { return px + i / (n - 1) * (W - px * 2); }), ys = points.map(function (p) { return base - p * (base - top); });
       var pts = xs.map(function (x, i) { return x.toFixed(2) + ' ' + ys[i].toFixed(2); });
-      var s = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'chart--area', role: 'img', 'aria-label': aria || ('Revenue climbing to ' + label + ' over 4 months with $0 paid spend') });
+      var s = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, class: 'chart--area', role: 'img', 'aria-label': aria || ('Ingresos que suben a ' + label + ' en 4 meses con $0 en publicidad') });
       var gid = 'ag' + Math.random().toString(36).slice(2, 7), defs = svgEl('defs', {}), lg = svgEl('linearGradient', { id: gid, x1: 0, y1: 0, x2: 0, y2: 1 });
       lg.appendChild(svgEl('stop', { offset: 0, 'stop-color': 'currentColor', 'stop-opacity': 0.34 })); lg.appendChild(svgEl('stop', { offset: 1, 'stop-color': 'currentColor', 'stop-opacity': 0.02 }));
       defs.appendChild(lg); s.appendChild(defs);
@@ -1665,12 +1745,12 @@
     function initForm() {
       drawer = $('#inquireDrawer'); backdrop = $('#inquireBackdrop');
       var form = $('#inquireForm'), inner = $('.drawer__inner', drawer);
-      d.addEventListener('click', function (e) { var t = e.target.closest('[data-inquire]'); if (!t) return; e.preventDefault(); closeMenu(); var of = t.getAttribute('data-offer'), g = form.elements.goal; if (g && (!g.value || g.value === g.__of)) { g.value = of ? 'I\'m interested in: ' + of + '. ' : ''; g.__of = g.value; } openDrawer(); });
+      d.addEventListener('click', function (e) { var t = e.target.closest('[data-inquire]'); if (!t) return; e.preventDefault(); closeMenu(); var of = t.getAttribute('data-offer'), g = form.elements.goal; if (g && (!g.value || g.value === g.__of)) { g.value = of ? 'Me interesa: ' + of + '. ' : ''; g.__of = g.value; } openDrawer(); });
       $('#inquireClose').addEventListener('click', closeDrawer);
       backdrop.addEventListener('click', closeDrawer);
       var ENDPOINT = 'https://script.google.com/macros/s/AKfycby_FcqUjJIuyfwG6ZnxvOLqeETVAW6NBGGya7YUYJfKe0I3FifQwPO8vGfwm3Vlhiov5g/exec';
-      var guard = window.PRGuard ? window.PRGuard.mount(d.getElementById('inquireCf'), 'en') : null;
-      var sms = window.PRGuard && window.PRGuard.consent ? window.PRGuard.consent(d.getElementById('inquireSms'), 'en') : null;
+      var guard = window.PRGuard ? window.PRGuard.mount(d.getElementById('inquireCf'), 'es') : null;
+      var sms = window.PRGuard && window.PRGuard.consent ? window.PRGuard.consent(d.getElementById('inquireSms'), 'es') : null;
       form.addEventListener('submit', function (e) {
         e.preventDefault();
         var btn = form.querySelector('button[type="submit"]'), prev = form.querySelector('.form__error'); if (prev) prev.remove();
@@ -1679,14 +1759,14 @@
         var empty = fields.filter(function (f) { return !(form.elements[f].value || '').trim(); })[0];
         if (empty) {
           var err = d.createElement('p'); err.className = 'form__error'; err.setAttribute('role', 'alert');
-          err.textContent = 'Please fill in every field so we can do our best work for you.';
+          err.textContent = 'Completa todos los campos para que podamos ofrecerte la mejor propuesta.';
           btn.insertAdjacentElement('afterend', err); form.elements[empty].focus(); return;
         }
         var showErr = function (msg) { var er = d.createElement('p'); er.className = 'form__error'; er.setAttribute('role', 'alert'); er.textContent = msg; btn.insertAdjacentElement('afterend', er); };
         var val = function (n) { return (form.elements[n].value || '').trim(); };
-        if (window.PRGuard) { var gErr = window.PRGuard.check({ name: val('name'), biz: val('company'), email: val('email'), phone: val('phone'), msg: val('goal') }, 'en'); if (gErr) { showErr(gErr); return; } }
+        if (window.PRGuard) { var gErr = window.PRGuard.check({ name: val('name'), biz: val('company'), email: val('email'), phone: val('phone'), msg: val('goal') }, 'es'); if (gErr) { showErr(gErr); return; } }
         var label = btn.querySelector('.btn__label > span'), was = label.textContent;
-        btn.disabled = true; label.textContent = 'Sending'; label.setAttribute('data-t', 'Sending');
+        btn.disabled = true; label.textContent = 'Enviando'; label.setAttribute('data-t', 'Enviando');
         var fd = new FormData(form); if (sms) sms.append(fd); fd.append('k', 'pra26'); fd.append('t', String(Math.round(performance.now())));
         fd.append('form', 'contact'); fd.append('biz', val('company')); fd.append('msg', val('goal'));
         if (window.PRTrack) window.PRTrack.append(fd);
@@ -1696,15 +1776,15 @@
           return fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', body: fd });
         }).then(function () {
           if (window.PRTrack) window.PRTrack.lead('contact');
-          inner.innerHTML = '<p class="eyebrow">Received</p><h2 class="drawer__title">Thanks, we\'ll be <em>in touch</em>.</h2>' +
-            '<p class="drawer__sub">Your inquiry is on its way. We\'ll reach out shortly.</p>' +
-            '<button type="button" class="btn btn--primary" id="inquireDone" style="margin-top:32px"><span class="btn__label"><span data-t="Close">Close</span></span></button>';
+          inner.innerHTML = '<p class="eyebrow">Recibido</p><h2 class="drawer__title">Gracias, estaremos <em>en contacto</em>.</h2>' +
+            '<p class="drawer__sub">Recibimos tu solicitud. Te contactaremos muy pronto.</p>' +
+            '<button type="button" class="btn btn--primary" id="inquireDone" style="margin-top:32px"><span class="btn__label"><span data-t="Cerrar">Cerrar</span></span></button>';
           var done = d.getElementById('inquireDone'); if (done) done.addEventListener('click', closeDrawer);
         }).catch(function (x) {
           if (x === 'nocf') return;
           btn.disabled = false; label.textContent = was; label.setAttribute('data-t', was);
           var err = d.createElement('p'); err.className = 'form__error'; err.setAttribute('role', 'alert');
-          err.textContent = 'Something went wrong. Please try again.'; btn.insertAdjacentElement('afterend', err);
+          err.textContent = 'Ocurrió un error. Inténtalo de nuevo.'; btn.insertAdjacentElement('afterend', err);
         });
       });
     }
@@ -1814,5 +1894,13 @@
       v.addEventListener('ended', reveal);
     })();
 </script>
+  <script>
+  /* circles on the home page: play the preview while it is on screen (desktop pointers only) */
+  (function () { try {
+    if (!('IntersectionObserver' in window) || !matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { var v = e.target; if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; var p = v.play(); if (p && p.then) p.then(function () { v.classList.add('is-on'); }).catch(function () {}); } else v.pause(); }); }, { threshold: .25 });
+    document.querySelectorAll('.orb video').forEach(function (v) { io.observe(v); });
+  } catch (e) {} })();
+  </script>
 </body>
 </html>

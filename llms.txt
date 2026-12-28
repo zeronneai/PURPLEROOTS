@@ -1,6 +1,6 @@
 # Purple Roots Agency
 
-> Purple Roots Agency is an AI video and software company based in El Paso, Texas. Its main offer is the AI Clone Launch: the owner sends one video and gets an AI clone plus 13 finished videos (1 explainer and 12 short videos) for ads and social media. For established businesses it also offers the Business Root Diagnostic and the Premium Root System.
+> Purple Roots Agency is an AI consultancy based in El Paso, Texas. It combines human expertise, strategic insight and AI to uncover business opportunities, eliminate inefficiencies and drive profitability. It works in three stages: AI Clone Launch, Business Root Diagnostic and Premium Root System.
 
 ## About
 
@@ -13,11 +13,11 @@
 - Track record: 100+ brands served, 250+ projects shipped, $21M+ generated for clients
 - Service area: El Paso, TX; Las Cruces, NM; Juarez, MX; serving clients across the US
 
-## Offers
+## The three stages
 
-1. AI Clone Launch (https://purpleroots.agency/): for business owners who need video but hate filming. Includes the AI clone, 1 explainer video, 12 short videos, scripts, hooks and calls to action. Target delivery: 7 days after intake.
-2. Business Root Diagnostic (https://purpleroots.agency/systems): paid diagnostic with the business's real numbers, an owner interview, a Money Map, a Root System Map and a 90-day plan ranked by dollar impact.
-3. Premium Root System (https://purpleroots.agency/systems#system): Super Website, client portal, GOD Mode dashboard and AI agents that follow up with every lead.
+1. AI Clone Launch (https://purpleroots.agency/aiclonelaunch): for business owners who need video but hate being on camera. Includes strategy, the AI clone, 1 sales video (VSL), 12 short videos, scripts, hooks and calls to action. Target delivery: 7 days after intake.
+2. Business Root Diagnostic (https://purpleroots.agency/bsrootdiagnostic): business audit and data pull, a 30 to 45 minute Root Interview, a Money Map with bottleneck analysis, a Root System Map (current vs ideal) and a results review call with a 90-day plan ranked by dollar impact.
+3. Premium Root System (https://purpleroots.agency/premiumrootsys): for established businesses. A Super Website, custom portal, GOD Mode dashboard and AI agents that work as a marketing department: prospecting, lead follow-up, content, website maintenance, reporting and support. Built and run by Purple Roots.
 
 ## Services
 
