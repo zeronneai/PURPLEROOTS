@@ -966,7 +966,8 @@
     .nav__links .n { display: inline-grid; place-items: center; width: 22px; height: 22px; margin-right: 8px; border-radius: 50%; border: 1px solid rgba(244,241,236,.4); font-size: 12px; font-weight: 700; line-height: 1; vertical-align: 1px; }
     .nav__links a.is-here .n { background: var(--sun); border-color: var(--sun); color: var(--ink); } .nav__links a.is-here::after { transform: scaleX(1); }
     .menu__links a { font-size: clamp(32px, 9vw, 60px); line-height: 1.08; } .menu__links .n { display: none; }
-    @media (max-width: 1240px) { .nav__links { display: none; } .nav__burger { display: block; } }
+    @media (max-width: 1640px) { .nav__links { gap: 18px; } .nav__links a { font-size: 14.5px; } .nav__links .n { width: 20px; height: 20px; margin-right: 6px; } }
+    @media (max-width: 1330px) { .nav__links { display: none; } .nav__burger { display: block; } }
     .about { padding: clamp(90px, 15vh, 180px) 0 clamp(50px, 8vh, 90px); }
     .about__t { margin: 22px auto 0; max-width: 22em; text-align: center; font-family: var(--f-display); font-weight: 700; font-size: clamp(27px, 3.5vw, 60px); line-height: 1.1; letter-spacing: -.035em; text-wrap: balance; }
     .about__t em { font-family: var(--f-serif); font-weight: 400; color: var(--accent); letter-spacing: -.01em; }
@@ -997,6 +998,14 @@
     .pyr__go { display: inline-flex; align-items: center; gap: 10px; margin-top: 4px; font-weight: 600; font-size: 16px; color: var(--fg); border-bottom: 1px solid var(--line-2); padding-bottom: 3px; transition: color .3s, border-color .3s; } .pyr__go svg { width: 16px; height: 16px; transition: transform .5s var(--ease); }
     .pyr__a:hover .pyr__go { color: var(--sun); border-color: var(--sun); } .pyr__a:hover .pyr__go svg { transform: rotate(45deg); }
     .diff { text-align: left !important; align-items: flex-start !important; } .diff .offer__list { margin-top: 6px; } .diff .offer__list li { font-size: 16px; color: var(--fg-2); }
+    /* video production */
+    .vband { padding: 0 0 clamp(70px, 11vh, 130px); } .vband__a { position: relative; isolation: isolate; overflow: hidden; display: grid; align-content: end; justify-items: start; gap: 14px; min-height: clamp(340px, 50vh, 560px); padding: clamp(24px, 3.4vw, 56px); border-radius: 30px; background: var(--ink-3); text-decoration: none; color: var(--bone); }
+    .vband__a img, .vband__a video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; transition: transform 1.2s var(--ease); } .vband__a video { opacity: 0; transition: opacity .6s; } .vband__a video.is-on { opacity: 1; } .vband__a::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(0deg, rgba(11,10,13,.9), rgba(11,10,13,.25) 75%); } .vband__a:hover img { transform: scale(1.03); }
+    .vband__k { color: var(--sun); font-weight: 600; font-size: 16px; } .vband h2 { margin: 0; font-family: var(--f-display); font-weight: 800; font-size: clamp(38px, 5.6vw, 96px); line-height: .94; letter-spacing: -.045em; } .vband h2 em { font-family: var(--f-serif); font-weight: 400; color: var(--accent); } .vband p { margin: 0; max-width: 52ch; color: rgba(244,241,236,.86); } .vband .pyr__go { margin-top: 8px; }
+    .vcs { list-style: none; margin: 0 auto; padding: 0; max-width: 1240px; display: grid; gap: clamp(44px, 8vh, 96px); } .vc { display: grid; grid-template-columns: 1.35fr 1fr; gap: clamp(24px, 4vw, 72px); align-items: center; } .vc:nth-child(even) { grid-template-columns: 1fr 1.35fr; } .vc:nth-child(even) .fmt__media { order: 2; }
+    .vc .fmt__media img, .vc .fmt__media video { object-position: 50% 30%; }
+    .vc__k { display: block; color: var(--sun); font-weight: 600; font-size: 16px; } .vc h3 { margin: 6px 0 18px; font-family: var(--f-display); font-weight: 800; font-size: clamp(26px, 2.4vw, 40px); letter-spacing: -.03em; line-height: 1.02; } .vc .big { display: block; font-family: var(--f-display); font-weight: 800; font-size: clamp(58px, 7.4vw, 124px); letter-spacing: -.055em; line-height: .9; color: var(--bone); } .vc__i b { display: block; margin: 12px 0 14px; font-size: 18px; font-weight: 600; } .vc__i p { margin: 0; max-width: 42ch; color: var(--fg-2); }
+    @media (max-width: 900px) { .vc, .vc:nth-child(even) { grid-template-columns: 1fr; } .vc:nth-child(even) .fmt__media { order: 0; } .vc__i { text-align: center; } .vc__i p { margin-inline: auto; } .vbr { grid-template-columns: 1fr !important; } }
     .theme-bone .offer__list li::before { border-color: #6A2BD9; }
     .hero__kicker { text-align: center; }
     .past .offer:not(:has(.big)) { justify-content: center; }
@@ -1076,7 +1085,7 @@
   <header class="nav" id="nav">
     <a class="nav__logo" href="/es" aria-label="Purple Roots, volver arriba"><img src="/assets/media/chatgpt-image-jul-27-2026-11-23-45-am-m0hfjz-white-h240.webp" alt="Purple Roots" width="150" height="30" /></a>
     <nav aria-label="Principal">
-      <ul class="nav__links"><li><a href="/es/aiclonelaunch"><span class="n">1</span>AI Clone Launch</a></li><li><a href="/es/bsrootdiagnostic" class="is-here" aria-current="page"><span class="n">2</span>Business Root Diagnostic</a></li><li><a href="/es/premiumrootsys"><span class="n">3</span>Premium Root System</a></li><li><a href="/es#case-studies">Resultados</a></li></ul>
+      <ul class="nav__links"><li><a href="/es/aiclonelaunch"><span class="n">1</span>AI Clone Launch</a></li><li><a href="/es/bsrootdiagnostic" class="is-here" aria-current="page"><span class="n">2</span>Business Root Diagnostic</a></li><li><a href="/es/premiumrootsys"><span class="n">3</span>Premium Root System</a></li><li><a href="/es/produccion-de-video-el-paso">Producción de video</a></li></ul>
     </nav>
     <div class="nav__right">
       <a class="lang" href="/bsrootdiagnostic" hreflang="en" lang="en" aria-label="View the site in English">EN</a>
@@ -1085,7 +1094,7 @@
     </div>
   </header>
   <div class="menu" id="menu" aria-hidden="true">
-    <ul class="menu__links"><li><a href="/es">Inicio</a></li><li><a href="/es/aiclonelaunch"><span class="n">1</span>AI Clone Launch</a></li><li><a href="/es/bsrootdiagnostic" class="is-here" aria-current="page"><span class="n">2</span>Business Root Diagnostic</a></li><li><a href="/es/premiumrootsys"><span class="n">3</span>Premium Root System</a></li><li><a href="/es#case-studies">Resultados</a></li></ul>
+    <ul class="menu__links"><li><a href="/es">Inicio</a></li><li><a href="/es/aiclonelaunch"><span class="n">1</span>AI Clone Launch</a></li><li><a href="/es/bsrootdiagnostic" class="is-here" aria-current="page"><span class="n">2</span>Business Root Diagnostic</a></li><li><a href="/es/premiumrootsys"><span class="n">3</span>Premium Root System</a></li><li><a href="/es/produccion-de-video-el-paso">Producción de video</a></li></ul>
     <div class="menu__foot">
       <a class="btn btn--primary" href="#contact" data-inquire data-offer="Business Root Diagnostic" data-magnetic><span class="btn__label"><span data-t="Aplicar">Aplicar</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <a class="lang" href="/bsrootdiagnostic" hreflang="en" lang="en" aria-label="View the site in English">EN</a>
@@ -1153,7 +1162,7 @@
         </div>
         <div class="footer__col">
           <h4>Navegación</h4>
-          <ul><li><a href="/es#services">Qué hacemos</a></li><li><a href="/es#process">Las tres etapas</a></li><li><a href="/es#why">Por qué Purple Roots</a></li><li><a href="/es#case-studies">Resultados</a></li><li><a href="/es/pago">Pago de clientes</a></li></ul>
+          <ul><li><a href="/es#services">Qué hacemos</a></li><li><a href="/es#process">Las tres etapas</a></li><li><a href="/es/produccion-de-video-el-paso">Producción de video</a></li><li><a href="/es#why">Por qué Purple Roots</a></li><li><a href="/es#case-studies">Resultados</a></li><li><a href="/es/pago">Pago de clientes</a></li></ul>
         </div>
       </div>
     </div>
@@ -1893,7 +1902,7 @@
   (function () { try {
     if (!('IntersectionObserver' in window) || !matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     var io = new IntersectionObserver(function (es) { es.forEach(function (e) { var v = e.target; if (e.isIntersecting) { if (!v.src) v.src = v.dataset.src; var p = v.play(); if (p && p.then) p.then(function () { v.classList.add('is-on'); }).catch(function () {}); } else v.pause(); }); }, { threshold: .25 });
-    document.querySelectorAll('.orb video').forEach(function (v) { io.observe(v); });
+    document.querySelectorAll('.orb video, .vband video').forEach(function (v) { io.observe(v); });
   } catch (e) {} })();
   </script>
 </body>
