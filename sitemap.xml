@@ -37,6 +37,24 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://purpleroots.agency/aicontent</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://purpleroots.agency/aicontent" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://purpleroots.agency/es/aicontent" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://purpleroots.agency/aicontent" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://purpleroots.agency/es/aicontent</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://purpleroots.agency/aicontent" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://purpleroots.agency/es/aicontent" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://purpleroots.agency/aicontent" />
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://purpleroots.agency/bsrootdiagnostic</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://purpleroots.agency/bsrootdiagnostic" />
     <xhtml:link rel="alternate" hreflang="es" href="https://purpleroots.agency/es/bsrootdiagnostic" />
