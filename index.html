@@ -186,7 +186,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=Josefin+Sans:wght@600;700&display=swap" rel="stylesheet" />
   <!-- only the hero video is preloaded; everything below the fold is lazy -->
-  <link rel="preload" as="image" fetchpriority="high" href="/assets/ai/hero-sys.webp" />
+  <link rel="preload" as="image" fetchpriority="high" href="/assets/ai/hero-film.webp" />
 
   <!-- Motion libraries (CDN, deferred: they run before DOMContentLoaded, after parse) -->
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
@@ -1187,6 +1187,14 @@
     .cursor, #roots { display: none !important; } [data-play], .hero__media .reel-btn { cursor: pointer; }
     .hero__title--one { font-size: clamp(34px, 5.35vw, 104px) !important; line-height: .96; white-space: nowrap; } .hero__title--one span { display: inline-block; }
     .hero__pin { height: 90vh; height: 90svh; }
+    /* boton para ver la pelicula completa con sonido */
+    .film-btn { display: inline-flex; align-items: center; gap: 12px; height: 54px; padding: 0 20px 0 7px; border-radius: 999px; border: 1px solid rgba(244,241,236,.34); background: rgba(11,10,13,.46); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); color: var(--bone); font-size: 16px; font-weight: 600; cursor: pointer; pointer-events: auto; transition: background .35s var(--ease), border-color .35s var(--ease); }
+    .film-btn__i { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; background: var(--bone); color: var(--ink); transition: background .35s var(--ease), transform .35s var(--ease); }
+    .film-btn__i svg { width: 18px; height: 18px; }
+    .film-btn__d { display: inline-flex; align-items: center; gap: 6px; font-size: 13.500px; font-weight: 500; color: rgba(244,241,236,.74); font-variant-numeric: tabular-nums; }
+    .film-btn__d svg { width: 16px; height: 16px; }
+    .film-btn:hover, .film-btn:focus-visible { background: rgba(11,10,13,.7); border-color: rgba(244,241,236,.7); }
+    .film-btn:hover .film-btn__i, .film-btn:focus-visible .film-btn__i { background: var(--sun); transform: scale(1.06); }
     .hero__down { position: absolute; left: 50%; bottom: 26px; z-index: 3; width: 54px; height: 54px; margin-left: -27px; display: grid; place-items: center; border-radius: 50%; border: 1px solid rgba(244,241,236,.5); background: rgba(11,10,13,.35); color: var(--bone); animation: dn 2.2s ease-in-out infinite; } .hero__down svg { width: 22px; height: 22px; } .hero__down:hover { background: var(--sun); border-color: var(--sun); color: var(--ink); } @keyframes dn { 0%, 100% { transform: none; box-shadow: 0 0 0 0 rgba(209,255,19,.45); } 50% { transform: translateY(8px); box-shadow: 0 0 0 14px rgba(209,255,19,0); } }
     .lang { color: var(--bone); letter-spacing: 0; padding: 0 4px; min-height: 44px; } .lang .gl { width: 21px; height: 21px; border-radius: 0; } .lang svg { width: 25px; }
     .hw { list-style: none; margin: 0 auto; padding: 0; max-width: 1240px; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); } .hw li { padding: 0 clamp(20px, 3vw, 52px); text-align: center; } .hw li + li { border-left: 1px solid var(--line-2); } .hw b { display: block; font-family: var(--f-display); font-weight: 800; font-size: clamp(76px, 9vw, 150px); line-height: .86; letter-spacing: -.05em; color: #8B4DF0; } .hw h3 { margin: 22px 0 12px; font-family: var(--f-display); font-weight: 800; font-size: clamp(27px, 2.6vw, 44px); line-height: 1; letter-spacing: -.035em; } .hw h3 em { font-family: var(--f-serif); font-weight: 400; color: var(--accent); } .hw p { margin: 0 auto; max-width: 34ch; color: var(--fg-2); font-size: 17px; line-height: 1.5; } .hw__o { margin-top: 34px; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
@@ -1286,18 +1294,18 @@
     <section class="hero theme-dark" id="hero" aria-label="Purple Roots">
       <div class="hero__pin">
         <div class="hero__media" data-cursor="play">
-          <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="/assets/ai/hero-sys.webp">
-            <source media="(max-width: 768px)" src="/assets/ai/hero-sys.mp4" type="video/mp4" />
-            <source src="/assets/ai/hero-sys.mp4" type="video/mp4" />
+          <video id="heroVideo" autoplay muted loop playsinline preload="auto" poster="/assets/ai/hero-film.webp">
+            <source media="(max-width: 768px) and (orientation: portrait)" src="/assets/ai/hero-film-m.mp4" type="video/mp4" />
+            <source src="/assets/ai/hero-film.mp4" type="video/mp4" />
           </video>
           <div class="hero__shade"></div>
-          <button class="reel-btn" type="button" data-play data-full="/assets/ai/pra-animated.mp4" data-poster="/assets/ai/hero-sys.webp" data-title="Purple Roots"><span class="sr-only">Watch the Purple Roots film with sound</span></button>
+          <button class="reel-btn" type="button" data-play data-full="/assets/ai/purple-roots-film.mp4" data-poster="/assets/ai/purple-roots-film.webp" data-title="Purple Roots"><span class="sr-only">Watch the Purple Roots film with sound</span></button>
         </div>
         <div class="hero__center">
           <p class="hero__kicker">A creative intelligence agency</p>
           <h1 class="hero__title hero__title--one"><span>Human creativity.</span> <span>AI <em>leverage</em>.</span></h1>
           <p class="hero__sub">We find where your business leaks time and money. Then we use AI to fix it, so you run smoother and keep more of what you make.</p>
-          <div class="hero__actions"><a class="btn btn--primary btn--hero" href="#contact" data-inquire data-offer="General" data-magnetic><span class="btn__label"><span data-t="Book a 15-minute call">Book a 15-minute call</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+          <div class="hero__actions"><a class="btn btn--primary btn--hero" href="#contact" data-inquire data-offer="General" data-magnetic><span class="btn__label"><span data-t="Book a 15-minute call">Book a 15-minute call</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a><button class="film-btn" type="button" data-play data-full="/assets/ai/purple-roots-film.mp4" data-poster="/assets/ai/purple-roots-film.webp" data-title="Purple Roots" aria-label="Watch the full film with sound, one minute"><span class="film-btn__i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.6v12.8a.9.9 0 0 0 1.370.77l10.300-6.400a.9.9 0 0 0 0-1.540L9.370 4.830A.9.9 0 0 0 8 5.600Z"/></svg></span><span class="film-btn__t">Watch the film</span><span class="film-btn__d">1:00<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500H4ZM15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a7.800 7.800 0 0 1 0 11"/></svg></span></button></div>
         </div><a class="hero__down" href="#about" aria-label="↓"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
       </div>
     </section>
@@ -1327,7 +1335,7 @@
       </div>
       </section>
     <section class="final theme-dark" id="contact" aria-label="Your turn">
-      <div class="final__bg" aria-hidden="true"><video muted loop playsinline preload="none" data-lazy-bg data-src="/assets/ai/hero-sys.mp4" poster="/assets/ai/hero-sys.webp"></video></div>
+      <div class="final__bg" aria-hidden="true"><video muted loop playsinline preload="none" data-lazy-bg data-src="/assets/ai/hero-film.mp4" poster="/assets/ai/hero-film.webp"></video></div>
       <div class="final__inner"><p class="eyebrow">Your turn</p><h2 class="final__title" data-split style="margin-top:22px">Let’s find your <em>leaks</em>.</h2><p class="lede final__lede" data-fade>On a 15-minute call we look at where you are and tell you which stage makes sense for you. If none of them do, we’ll say so.</p>
         <div class="final__actions" data-fade><a class="btn btn--primary btn--hero" href="#contact" data-inquire data-offer="General" data-magnetic><span class="btn__label"><span data-t="Book a 15-minute call">Book a 15-minute call</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div><ul class="cinfo" data-fade><li><b>Nadim Athie</b>, founder</li><li>601 N Mesa St, Suite 1440, El Paso, TX</li><li><a href="mailto:p.rootsagency@gmail.com">p.rootsagency@gmail.com</a></li><li><a href="tel:+19152343655">(915) 234-3655</a></li><li><a class="ig" href="https://www.instagram.com/purpleroots.agency" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5.2"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r=".9" fill="currentColor"/></svg></a></li></ul></div>
     </section>
