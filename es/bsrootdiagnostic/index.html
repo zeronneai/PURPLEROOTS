@@ -275,7 +275,7 @@
     .lang:hover, .lang:focus-visible { color: var(--bone); }
     .menu__foot .lang { align-self: flex-start; }
     .nav:has(#burger[aria-expanded="true"]) .nav__right .lang { visibility: hidden; }   /* the open menu has its own switch */
-    .nav__burger { display: none; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(244,241,236,0.28); position: relative; }
+    .nav__burger { display: none; flex: none; padding: 0; width: 48px; height: 48px; border-radius: 50%; border: 1px solid rgba(244,241,236,0.28); position: relative; }
     .nav__burger span { position: absolute; left: 14px; right: 14px; height: 1.5px; background: var(--bone); transition: transform .7s var(--ease), top .7s var(--ease); }
     .nav__burger span:nth-child(1) { top: 19px; } .nav__burger span:nth-child(2) { top: 27px; }
     .nav__burger[aria-expanded="true"] span:nth-child(1) { top: 23px; transform: rotate(45deg); }
@@ -965,7 +965,7 @@
     .nav__links { gap: clamp(16px, 1.9vw, 34px); } .nav__links a { white-space: nowrap; }
     .nav__links .n { display: inline-grid; place-items: center; width: 22px; height: 22px; margin-right: 8px; border-radius: 50%; border: 1px solid rgba(244,241,236,.4); font-size: 12px; font-weight: 700; line-height: 1; vertical-align: 1px; }
     .nav__links a.is-here .n { background: var(--sun); border-color: var(--sun); color: var(--ink); } .nav__links a.is-here::after { transform: scaleX(1); }
-    .menu__links a { font-size: clamp(32px, 9vw, 60px); line-height: 1.08; } .menu__links .n { display: none; }
+    .menu__links a { font-size: clamp(19px, 6.3vw, 44px); line-height: 1.2; padding: 7px 0; white-space: nowrap; } .menu__links .n { display: none; }
     @media (max-width: 1640px) { .nav__links { gap: 18px; } .nav__links a { font-size: 14.5px; } .nav__links .n { width: 20px; height: 20px; margin-right: 6px; } }
     @media (max-width: 1430px) { .nav__links { display: none; } .nav__burger { display: block; } }
     .about { padding: clamp(90px, 15vh, 180px) 0 clamp(50px, 8vh, 90px); }
@@ -1145,7 +1145,7 @@
   <header class="nav" id="nav">
     <a class="nav__logo" href="/es" aria-label="Purple Roots, volver arriba"><img src="/assets/media/chatgpt-image-jul-27-2026-11-23-45-am-m0hfjz-white-h240.webp" alt="Purple Roots" width="150" height="30" /></a>
     <nav aria-label="Principal">
-      <ul class="nav__links"><li><a href="/es/aiclonelaunch"><span class="n">1</span>AI Clone Launch</a></li><li><a href="/es/bsrootdiagnostic" class="is-here" aria-current="page"><span class="n">2</span>Business Root Diagnostic</a></li><li><a href="/es/premiumrootsys"><span class="n">3</span>Premium Root System</a></li><li><a href="/es/produccion-de-video-el-paso"><span class="n">4</span>Producción de video</a></li></ul>
+      <ul class="nav__links"><li><a href="/es/aiclonelaunch"><span class="n">1</span>AI Clone</a></li><li><a href="/es/bsrootdiagnostic" class="is-here" aria-current="page"><span class="n">2</span>Business Root Diagnostic</a></li><li><a href="/es/premiumrootsys"><span class="n">3</span>Premium Root System</a></li><li><a href="/es/produccion-de-video-el-paso"><span class="n">4</span>Producción de video</a></li></ul>
     </nav>
     <div class="nav__right">
       <a class="lang" href="/bsrootdiagnostic" hreflang="en" lang="en" aria-label="View the site in English"><svg class="gl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.700 6 3.700 9s-.7 6-3.700 9c-3-3-3.700-6-3.700-9S9 6 12 3Z"/></svg><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#fff" d="M0 0h30v20H0z"/><path stroke="#B22234" stroke-width="1.540" d="M0 .77h30M0 3.850h30M0 6.920h30M0 10h30M0 13.080h30M0 16.150h30M0 19.230h30"/><path fill="#3C3B6E" d="M0 0h13v10.770H0z"/></svg></a>
@@ -1154,7 +1154,7 @@
     </div>
   </header>
   <div class="menu" id="menu" aria-hidden="true">
-    <ul class="menu__links"><li><a href="/es">Inicio</a></li><li><a href="/es/aiclonelaunch"><span class="n">1</span>AI Clone Launch</a></li><li><a href="/es/bsrootdiagnostic" class="is-here" aria-current="page"><span class="n">2</span>Business Root Diagnostic</a></li><li><a href="/es/premiumrootsys"><span class="n">3</span>Premium Root System</a></li><li><a href="/es/produccion-de-video-el-paso"><span class="n">4</span>Producción de video</a></li></ul>
+    <ul class="menu__links"><li><a href="/es/aiclonelaunch"><span class="n">1</span>AI Clone</a></li><li><a href="/es/bsrootdiagnostic" class="is-here" aria-current="page"><span class="n">2</span>Business Root Diagnostic</a></li><li><a href="/es/premiumrootsys"><span class="n">3</span>Premium Root System</a></li><li><a href="/es/produccion-de-video-el-paso"><span class="n">4</span>Producción de video</a></li></ul>
     <div class="menu__foot">
       <a class="btn btn--primary" href="#contact" data-inquire data-offer="Business Root Diagnostic" data-magnetic><span class="btn__label"><span data-t="Aplicar">Aplicar</span></span><svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
       <a class="lang" href="/bsrootdiagnostic" hreflang="en" lang="en" aria-label="View the site in English"><svg class="gl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.700 6 3.700 9s-.7 6-3.700 9c-3-3-3.700-6-3.700-9S9 6 12 3Z"/></svg><svg viewBox="0 0 30 20" aria-hidden="true"><path fill="#fff" d="M0 0h30v20H0z"/><path stroke="#B22234" stroke-width="1.540" d="M0 .77h30M0 3.850h30M0 6.920h30M0 10h30M0 13.080h30M0 16.150h30M0 19.230h30"/><path fill="#3C3B6E" d="M0 0h13v10.770H0z"/></svg></a>
